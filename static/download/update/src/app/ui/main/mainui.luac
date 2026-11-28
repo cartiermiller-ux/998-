@@ -1,0 +1,271 @@
+-------------------------------------------------
+-- 路径：ui\main\mainui.lua
+-- 功能：主界面
+-- 作者：zzt
+-- 时间：2017.7.17
+-------------------------------------------------
+
+MainUI = class("MainUI",GameUI)
+local gameListLayer = require("app.ui.main.gameListLayer")
+local gamelist = require("app.data.gamelist")
+local gameServerList = {}
+local gameServerFreeList = {}
+local gameFreePageCou = 5
+local cellItemList = {}
+local pageItemFree = {}
+local gameTableViewSize = nil
+local showJackPot = 0
+local doJackPotTime = 2
+local doJackPot = 0
+
+function MainUI:init()
+	MainUI.super.init(self)
+
+    self:registEvent(EVT.BANK_TRANSFERSCORE_SUCCESS, self.showPlayerInfo,self)
+    self:registEvent(EVT.PlayerChNameResult, self.showPlayerInfo, self)
+    self:registEvent(EVT.BANK_UPDATE,self.showPlayerInfo,self)
+    self:registEvent(EVT.PlayerChHeadResult, self.showPlayerInfo, self)
+    self:registEvent(EVT.BANK_TIPS,self.bankTips,self)
+    self:registEvent(EVT.PlayerInfoRegisterSuccess, self.showPlayerInfo, self)--绑定手机刷新昵称
+    self:registEvent(EVT.QueryRebateDayResult, self.showActivity,self)---返利活动
+	--0所有 3slots 2百人 4对战 1捕鱼 
+	self.mShowType = 0
+	self.mChangeTime = 0
+	
+	cellItemList = {}
+	self.isFirstJack = true
+	showJackPot = 0
+	doJackPotTime = 0
+	doJackPot = 0
+    self.mChangeTime2 = 0
+end
+
+function MainUI:onAdd(parent)
+	self.super.onAdd(self,parent)
+	self:registHearbeat()
+
+	local ctrl = {}
+	self.fileName = LanguageManager.getLanguageRes("main_mainuiLayer.csb")
+	local root,ctrl = GlobalFun.createUI(self.fileName, true)
+	self:addCCNode(root)
+
+	self.panelWind = ctrl["Panel_wind"]
+    self.panelTop = ctrl["Panel_top"]
+    self.panelDown = ctrl["Panel_down"]
+    
+    self.imgHead = ctrl["Image_head"]
+    self.txtName = ctrl["Text_name"]
+    self.txtGameID = ctrl["Text_ID"]
+    self.txtGold = ctrl["Text_gold"]
+    self.imgHeadK = ctrl["Image_headK"]
+    
+    self.btnSet = ctrl["Button_set"]    
+    self.btnShop = ctrl["Button_shop"]
+    self.btnFanli = ctrl["Button_fanli"]
+    
+    self.copyBtn = ctrl["Button_Copy"]
+    self.btnRank = ctrl["Button_rank"]
+    self.btnCode = ctrl["Button_code"]
+    self.btnMail = ctrl["Button_mail"]
+    self.btnBank = ctrl["Button_bank"]
+    self.btnNotice = ctrl["Button_notice"] --公告
+    self.redPoint = ctrl["Image_red"]
+
+    --self.txtJackPot:setNum(MainMgr.getTotalJackpotScore(), 0)
+    self.aniNode = ctrl["Node_bankWind"]
+	local armBank = sp.SkeletonAnimation:create("main/yinhang/yinhang.json","main/yinhang/yinhang.atlas")
+	armBank:setScale(1.2)
+	armBank:setPosition(cc.p(0, 0))
+	armBank:setAnimation(0, "animation", true)
+	self.aniNode:addChild(armBank)  
+    
+    local topLizi = ctrl["Node_TopLizi"]
+	local armLizi = sp.SkeletonAnimation:create("main/longtou/longtou.json","main/longtou/longtou.atlas")
+	armLizi:setPosition(cc.p(0, 0))
+	armLizi:setAnimation(0, "animation", true)
+	topLizi:addChild(armLizi)  
+    
+    
+    ---------------------------------初始化---------------------------------------
+    self:showPlayerInfo()
+    self:initBtn()
+
+	root:onNodeEvent("cleanup",handler(self,self.onCleanup))
+
+    MainMgr:LocalSortGameList()
+    self.gameListLayer = gameListLayer.new(ctrl["ListView_game"])
+    self.gameListLayer.scene = self.scene
+	self:addCCNode(self.gameListLayer.frameNode)
+    self.gameListLayer:updateGameList()
+    
+    -- if PlayerMgr.getUserDate().cbMemorder == 0 then
+    	self.btnShop:setVisible(true)
+    	self.btnFanli:setVisible(false)
+    -- else
+    -- 	self.btnShop:setVisible(false)
+    -- 	self.btnFanli:setVisible(true)	
+    -- end
+end
+	
+function MainUI:initBtn()
+	self.btnShop:onTouch(function(event)
+    	if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			-- self:showUI(eUI.UI_Shop)
+		end
+    end)
+
+	self.btnFanli:onTouch(function( event )
+		if event.name == "began" then
+			-- GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			-- MainMgr:sendQueryRebateDay()
+		end
+	end)
+
+    self.btnSet:onTouch(function(event)
+    	if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			self:showUI(eUI.UI_Setting)
+		end
+    end)
+
+    self.btnRank:onTouch(function(event)
+    	if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			-- self:showUI(eUI.UI_RankList)
+			-- RankListMsg.sendGetRanklistEvent()
+		end
+    end)
+
+    self.btnCode:onTouch(function(event)
+    	if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			if PlayerMgr.getUserDate().isVisitor == 1 then
+				local function bindingEvent()
+				    self:showUI(eUI.UI_PlayerBinding)
+			    end
+			    CommonMgr.showMsgBox(GlobalString.VisitorLimit,MsgBoxType.cancel,bindingEvent)
+			else
+				---发送数据
+				NewCodeMsg.sendCmdQueryGivewRecord(PlayerMgr.getUserDate().dwUserID)
+				self:showUI(eUI.UI_NewCode)
+			end
+		end
+    end)
+
+    self.btnMail:onTouch(function(event)
+    	if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			-- self:showUI(eUI.UI_Mail)
+			MailMsg.sendGetMailListEvent()
+		end
+    end)
+
+    self.btnBank:onTouch(function(event)
+    	if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			-- self:showUI(eUI.UI_BankOpen,0)
+			BankMgr.openBank()
+		end
+    end)
+
+    self.imgHead:onTouch(function(event)
+    	if event.name == "ended" then
+			self:showUI(eUI.UI_PlayerInfo)
+		end
+    end)
+    
+    self.btnNotice:onTouch(function (event)--公告
+        self:showUI(eUI.UI_Notice)
+    end)
+    
+    
+	self.copyBtn:setPressedActionEnabled(true)
+	self.copyBtn:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			Devinfo.stringToClip(tostring(PlayerMgr.getUserDate().dwUserID))
+			CommonMgr.showCue(GlobalString.CopySuccess)
+		end
+	end)
+end
+
+function MainUI:showPlayerInfo()
+	local headPath = string.format("head/head_s_%d.png", PlayerMgr.getUserDate().wFaceID)
+    if not self.imgHead then return end
+    
+    self.imgHead:loadTexture(headPath)
+    self.txtName:setString(PlayerMgr.getUserDate().szNickName)
+    self.txtGameID:setString("ID:"..PlayerMgr.getUserDate().dwUserID)
+    self.txtGold:setString(PlayerMgr.getUserDate().lUserScore)
+end
+
+function MainUI:showActivity(data)
+	self:showUI(eUI.UI_Activity,data)
+end
+
+function MainUI:onShow()
+	self:showUI(eUI.UI_MainRunner)
+	AudioManager.playMusic(1,true)
+
+	self:bankTips(BankMgr.getRedPoint())
+end
+
+function MainUI:onCleanup()
+	gameServerList = {}
+	gameServerFreeList = {}
+	cellItemList = {}
+end
+
+
+function MainUI:onRemove(args)
+    if self.gameListLayer then
+        self.gameListLayer:onRemove()--注销事件
+    end
+    self.super.onRemove(self,args)
+end
+
+
+function MainUI:heartbeat(dt)
+
+	if self.isFirstJack then
+		local score = MainMgr.getTotalJackpotScore()
+	end
+
+	self.mChangeTime2 = self.mChangeTime2 + dt
+	if not self.isFirstJack then
+		if self.mChangeTime2 > doJackPotTime then
+			self.mChangeTime2 = 0
+			if doJackPot <= 0 then
+				doJackPot = math.random(1000000, 3000000)
+				--doJackPotTime = math.random(150, 200)/10
+			else
+				doJackPot = -math.random(1000000, 2500000)
+				--doJackPotTime = math.random(50, 100)/10
+			end
+			local score = MainMgr.getTotalJackpotScore()
+			showJackPot = showJackPot + doJackPot
+			printToLog("mainui showJackPot ~~~~~~~~~~~~~~~~~~~~~~", showJackPot)
+			-- self.txtJackPot:bounceToNumber(score, math.random(5,10)/10)
+			--self.txtJackPot:setNum(showJackPot, doJackPotTime)
+		end
+	end
+    self.gameListLayer:heartbeat(dt)
+end
+
+function MainUI:bankTips(tips)
+	if tips == 0 then
+		self.redPoint:setVisible(false)
+	else
+		self.redPoint:setVisible(true)
+	end
+end
+

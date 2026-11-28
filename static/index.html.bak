@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta charset="utf-8"><title>mtmjhl static</title></head>
+<body><h1>蒙特麻将胡了 静态资源服务</h1>
+<p>ok</p>
+<ul>
+<li><a href="/download/update/update_version.txt">update/update_version.txt</a></li>
+<li><a href="/download/updatePc/update_version.txt">updatePc/update_version.txt</a></li>
+</ul></body></html>

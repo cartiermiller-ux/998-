@@ -1,0 +1,612 @@
+
+require "launcher.utils"
+UpdateModul = require "launcher.update"
+local HallUpdateMgr = require("launcher.hallupdatemgr")
+require "io"
+require "staticdata"
+
+
+xpcall(function ()
+    require "launcher.updateAppManager"
+end,function (...)end)
+
+local LanEnum = {
+    cn=1,
+    en=2,
+    scn=3,
+}
+local curLan = LanEnum.scn
+
+local launcherStr = {}
+
+local launcherStr_cn = {
+    getGameData = "正在獲取遊戲數據！",
+    entering = "遊戲更新中，請稍候",
+    downloadErr = "下載中斷，檢查網絡狀態是否良好",
+    getFileErr = "獲取更新對比文件失敗，請檢查網絡後重試",
+    anasyFileErr = "解析更新文件失敗，請聯繫客服反饋",
+    getInfoErr = "獲取版本信息失敗，請檢測網絡後重試",
+    anasyVersionErr = "解析版本文件失敗，請聯繫客服反饋",
+    updating = "正在檢測更新！",
+    decodeErr = "網絡解碼異常，請聯繫官方人員！",
+    connectNetErr = "網絡訪問失敗，請檢測網絡或者聯繫官方人員！",
+    newGameVersion = "發現遊戲新版本，請重新下載安裝後進行遊戲",
+    newGameFind = "有最新版本可更新，是否立即前往？",
+    repair = "正在維護......請稍後重試！",
+}
+
+local launcherStr_en = {
+    getGameData = "Getting game data！",
+    entering = "Game updating，wait please！", 
+    downloadErr = "Download error, check network please",
+    getFileErr = "Get file error, check network and try again please",
+    anasyFileErr = "read file error, call customer service please",
+    getInfoErr = "read file error, please check network and try again",
+    anasyVersionErr = "read file error, call customer service please",
+    updating = "updating!",
+    decodeErr = "Abnormal network decoding, please contact the official!",
+    connectNetErr = "Network access failed, please check the network or contact the official!",
+    newGameVersion = "A new version of the game is found. Please download and install it again before playing the game",
+    newGameFind = "The latest version is available. Do you want to go now?",
+    repair = "Maintenance in progress... Please try again later!",
+}
+
+local launcherStr_scn = {
+    getGameData ="正在获取游戏数据！",
+    entering ="游戏更新中,请稍候",
+    downloadErr ="下载中断,检查网络状态是否良好",
+    getFileErr ="获取更新对比文件失败,请检查网络后重试",
+    anasyFileErr ="解析更新文件失败,请联系客服反馈",
+    getInfoErr ="获取版本信息失败,请检测网络后重试",
+    anasyVersionErr ="解析版本文件失败,请联系客服反馈",
+    updating ="正在检测更新！",
+    decodeErr ="网络连接异常,请检查网络404！",
+    connectNetErr ="网络访问失败,请检测网络或者联系官方人员！",
+    newGameVersion ="发现游戏新版本,请重新下载安装后进行游戏",
+    newGameFind ="有最新版本可更新,是否立即前往？",
+    repair ="正在维护……请稍后重试！",
+}
+
+local devinfo = require "devinfo"
+-- ps：launcher只加载用到的几个工具文件，其他文件全部在更新之后require，launcher作为独立性功能，不走游戏逻辑，包括提示、弹框等等
+local targetPlatform = cc.Application:getInstance():getTargetPlatform()
+MultiPlatform = require "app.global.multiplatform"
+
+local url = {}
+local function readUrlNormal()
+    if CC_PACKAGE_TYPE==0 then --testOut
+        table.insert(url, "http://192.168.0.108:8080/download/index.html")--内测外网
+    elseif CC_PACKAGE_TYPE==1 then
+        table.insert(url, "https://majianghl1.oss-cn-hangzhou.aliyuncs.com/mj/config/index.html")
+    else
+        table.insert(url, "https://majianghl1.oss-cn-hangzhou.aliyuncs.com/mj/config/index.html")
+    end
+end
+
+local LauncherScene = class("LauncherScene",function() 
+    return cc.Scene:create()
+end)
+
+--静态创建函数  
+function LauncherScene.create()
+	if LogEnable then
+		if cc.FileUtils:getInstance():isFileExist(MultiPlatform:getSDCardDocPath() .. "log.txt") then
+			cc.FileUtils:getInstance():renameFile(MultiPlatform:getSDCardDocPath(), "log.txt", "oldlog.txt")
+		end
+		local file = io.open(MultiPlatform:getSDCardDocPath() .. "log.txt","w")
+		io.close(file)
+	end
+
+    local scene = LauncherScene.new()
+    return scene  
+end  
+
+function LauncherScene:ctor()
+    local temLan = cc.UserDefault:getInstance():getStringForKey("language")
+    launcherStr = launcherStr_scn
+    local launcherStrs = {launcherStr_cn, launcherStr_en, launcherStr_scn}
+    -- if temLan and tonumber(temLan) and launcherStrs[tonumber(temLan)] then
+    --     curLan = tonumber(temLan)
+    --     launcherStr = launcherStrs[tonumber(temLan)]
+    -- end
+
+	local ctrlMap = {}
+	local root = cc.CSLoader:createNode("login_http_scn.csb",function(node)
+		ctrlMap[node:getName()] = node
+		printToLog("LauncherScene:ctor()~~~~~~~~~~~~~node name = "..node:getName())
+	end)
+
+	self:addChild(root)
+    local function onNodeEvent(event)
+        if event == "enterTransitionFinish" then
+            self:onEnterTransitionFinish()
+        elseif event == "enter" then
+            self:onEnter()
+        end
+    end
+    self:registerScriptHandler(onNodeEvent)
+
+    self.Panel_windbg = ctrlMap["Panel_bg"]    
+    self.Panel_windbg:setOpacity(0)
+    self.Panel_wind = ctrlMap["Panel_wind"]
+    self.Panel_wind:setVisible(false)
+
+    self.bWaitLogoAniOk = false
+    self.bWaitHttpRespOk = false
+
+	local frameSize = cc.Director:getInstance():getVisibleSize()
+	local autoscale = CC_DESIGN_RESOLUTION.autoscale
+	if autoscale == "FIXED_HEIGHT" then
+		local nodeSize = root:getContentSize()
+		nodeSize.height = frameSize.height
+		root:setContentSize(nodeSize)
+		local posx = (frameSize.width - nodeSize.width) / 2
+		root:setPositionX(posx)
+	elseif autoscale == "FIXED_WIDTH" then
+		root:setContentSize(frameSize)
+	end
+	ccui.Helper:doLayout(root)
+    -- self.Panel_wind:setScale(display.winScale.min)
+    -- print("===============scale",display.winScale.min)
+	local director = cc.Director:getInstance()
+	local bar = ctrlMap["Panel_main"]:getChildByName("Panel_bar")
+	self.bar_logo = bar:getChildByName("Text_logo")
+
+	self.mLogoText = ctrlMap["Panel_main"]:getChildByName("Text_logo")
+    self.mLogoText:setString("游戏启动中")
+
+	self.mBarPanel = ctrlMap["Panel_bar"]
+	self.mBarPanel:setVisible(false)
+	self.mBar = ctrlMap["LoadingBar_update"]
+	self.mBar:setPercent(0)
+
+	self.mBoxPanel = ctrlMap["Panel_box"]
+	self.mBoxText = ctrlMap["Text_str"]
+    self.mBoxPanel:setVisible(false)
+	self.mCloseState = 0
+	local boxBtn = ctrlMap["Button_okone"]
+	boxBtn:onTouch(function(event)
+		if event.name == "began" then
+			--GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			--self:hide()
+			if self.mCloseState == 1 then
+		        self:closeGameApp()
+	        elseif self.mCloseState == 2 or self.mCloseState == 3 then--关闭游戏，弹出下载链接
+			    self:ChangeToWebDownUrl() 
+            else
+                self.mBoxPanel:setVisible(false)
+                self:preWaitOver(2)
+	        end
+		end
+	end)
+	local boxCloseBtn = ctrlMap["Button_close"]
+	boxCloseBtn:onTouch(function(event)
+		if event.name == "began" then
+			--GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			--self:hide()
+			if self.mCloseState == 1 then
+		        self:closeGameApp()
+	        elseif self.mCloseState == 2 then--关闭游戏，弹出下载链接
+		        self:ChangeToWebDownUrl()  
+            elseif self.mCloseState == 3 then--关闭弹框提醒
+                self.mBoxPanel:setVisible(false)
+                self:preWaitOver(2)
+            else
+                self.mBoxPanel:setVisible(false)
+                self:preWaitOver(2)
+	        end
+		end
+	end)
+    
+    self.imgTiaoguo = ctrlMap["Image_tiaoguo"]
+    self.imgTiaoguo:setVisible(false)
+    self.imgTiaoguo:onTouch(function(event)
+		if event.name == "began" then
+			--GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			local videoNode = self:getChildByTag(2019)
+            if videoNode then
+                videoNode:removeFromParent()
+            end
+            self:preWaitOver(1)
+		end
+	end)
+    
+	if (cc.PLATFORM_OS_IPHONE == targetPlatform) or (cc.PLATFORM_OS_ANDROID == targetPlatform) then
+        -- local function onVideoEventCallback(sener, eventType)
+        --    if eventType == ccexp.VideoPlayerEvent.PLAYING then
+        --    elseif eventType == ccexp.VideoPlayerEvent.PAUSED then
+        --    elseif eventType == ccexp.VideoPlayerEvent.STOPPED then
+        --    elseif eventType == ccexp.VideoPlayerEvent.COMPLETED then
+        --         self.videoPlayer:stop()
+        --         local aniCallBack = cc.CallFunc:create(function()
+        --                 self:preWaitOver(1)
+        --             end)
+        --         self.videoPlayer:runAction(cc.Sequence:create(aniCallBack,cc.RemoveSelf:create()))
+        --    end
+        -- end
+
+        -- self.videoPlayer = ccexp.VideoPlayer:create()
+        -- self.videoPlayer:setAnchorPoint(cc.p(0,0))
+        -- self.videoPlayer:setContentSize(cc.size(display.width,display.height))
+        -- self.videoPlayer:addEventListener(onVideoEventCallback)
+        -- self.videoPlayer:setPosition(cc.p(0,0))
+        -- self:addChild(self.videoPlayer)
+        -- self.videoPlayer:setTag(2019)
+
+        -- if nil ~= self.videoPlayer then
+        --     local videoFullPath = cc.FileUtils:getInstance():fullPathForFilename("welcome/logo.mp4")
+        --     self.videoPlayer:setFileName(videoFullPath)  
+        --     self.videoPlayer:setFullScreenEnabled(true) 
+        --     self.videoPlayer:play()
+        -- end
+        
+        -- local aniVidioOverTime = cc.CallFunc:create(function()
+        --     local videoNode = self:getChildByTag(2019)
+        --     if videoNode then
+        --         videoNode:removeFromParent()
+        --     end
+        --     self:preWaitOver(1)
+        -- end)
+        -- self:runAction(cc.Sequence:create(cc.DelayTime:create(2),cc.CallFunc:create(function()
+        --     self.imgTiaoguo:setVisible(false)
+        --     end),cc.DelayTime:create(8),aniVidioOverTime))
+        self:preWaitOver(1)
+    else
+         --背景
+        -- print("CurPlatform:",targetPlatform)    
+        -- self.videoPlayerBg = ccui.ImageView:create("welcome/logo.png")
+        -- self.videoPlayerBg:setPosition(display.width/2, display.height/2)    
+        -- self.videoPlayerBg:setOpacity(255)
+        -- -- self.videoPlayerBg:setScale(display.winScale.min)
+        -- self.videoPlayerBg:addTo(self)
+        -- local contentSz = self.videoPlayerBg:getContentSize()
+       	-- self.videoPlayerBg:setScaleX(display.width/contentSz.width)
+       	-- self.videoPlayerBg:setScaleY(display.height/contentSz.height) 
+        -- self.videoPlayerBg:setOpacity(0)   
+        -- local seqAni = cc.Sequence:create(cc.FadeIn:create(0.5),cc.DelayTime:create(1),cc.FadeOut:create(0.1),cc.CallFunc:create(function()
+        --     self:preWaitOver(1)
+        -- end))
+        -- self.videoPlayerBg:runAction(seqAni)
+        self:preWaitOver(1)
+    end
+    
+    readUrlNormal()
+end
+
+
+function LauncherScene:onEnterTransitionFinish(args)
+    printToLog("enterTransitionFinish========LauncherScene")
+    self:getUrl()
+end
+
+
+function LauncherScene:onEnter() 
+    
+end 
+
+function LauncherScene:preWaitOver(overType)
+    if overType==1 then
+        printToLog("Logo动画完成")
+        self.imgTiaoguo:setVisible(false)
+        self:stopAllActions()
+        self.bWaitLogoAniOk=true        
+        self.Panel_windbg:runAction(cc.Sequence:create(cc.FadeIn:create(0.1),cc.CallFunc:create(function (args)
+            self.Panel_wind:setVisible(true)
+        end)))
+    elseif overType==2 then
+        self.mLogoText:setString("配置获取完成")
+        self.bWaitHttpRespOk=true
+    elseif overType==3 then
+        self:enterGame()
+    end
+    if overType~=3 then
+        if self.bWaitLogoAniOk==true and self.bWaitHttpRespOk==true then            
+            self:httpUrlResponse()
+        end
+    end
+end
+
+--关闭弹框
+function LauncherScene:closeGameApp()
+	if cc.Application:getInstance():getTargetPlatform() == cc.PLATFORM_OS_WINDOWS then
+		cc.Director:getInstance():endToLua()
+	elseif cc.Application:getInstance():getTargetPlatform() == cc.PLATFORM_OS_ANDROID then
+		cc.Director:getInstance():endToLua()
+	elseif cc.Application:getInstance():getTargetPlatform() == cc.PLATFORM_OS_IPAD or
+			cc.Application:getInstance():getTargetPlatform() == cc.PLATFORM_OS_IPHONE or
+			cc.Application:getInstance():getTargetPlatform() == cc.PLATFORM_OS_MAC then
+		os.exit()	
+	end 
+end
+
+function LauncherScene:requestDataFromServer(url, callback)
+	print("LauncherScene:",url)
+    local xhr = cc.XMLHttpRequest:new()
+    xhr.responseType = cc.XMLHTTPREQUEST_RESPONSE_STRING
+    xhr:open("GET", url)
+    --xhr:timeout(30)
+
+    local function onReadyStateChanged()
+        print(xhr.readyState)
+        printToLog("xhr.status:",xhr.status)
+        if xhr.readyState == 4 and (xhr.status >= 200 and xhr.status < 207) then
+            local dataRecv = xhr.response
+
+            callback(xhr.status, dataRecv)
+        else
+        	printToLog("LLLLLL xhr.readyState is:", xhr.readyState, "xhr.status is: ",xhr.status)
+        	callback(xhr.status)
+        end
+        xhr:unregisterScriptHandler()
+    end
+    xhr:registerScriptHandler(onReadyStateChanged)
+    xhr:send()
+    return xhr
+end
+
+function LauncherScene:httpUrlResponse()
+	printToLog("LauncherScene:httpUrlResponse")
+    self.mLogoText:setString("检查资源热更新")
+	local function showUpdate()
+        self.mLogoText:setString(launcherStr.entering)
+		self.mBarPanel:setVisible(true)
+		self.bar_logo:setString("")
+		UpdateModul:startLobbyUpdate(function (event)
+			if CHECK_VERSION.DOWNLOAD_OVER == event then				
+				self:performWithDelayAni(function()
+					self:preWaitOver(3)
+				end,0.2)
+			elseif CHECK_VERSION.DOWNLOAD_FILE_ERROR == event then--下载文件中断
+                self.mCloseState = 1--下载失败
+                self.mBoxText:setString(launcherStr.downloadErr)
+		        self.mBoxPanel:setVisible(true)
+            elseif CHECK_VERSION.GET_SERVER_FILELIST_FAILED == event then--获取md5.plist版本失败
+                self.mCloseState = 1
+                self.mBoxText:setString(launcherStr.getFileErr)
+		        self.mBoxPanel:setVisible(true)
+            elseif CHECK_VERSION.PARSE_FILELIST_FILE_FAILED == event then--解析md5.plist版本失败
+				self.mCloseState = 1
+                self.mBoxText:setString(launcherStr.anasyFileErr)
+		        self.mBoxPanel:setVisible(true)
+			end
+		end, function (percent)
+			--printToLog(percent)
+            if percent>100 then percent = 100 end
+			self.mBar:setPercent(percent)
+
+            local maxDownSize = UpdateModul.mNNeedDownloadMaxSize or 1
+            local curDownSize = percent*maxDownSize/100
+            local sizeMB = 1024*1024
+            local sizeMBMax = string.format("%.2f",maxDownSize/sizeMB)
+            local downSize = string.format("%.2f",curDownSize/sizeMB)
+            self.bar_logo:setString(downSize.."MB/"..sizeMBMax.."MB")
+		end)
+	end
+
+	local function checkUpdate()
+		UpdateModul:checkLobbyUpdate(function (event)
+			if CHECK_VERSION.VERSION_HAVE_NEW == event then
+                self.mLogoText:setString("开始更新")
+				showUpdate()
+            elseif CHECK_VERSION.GET_SERVER_VERSION_FAILED == event then--获取version版本失败
+                self.mLogoText:setString("获取version版本失败")
+                self.mCloseState = 1
+                self.mBoxText:setString(launcherStr.getInfoErr)
+		        self.mBoxPanel:setVisible(true)
+            elseif CHECK_VERSION.PARSE_VERSION_FILE_FAILED == event then--解析version版本失败
+                self.mLogoText:setString("解析version版本失败")
+                self.mCloseState = 1
+                self.mBoxText:setString(launcherStr.anasyVersionErr)
+		        self.mBoxPanel:setVisible(true)
+			else
+                self.mLogoText:setString("更新检查完成")
+				self:performWithDelayAni(function()
+                    self:preWaitOver(3)
+				end,0.2)
+			end
+		end, nil)        
+	end
+	print("DownEnable:",DownEnable)
+	if DownEnable then
+		checkUpdate()
+	else
+	    self:preWaitOver(3)
+	end
+
+	-- LoginMsg:sendRegister("wofjskl", "11mm22hd55", "fsfg465413", "13540402971", "921116")
+end
+
+function LauncherScene:enterGame()
+	IS_BUGLYABLE = true
+    require "appentry"
+end
+
+-- 获取串
+function LauncherScene:getUrl()
+	local index = 1
+    self.connectTimes = 1
+    dump(url,"getUrl")    
+	local function requestUrl()
+        self.mLogoText:setString("获取配置信息"..self.connectTimes)
+		local xhr = self:requestDataFromServer(url[self.connectTimes], function(status, data)
+			if data and string.len(data) > 0 then                
+				printToLog("url[index]:",url[index])
+                local urlData = nil
+                xpcall(function ()
+		            urlData = json.decode(data)
+	            end,function (...)--解码异常
+                    self.mBoxText:setString(launcherStr.decodeErr)
+                    self.mCloseState = 1--点击关闭
+		            self.mBoxPanel:setVisible(true)
+		            self.mLogoText:setVisible(false)
+                end)
+                if urlData then
+				    dump(urlData, "recv json table:")               	
+				    self:registerUrl(urlData)
+                end
+			else
+                self.connectTimes = self.connectTimes+1
+                if self.connectTimes>#url then
+                    self.mBoxText:setString(launcherStr.connectNetErr)
+                    self.mCloseState = 1--点击关闭
+		            self.mBoxPanel:setVisible(true)
+		            self.mLogoText:setVisible(false)
+                else
+                    local delay = cc.DelayTime:create(0.2)
+	                local sequence = cc.Sequence:create(delay,cc.CallFunc:create(requestUrl))
+	                self:runAction(sequence)
+                end
+			end
+		end)
+		xhr:setDESFlag(true)
+	end
+
+	requestUrl()
+end
+
+-- 处理串
+function LauncherScene:registerUrl(data)
+	local TishenVersion = data["TishenVersion"]
+	staticData.ip = data["Ip"]
+	staticData.port = data["Port"]
+	staticData.downloadPath = data["DownloadPath"]
+    if targetPlatform==cc.PLATFORM_OS_WINDOWS then
+        staticData.ip = data["PCIp"]
+        staticData.downloadPath = data["DownloadPathPc"]
+    end
+	
+	staticData.msgPath = data["MsgPath"]
+    -- staticData.msgPath = "https://www.ylgxwh.com/sms-sender/mobile/check"   ---测试短信
+	staticData.orderIdPath = data["OrderIdPath"]
+    staticData.appDownUrl = data["appDownUrl"]
+
+    --20190605新加
+    staticData.runerMsg = data["runerMsg"]
+    staticData.upVersionDesp = data["upVersionDesp"]--升级版本的描述
+    staticData.respData = data
+
+	local serverStatus = data["serverStatus"]
+	local serverPrompt = data["serverPrompt"]
+	local appVersion = data["appVersion"]
+    local targetAndroidVersion = data["appAndroidVersion"]
+    local targetIosVersion = data["appIOSVersion"]
+    
+    if targetPlatform==cc.PLATFORM_OS_IPHONE or targetPlatform==cc.PLATFORM_OS_IPAD or targetPlatform==cc.PLATFORM_OS_MAC then
+    	if devinfo.getTishenVersion and devinfo.getIosType then
+    		if type(TishenVersion)=="number" and TishenVersion < devinfo.getTishenVersion() then
+    			IsTishen = true
+    			DownEnable = false
+
+    			staticData.ip = data["TishenIp"]
+				staticData.port = data["TishenPort"]
+    		end
+    	end
+    end
+
+    local cbUpdateAppState = 0
+    if devinfo.getAppVersionByPlatform then--可以获取本地app版本
+        local strCurAppVerName = devinfo.getAppVersionByPlatform()
+        local arrCurVersion = string.split(strCurAppVerName,'.')
+        if not arrCurVersion or #arrCurVersion~=4 then--版本不对
+		    cbUpdateAppState = 2
+        else
+            if targetPlatform == cc.PLATFORM_OS_ANDROID and targetAndroidVersion then--android
+                local arrTargetVersion = string.split(targetAndroidVersion,'.')
+                if arrCurVersion[1] ~= arrTargetVersion[1] or arrCurVersion[2] ~= arrTargetVersion[2] or arrCurVersion[3] ~= arrTargetVersion[3] then--1或者2\3不相同必须更新
+                    cbUpdateAppState = 2
+                elseif arrCurVersion[4] ~= arrTargetVersion[4] then--4不相同可以选择更新
+                    cbUpdateAppState = 3
+                end
+            elseif (targetPlatform == cc.PLATFORM_OS_IPAD or targetPlatform == cc.PLATFORM_OS_IPHONE)
+                and targetIosVersion then--ios
+                local arrTargetVersion = string.split(targetIosVersion,'.')
+                if arrCurVersion[1] ~= arrTargetVersion[1] or arrCurVersion[2] ~= arrTargetVersion[2] or arrCurVersion[3] ~= arrTargetVersion[3] then--1或者2不相同必须更新
+                    cbUpdateAppState = 2
+                elseif arrCurVersion[4] ~= arrTargetVersion[4] then--4不相同可以选择更新
+                    cbUpdateAppState = 3
+                end
+            end
+        end
+    else
+	    if devinfo.getAppVersion() ~= appVersion and targetPlatform~=cc.PLATFORM_OS_WINDOWS  then
+		    cbUpdateAppState = 2
+	    end
+    end
+    if IsTishen==true then--
+    	self:preWaitOver(2)
+    elseif targetPlatform== cc.PLATFORM_OS_WINDOWS then 
+        self:preWaitOver(2)
+    else
+        local urlDown = staticData.appDownUrl
+        local apkDown = staticData.apkDownUrl
+	    if cbUpdateAppState==2 then--强制更新,选择更新        
+	        local txtDesp = ""
+	        if updateAppManager and devinfo.getAppVersionByPlatform then
+	            self:performWithDelayAni(function()--等入场动画完成
+	                updateAppManager:showDownAppBox(apkDown,urlDown,cbUpdateAppState,txtDesp)
+	            end,1)
+	        else
+                txtDesp = staticData.upVersionDesp or launcherStr.newGameVersion
+	            self.mBoxPanel:setVisible(true)
+		        self.mLogoText:setVisible(false)
+	            self.mBoxText:setString(txtDesp)
+	            self.mCloseState = 2
+	        end
+	    elseif cbUpdateAppState==3 then --选择更新
+	        local txtDesp = staticData.upVersionDesp or launcherStr.newGameFind
+	        if updateAppManager and devinfo.getAppVersionByPlatform then
+	            self:performWithDelayAni(function()--等入场动画完成
+	                updateAppManager:showDownAppBox(apkDown,urlDown,cbUpdateAppState,txtDesp,function()--gooncallback
+	                    self:preWaitOver(2)
+	                end)
+	            end,1)
+	        else
+	            self.mBoxPanel:setVisible(true)
+		        self.mLogoText:setVisible(false)
+	            self.mBoxText:setString(txtDesp)
+				self.mCloseState = 3
+	        end
+	    else
+	        if serverStatus ~= "" and serverStatus == "1" then--停服维护
+			    self.mCloseState = 1
+	            local txtDesp = serverPrompt
+	            if txtDesp=="" then 
+	                txtDesp = launcherStr.repair
+	            end
+			    self.mBoxText:setString(txtDesp)
+			    self.mBoxPanel:setVisible(true)
+			    self.mLogoText:setVisible(false)
+				self.mCloseState = 1--关闭
+	        else
+	            if serverPrompt ~= "" then--普通通告
+			        self.mBoxText:setString(serverPrompt)
+			        self.mBoxPanel:setVisible(true)
+			        self.mCloseState = 0
+	            else
+	                self:preWaitOver(2)
+		        end
+		    end
+	    end
+    end
+end
+
+function LauncherScene:ChangeToWebDownUrl(args)
+    local urlDown = staticData.appDownUrl or ""
+    local textDesp = staticData.upVersionDesp or "版本升级"
+	MultiPlatform:openURL(urlDown)
+    self:closeGameApp()
+end
+
+function LauncherScene:performWithDelayAni( callBack, time )
+    if self.Panel_wind then
+        local delay = cc.DelayTime:create(time)
+	    local sequence = cc.Sequence:create(delay,cc.CallFunc:create(callBack))
+	    self.Panel_wind:runAction(sequence)
+    end
+end
+
+
+return LauncherScene

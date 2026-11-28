@@ -1,0 +1,1327 @@
+
+
+BankUI = class("BankUI",GameUI)
+
+function BankUI:init()
+	-- to do
+	BankUI.super.init(self)
+
+	self:registEvent(EVT.BANK_UPDATE,self.bankUpdate,self)
+	self:registEvent(EVT.BANK_SHOWNAME,self.bankShowName,self)
+	self:registEvent(EVT.BANK_UPDATERECORD,self.bankUpdateRecord,self)
+	self:registEvent(EVT.BANK_TIPS,self.bankTips,self)
+	self:registEvent(EVT.BANK_TRANSFERSCORE_SUCCESS, self.bankTransferScoreSuccess,self)
+	self:registEvent(EVT.BANK_RECALL_SUCCESS, self.bankRecallSuccess,self)
+	self:registEvent(EVT.BANK_VIP_QUERY,self.QueryUserInfo,self)
+	self:registEvent(EVT.BANK_GIVE_CARD,self.onQueryUserCardInfo,self)
+	self:registEvent(EVT.BANK_GIVE_REULT,self.onGiveReults,self)
+	self:registEvent(EVT.BANK_GIVE_OUT,self.onGiveToOut,self)
+	
+	self.mRecordIndex = 1
+	self.mTableView1 = nil
+	self.mItemPanel1 = nil
+	self.mTableView2 = nil
+	self.mItemPanel2 = nil
+	self.mCellItemList = {}
+	self.mPwdState1 = 0 --0 = 隐藏 1 = 显示
+	self.mPwdState2 = 0 --0 = 隐藏 1 = 显示
+end
+
+function BankUI:onAdd(parent)
+	self.super.onAdd(self,parent)
+	BankMgr.clearGiveToOut()
+	self.ctrlMap = {}
+	self.fileName = LanguageManager.getLanguageRes("bank_mainLayer.csb")
+	local root = GlobalFun.loadUI(self.fileName, function(node)
+		self.ctrlMap[node:getName()] = node
+	end)
+	self:addCCNode(root)
+
+	root:onNodeEvent("cleanup",handler(self,self.onCleanup))
+
+	local closeBtn = self.ctrlMap["Button_close"]
+	--closeBtn:setPressedActionEnabled(true)
+	closeBtn:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			self:close()
+		end
+	end)
+
+	for i = 1,6 do
+		local pageBtn = self.ctrlMap["Button_page" .. i]
+
+		if i > 4 then
+			if PlayerMgr.getUserDate().cbMemorder == 0 then
+				pageBtn:setVisible(false)
+			end
+		end
+		pageBtn:onTouch(function(event)
+			if event.name == "began" then
+				GlobalFun.touchButtonEffect()
+			elseif event.name == "ended" then
+				if i==2 then
+					if G_LoginType == NotBoundPhone.Tourist and PlayerMgr.getUserDate().szMobilePhone == "" then   ---游客没帮手机号
+						local function bindingEvent()
+							self:showUI(eUI.UI_PlayerBinding)
+							self:close()
+						end
+						CommonMgr.showMsgBox(GlobalString.BindingStr,MsgBoxType.cancel,bindingEvent)
+						-- self:close()
+						return
+					elseif PlayerMgr.getUserDate().szMobilePhone == "" and G_LoginType == NotBoundPhone.WeiXin then	----微信没帮手机号
+						local function bindingEvent()
+							self:showUI(eUI.UI_PlayerBinding)
+							self:close()
+						end
+						CommonMgr.showMsgBox(GlobalString.BindingStr1,MsgBoxType.cancel,bindingEvent)
+						-- self:close()
+						return
+					end
+				end
+				self:onTouchPageBtn(i)
+			end
+		end)
+	end
+
+	self.mRedPoint1 = self.ctrlMap["Image_red1"]
+	self.mRedPoint2 = self.ctrlMap["Image_red2"]
+
+	self:initPage_1()
+	self:initPage_2()
+	self:initPage_3()
+	self:initPage_4()
+	-- self:initPage_5()
+	self:initPage_6()
+	self:initPage_7()
+	self:onTouchPageBtn(1)
+
+	self:bankTips(BankMgr.getRedPoint())
+end
+	
+function BankUI:onShow()
+	--GlobalFun.openWindAnim(self.mWindPanel)
+	BankMsg.sendQueryInsureInfoEvent()
+end
+
+function BankUI:onRemove()
+	self.super.onRemove(self)
+end
+
+function BankUI:onCleanup()
+	self.mCellItemList = {}
+end
+
+function BankUI:onTouchPageBtn(index)
+	for i = 1,6 do
+		local page = self.ctrlMap["Panel_page" .. i]
+		local pageBtn = self.ctrlMap["Button_page" .. i]
+		if i == index then
+			page:setVisible(true)
+			pageBtn:setBrightStyle(1)
+		else
+			page:setVisible(false)
+			pageBtn:setBrightStyle(0)
+		end
+		if i>4 and PlayerMgr.getUserDate().cbMemorder == 0 then
+			pageBtn:setVisible(false)
+		end
+	end
+	if index == 1 then
+		local score = self.ctrlMap["AtlasLabel_page1_score"]
+		score:setString(PlayerMgr.getInsureDate().lUserScore)
+
+		local insure = self.ctrlMap["AtlasLabel_page1_insure"]
+		insure:setString(PlayerMgr.getInsureDate().lUserInsure)
+
+		local Text_page2_chinese = self.ctrlMap["Text_page1_chinese"]
+		Text_page2_chinese:setString("")
+
+
+		local moneySlider = self.ctrlMap["Slider_money"]
+		moneySlider:setPercent(0)
+	elseif index == 2 then
+		local score = self.ctrlMap["AtlasLabel_page2_score"]
+		score:setString(PlayerMgr.getInsureDate().lUserScore)
+
+		local insure = self.ctrlMap["AtlasLabel_page2_insure"]
+		insure:setString(PlayerMgr.getInsureDate().lUserInsure)
+
+		local Text_page2_chinese = self.ctrlMap["Text_page2_chinese"]
+		Text_page2_chinese:setString("")
+
+		local moneySlider = self.ctrlMap["Slider_page2_money"]
+		moneySlider:setPercent(0)
+	elseif index == 3 then
+        if PlayerMgr.getUserDate().isVisitor == 1 then--游客账号
+            self.ctrlMap["Panel_page2"]:setVisible(false)
+            local function bindingEvent()
+				    self:showUI(eUI.UI_PlayerBinding,function()
+				    	self:onTouchPageBtn(1)
+					end)
+			    end
+			 	local function closeEvent(  )
+			 		self:onTouchPageBtn(1)
+			 	end   
+			CommonMgr.showMsgBox(GlobalString.BingUserZengSong,MsgBoxType.cancel,bindingEvent,closeEvent)
+        else
+            local score = self.ctrlMap["AtlasLabel_page3_score"]
+            score:setString(PlayerMgr.getInsureDate().lUserScore)
+
+            local insure = self.ctrlMap["AtlasLabel_page3_insure"]
+            insure:setString(PlayerMgr.getInsureDate().lUserInsure)
+
+            --local targetID = GlobalFun.createEditbox(self.ctrlMap["TextField_id"])
+            self.mTargetID:setString("")
+            --local giveMoney = GlobalFun.createEditbox(self.ctrlMap["TextField_money"])
+            self.mGiveMoney:setString("")
+            local targetName = self.ctrlMap["Text_nickname"]
+            targetName:setString("")
+            local chinaMoney = self.ctrlMap["Text_page3_chinese"]
+            chinaMoney:setString("")
+            -- chinaMoney:setVisible(false)
+            -- local moneySlider = self.ctrlMap["Slider_give"]
+            -- moneySlider:setPercent(0)
+        end
+	elseif index == 4 then        
+        local accessImage = self.ctrlMap["Image_access"]
+        local transImage = self.ctrlMap["Image_trans"]
+        local accessBtn = self.ctrlMap["Button_accessRecord"]
+        local transBtn = self.ctrlMap["Button_transRecord"]
+        local record1 = self.ctrlMap["Panel_record1"]
+        local record2 = self.ctrlMap["Panel_record2"]
+
+        accessBtn:setVisible(true)
+        accessImage:setVisible(true)
+        transBtn:setVisible(true)
+        transImage:setVisible(false)
+        record1:setVisible(true)
+        record2:setVisible(false)
+        BankMsg.sendAccessQueryInfoEvent()
+        self.mRecordIndex = 1
+        self.page3ChinaMoney:setString("")
+	elseif index == 5 then	
+		self.page5.userID:setString("")
+		self.page5.userName:setString("")
+		self.page5.user_id:setString("")
+		self.page5.current_score:setString("")
+		self.page5.user_day_win:setString("")
+	elseif index == 6 then
+		self.page6.Panel_baseView:setVisible(true)
+		self.page6.Panel_record:setVisible(false)
+
+		self.page6.total_card:setString("")
+		self.page6.surplus_card:setString("")
+		self.page6.userId:setString("")
+		self.page6.nickname:setString("")
+		self.page6.card_count:setString("1")
+		self.page6.today_count:setString("")   ---今日赠送数量
+		self.page6.today_give_count:setString("")   ---今日赠送领取数量
+		BankMgr.setCardChoose(-10000000)
+		BankMsg.sendExperienceCardGET()
+	end
+end
+
+function BankUI:initPage_1()
+	
+
+	local score = self.ctrlMap["AtlasLabel_page1_score"]
+	score:setString(PlayerMgr.getInsureDate().lUserScore)
+
+	local insure = self.ctrlMap["AtlasLabel_page1_insure"]
+	insure:setString(PlayerMgr.getInsureDate().lUserInsure)
+
+	local moneyText = GlobalFun.createEditbox(self.ctrlMap["TextField_money"])
+	moneyText:setString("")
+
+	local Text_page1_chinese = self.ctrlMap["Text_page1_chinese"]
+	Text_page1_chinese:setString("")
+	local moneySlider = self.ctrlMap["Slider_money"]
+	moneySlider:addEventListenerSlider(function(sender,eventType)
+		if eventType == ccui.SliderEventType.percentChanged then
+			local percent = moneySlider:getPercent()
+			local scale = percent / 100
+			local money = 0
+			-- if self.mChangeType == 1 then
+			-- 	money = math.floor(PlayerMgr.getUserDate().lUserScore * scale)
+			-- else
+				money = math.floor(PlayerMgr.getUserDate().lUserInsure * scale)
+			-- end
+			moneyText:setString(money)
+			local chinese = GlobalFun.numberToChinese(tostring(tonumber(moneyText:getString())*10000))
+			Text_page1_chinese:setString(chinese)
+		end
+	end)
+
+	moneyText:onEditHandler(function(event)
+			if event.name == "ended" then
+				if tonumber(moneyText:getString()) then
+					local chinese = GlobalFun.numberToChinese(tostring(tonumber(moneyText:getString())*10000))
+					-- if chinese ~= "" then
+						Text_page1_chinese:setString(chinese)
+					-- end
+				end
+			elseif event.name == "return" then
+				if tonumber(moneyText:getString()) then
+					local chinese = GlobalFun.numberToChinese(tostring(tonumber(moneyText:getString())*10000))
+					-- if chinese ~= "" then
+						Text_page1_chinese:setString(chinese)
+					-- end
+				end
+			end
+		end)
+
+	local okBtn = self.ctrlMap["Button_page1_ok"]
+	okBtn:setPressedActionEnabled(true)
+	okBtn:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			local money = moneyText:getString()
+
+			if money == "" then
+				CommonMgr.showCue(GlobalString.BankNumNil)
+				return
+			end
+			
+			if tonumber(money) == 0 or not GlobalFun.checkOneNum(money) then
+				CommonMgr.showCue(GlobalString.BankNumErr)
+			else
+
+				if GlobalFun.checkNumber(money) then
+					-- if self.mChangeType == 1 then
+					-- 	BankMsg.sendSaveScoreEvent(moneyText:getString())
+					-- else
+						BankMsg.sendTakeScoreEvent(moneyText:getString())
+					-- end
+					moneyText:setString("0")
+					moneySlider:setPercent(0)
+				else
+					CommonMgr.showCue(GlobalString.BankNumErr)
+				end
+			end
+		end
+	end)
+	---重置
+	local reset_btn = self.ctrlMap["Button_page1_reset"]
+	reset_btn:setPressedActionEnabled(true)
+	reset_btn:onTouch(function( event )
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			moneyText:setString(0)
+			moneyText:setString("")
+		end
+	end)
+
+	local maxBtn = self.ctrlMap["Button_page1_max"]
+	maxBtn:setPressedActionEnabled(true)
+	maxBtn:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			moneySlider:setPercent(100)
+			-- if self.mChangeType == 1 then
+			-- 	moneyText:setString(PlayerMgr.getUserDate().lUserScore)
+			-- else
+			moneyText:setString(PlayerMgr.getUserDate().lUserInsure)
+			-- end
+			local chinese = GlobalFun.numberToChinese(tostring(tonumber(moneyText:getString())*10000))
+			Text_page1_chinese:setString(chinese)
+		end
+	end)
+end
+
+function BankUI:initPage_2()
+	
+
+	local score = self.ctrlMap["AtlasLabel_page2_score"]
+	score:setString(PlayerMgr.getInsureDate().lUserScore)
+
+	local insure = self.ctrlMap["AtlasLabel_page2_insure"]
+	insure:setString(PlayerMgr.getInsureDate().lUserInsure)
+
+	local moneyText = GlobalFun.createEditbox(self.ctrlMap["TextField_page2_money"])
+	moneyText:setString("")
+
+	local Text_page1_chinese = self.ctrlMap["Text_page2_chinese"]
+	Text_page1_chinese:setString("")
+	local moneySlider = self.ctrlMap["Slider_page2_money"]
+	moneySlider:addEventListenerSlider(function(sender,eventType)
+		if eventType == ccui.SliderEventType.percentChanged then
+			local percent = moneySlider:getPercent()
+			local scale = percent / 100
+			local money = 0
+			-- if self.mChangeType == 1 then
+				money = math.floor(PlayerMgr.getUserDate().lUserScore * scale)
+			-- else
+				-- money = math.floor(PlayerMgr.getUserDate().lUserInsure * scale)
+			-- end
+			moneyText:setString(money)
+			local chinese = GlobalFun.numberToChinese(tostring(tonumber(moneyText:getString())*10000))
+			Text_page1_chinese:setString(chinese)
+		end
+	end)
+
+	moneyText:onEditHandler(function(event)
+			if event.name == "ended" then
+				if tonumber(moneyText:getString()) then
+					local chinese = GlobalFun.numberToChinese(tostring(tonumber(moneyText:getString())*10000))
+					-- if chinese ~= "" then
+						Text_page1_chinese:setString(chinese)
+					-- end
+				end
+			elseif event.name == "return" then
+				if tonumber(moneyText:getString()) then
+					local chinese = GlobalFun.numberToChinese(tostring(tonumber(moneyText:getString())*10000))
+					-- if chinese ~= "" then
+						Text_page1_chinese:setString(chinese)
+					-- end
+				end
+			end
+		end)
+
+	local okBtn = self.ctrlMap["Button_page2_ok"]
+	okBtn:setPressedActionEnabled(true)
+	okBtn:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			local money = moneyText:getString()
+
+			if money == "" then
+				CommonMgr.showCue(GlobalString.BankNumNil)
+				return
+			end
+			
+			if tonumber(money) == 0 or not GlobalFun.checkOneNum(money) then
+				CommonMgr.showCue(GlobalString.BankNumErr)
+			else
+
+				if GlobalFun.checkNumber(money) then
+					-- if self.mChangeType == 1 then
+						BankMsg.sendSaveScoreEvent(moneyText:getString())
+					-- else
+						-- BankMsg.sendTakeScoreEvent(moneyText:getString())
+					-- end
+					moneyText:setString("0")
+					moneySlider:setPercent(0)
+				else
+					CommonMgr.showCue(GlobalString.BankNumErr)
+				end
+			end
+		end
+	end)
+	---重置
+	local reset_btn = self.ctrlMap["Button_page2_reset"]
+	reset_btn:setPressedActionEnabled(true)
+	reset_btn:onTouch(function( event )
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			moneySlider:setPercent(0)
+			moneyText:setString("")
+		end
+	end)
+
+	local maxBtn = self.ctrlMap["Button_page2_max"]
+	maxBtn:setPressedActionEnabled(true)
+	maxBtn:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			moneySlider:setPercent(100)
+			-- if self.mChangeType == 1 then
+			moneyText:setString(PlayerMgr.getUserDate().lUserScore)
+			-- else
+			-- moneyText:setString(PlayerMgr.getUserDate().lUserInsure)
+			-- end
+			local chinese = GlobalFun.numberToChinese(tostring(tonumber(moneyText:getString())*10000))
+			Text_page1_chinese:setString(chinese)
+		end
+	end)
+end
+
+function BankUI:initPage_3()
+	local score = self.ctrlMap["AtlasLabel_page3_score"]
+	score:setString(PlayerMgr.getInsureDate().lUserScore)
+
+	local insure = self.ctrlMap["AtlasLabel_page3_insure"]
+	insure:setString(PlayerMgr.getInsureDate().lUserInsure)
+
+	self.mTargetID = GlobalFun.createEditbox(self.ctrlMap["TextField_id"])
+
+	self.mTargetID:onEditHandler(function(event)
+			if event.name == "ended" then
+				local id = tonumber(self.mTargetID:getString())
+				BankMsg.sendRequestUserInfoEvent(id)
+			elseif event.name == "return" then
+				local id = tonumber(self.mTargetID:getString())
+				BankMsg.sendRequestUserInfoEvent(id)
+			end
+		end)
+
+	self.page3ChinaMoney = self.ctrlMap["Text_page3_chinese"]
+
+	self.mGiveMoney = GlobalFun.createEditbox(self.ctrlMap["TextField_page3_money"])
+	self.mGiveMoney:setMaxLength(8)
+	self.mGiveMoney:onEditHandler(function(event)
+			if event.name == "ended" then
+				if tonumber(self.mGiveMoney:getString()) then
+					local chinese = GlobalFun.numberToChinese(tostring(tonumber(self.mGiveMoney:getString())*10000))
+					-- if chinese ~= "" then
+						self.page3ChinaMoney:setString(chinese)
+					-- end
+				end
+			elseif event.name == "return" then
+				if tonumber(self.mGiveMoney:getString()) then
+					local chinese = GlobalFun.numberToChinese(tostring(tonumber(self.mGiveMoney:getString())*10000))
+					-- if chinese ~= "" then
+						self.page3ChinaMoney:setString(chinese)
+					-- end
+				end
+			end
+		end)
+	-- chinaMoney:setVisible(false)
+
+	local targetName = self.ctrlMap["Text_nickname"]	
+
+	local scoreSetps = {16.5,33,165,495,825}
+    if PlayerMgr.getUserDate().cbMemorder > 0 then--vip
+        scoreSetps = {15,30,75,150,750}
+    end
+	-- local rens = self.ctrlMap["Panel_page2"]:getChildren()
+	-- assert(rens)
+	for i=1,#scoreSetps do
+		-- local btn = GlobalFun.FindNode2Name(self.ctrlMap["Panel_page2"],"Button_"..scoreSetps[i].."w")
+		local btn = GlobalFun.FindNode2Name(self.ctrlMap["Panel_page3"],"Button_"..i.."w")
+		local text = btn:getChildByName("Text_" .. i)
+		if scoreSetps[i]%1 ~= 0 then
+			text:setString(string.format(GlobalString.CattleBet,scoreSetps[i]))
+		else
+			text:setString(string.format(GlobalString.BJBetStr,scoreSetps[i]))
+		end
+		
+		if btn then
+			btn:onTouch(function(event)
+				if event.name == "began" then
+					GlobalFun.touchButtonEffect()
+				elseif event.name == "ended" then
+					local score = 0
+					local scoreStr = self.mGiveMoney:getString()
+					if scoreStr ~= "" then
+						score = tonumber(scoreStr)
+					end
+					score = score + scoreSetps[i]
+					self.mGiveMoney:setString(score)
+					local chinese = GlobalFun.numberToChinese(tostring(score*10000))
+					-- printToLog("BankUI:initPage_2 ~~~~~~~~~~~~~~~~~~~~~ chinese = " .. chinese)
+					-- if chinese ~= "" then
+						self.page3ChinaMoney:setString(chinese)
+					-- end
+				end
+			end)
+		end
+	end
+
+	local btn_clear = self.ctrlMap["Button_page3_clear"]
+	btn_clear:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			self.mGiveMoney:setString(0)
+            self.mTargetID:setString("")
+			--local chinese = GlobalFun.numberToChinese(tostring(0))
+			-- if chinese ~= "" then
+				self.page3ChinaMoney:setString("")
+			-- end
+		end
+	end)
+
+	local giveBtn = self.ctrlMap["Button_page3_give"]
+	giveBtn:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			local scoreStr = self.mGiveMoney:getString()
+			if scoreStr == "" then
+				CommonMgr.showCue(GlobalString.BankNumNil)
+				return
+			end
+			local score = tonumber(scoreStr)*10000
+			if score == 0 or not GlobalFun.checkOneNum(scoreStr) then
+				CommonMgr.showCue(GlobalString.BankNumErr)
+				return
+			elseif not GlobalFun.checkNumber(tostring(score)) then
+				CommonMgr.showCue(GlobalString.BankNumErr)
+				return
+			end
+			local name = targetName:getString()
+			local id = self.mTargetID:getString()
+			if id == "" then
+				CommonMgr.showCue(GlobalString.BankTransIdErr)
+				return
+			end
+			id = tonumber(id)
+			if id == PlayerMgr.getUserDate().dwUserID then
+				CommonMgr.showCue(GlobalString.BankTransIDErr1)
+				return
+			end
+			if score > 0 and score <= PlayerMgr.getInsureDate().lUserInsure then
+				local function transConfirm()
+					BankMsg.sendTransferScoreEvent(score,name,id)
+					self.mGiveMoney:setString("0")
+					-- moneySlider:setPercent(0)
+                    self.mTargetID:setString("")
+					--local chinese = GlobalFun.numberToChinese(tostring(0))
+					-- if chinese ~= "" then
+						self.page3ChinaMoney:setString("")
+					-- end
+				end
+				CommonMgr.showMsgBox(string.format(GlobalString.BankTransConfirm,id,name,tostring(score)),MsgBoxType.cancel,transConfirm)
+			else
+				if score <= 0 then
+					CommonMgr.showCue(GlobalString.BankNumErr)
+				elseif score > PlayerMgr.getInsureDate().lUserInsure then
+					CommonMgr.showMsgBox(GlobalString.BankNotEnough,MsgBoxType.normal) 
+				end
+			end
+		end
+	end)
+end
+
+function BankUI:initPage_4()
+
+	local accessBtn = self.ctrlMap["Button_accessRecord"]
+	local transBtn = self.ctrlMap["Button_transRecord"]
+	local accessImage = self.ctrlMap["Image_access"]
+	local transImage = self.ctrlMap["Image_trans"]
+	local record1 = self.ctrlMap["Panel_record1"]
+	local record2 = self.ctrlMap["Panel_record2"]
+	local allGetBtn = self.ctrlMap["Button_allget"]
+
+	accessBtn:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			transImage:setVisible(false)
+			accessImage:setVisible(true)
+			record1:setVisible(true)
+			record2:setVisible(false)
+			BankMsg.sendAccessQueryInfoEvent()
+			self.mRecordIndex = 1
+		end
+	end)
+
+	transBtn:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			transImage:setVisible(true)
+			accessImage:setVisible(false)
+			record1:setVisible(false)
+			record2:setVisible(true)
+			BankMsg.sendTransQueryInfoEvent()
+			self.mRecordIndex = 2
+			printToLog("BankUI:initPage_3 ~~~~~~~~~~~~~~~~~~~~~ transBtn")
+		end
+	end)
+
+	allGetBtn:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			BankMgr.getAllRecordScore()
+		end
+	end)
+
+	local tablePanel1 = self.ctrlMap["Panel_table1"]
+	self.mItemPanel1 = self.ctrlMap["Panel_model1"]
+    self.mItemPanel1:setVisible(false)
+
+	self.mTableView1 = GlobalFun.createTableView(tablePanel1)
+	self.mTableView1:registerScriptHandler( handler(self, self.cellSizeForTable1), cc.TABLECELL_SIZE_FOR_INDEX)
+	self.mTableView1:registerScriptHandler( handler(self, self.tableCellAtIndex1), cc.TABLECELL_SIZE_AT_INDEX)
+	self.mTableView1:registerScriptHandler( handler(self, self.numberOfCellsInTableView1), cc.NUMBER_OF_CELLS_IN_TABLEVIEW)
+	self.mTableView1:reloadData()
+
+	local tablePanel2 = self.ctrlMap["Panel_table2"]
+	self.mItemPanel2 = self.ctrlMap["Panel_model2"]
+    self.mItemPanel2:setVisible(false)
+
+	self.mTableView2 = GlobalFun.createTableView(tablePanel2)
+	self.mTableView2:registerScriptHandler( handler(self, self.cellSizeForTable2), cc.TABLECELL_SIZE_FOR_INDEX)
+	self.mTableView2:registerScriptHandler( handler(self, self.tableCellAtIndex2), cc.TABLECELL_SIZE_AT_INDEX)
+	self.mTableView2:registerScriptHandler( handler(self, self.numberOfCellsInTableView2), cc.NUMBER_OF_CELLS_IN_TABLEVIEW)
+	self.mTableView2:reloadData()
+    
+    --普通玩家
+    local zhuanzhangTip = self.ctrlMap["Panel_record2"]:getChildByName("Text_ps")
+    if PlayerMgr.getUserDate().cbMemorder > 0 then
+		zhuanzhangTip:setVisible(false)
+        return;
+    end
+end
+
+-- tableview
+function BankUI:cellSizeForTable1(view, idx)  
+    local itemSize = self.mItemPanel1:getContentSize() 
+    return itemSize.width,itemSize.height  
+end  
+
+function BankUI:numberOfCellsInTableView1(view)  
+	local size = 0
+	size = #BankMgr.getAccessRecord()
+	-- if self.mRecordIndex == 1 then
+	-- 	size = #BankMgr.getAccessRecord()
+	-- else
+	-- 	size = #BankMgr.getTransRecord()
+	-- end
+    return size
+end  
+
+function BankUI:tableCellAtIndex1(view, idx)  
+    local index = idx + 1
+
+    local cell,cellItem = GlobalFun.tableViewCreateCell(view,self.mItemPanel1)
+    if cellItem == nil then
+    	printToLog("BankUI:tableCellAtIndex ~~~~~~~~~~~~~~~ cellItem is nil !!!")
+    end
+
+    local dataList = BankMgr.getAccessRecord()
+ --    if self.mRecordIndex == 1 then
+	-- 	dataList = BankMgr.getAccessRecord()
+	-- else
+	-- 	dataList = BankMgr.getTransRecord()
+	-- end
+    local data = dataList[index]
+    GlobalFun.printTableEx(data)
+    self:setCellItemInfo1(cellItem,data,index) 
+  
+    return cell  
+end  
+
+function BankUI:setCellItemInfo1(cellItem,data,index)
+	if cellItem == nil or data == nil then
+		return
+	end
+
+	-- local typebg = cellItem:getChildByName("Image_typebg")
+	-- local typeimage = cellItem:getChildByName("Image_type")
+	local typestr = cellItem:getChildByName("Text_typestr")
+	local num = cellItem:getChildByName("Text_number")
+	-- local str = cellItem:getChildByName("Text_str")
+	local time = cellItem:getChildByName("Text_time")
+    local bankLeft = cellItem:getChildByName("Text_left")
+    bankLeft:setString(data.SourceBank)
+	if data.cbType == 1 then
+		-- typebg:loadTexture("bank/image_typebg1.png")
+		-- typeimage:loadTexture("bank/imagetext_type1.png")
+		typestr:setString(GlobalString.BankAccessType1)
+		num:setString("+" .. data.lScore)
+		num:setColor(cc.c3b(0,255,0))
+	else
+		-- typebg:loadTexture("bank/image_typebg2.png")
+		-- typeimage:loadTexture("bank/imagetext_type2.png")
+		typestr:setString(GlobalString.BankAccessType2)
+		num:setString("-" .. data.lScore)
+		num:setColor(cc.c3b(255,255,0))
+	end
+	-- str:setString(GlobalString.BankAccessStr .. data.SourceBank)
+
+	time:setString(string.format(GlobalString.BankRecordTime,data.wMonth,data.wDay,data.wHour,data.wMinute,data.wSecond))
+end
+
+-- tableview
+function BankUI:cellSizeForTable2(view, idx)  
+    local itemSize = self.mItemPanel2:getContentSize() 
+    return itemSize.width,itemSize.height  
+end  
+
+function BankUI:numberOfCellsInTableView2(view)  
+	local size = 0
+	size = #BankMgr.getTransRecord()
+	-- if self.mRecordIndex == 1 then
+	-- 	size = #BankMgr.getAccessRecord()
+	-- else
+	-- 	size = #BankMgr.getTransRecord()
+	-- end
+    return size
+end  
+
+function BankUI:tableCellAtIndex2(view, idx)  
+    local index = idx + 1
+
+    local cell,cellItem = GlobalFun.tableViewCreateCell(view,self.mItemPanel2)
+    if cellItem == nil then
+    	printToLog("BankUI:tableCellAtIndex ~~~~~~~~~~~~~~~ cellItem is nil !!!")
+    end
+
+    local dataList = BankMgr.getTransRecord()
+ --    if self.mRecordIndex == 1 then
+	-- 	dataList = BankMgr.getAccessRecord()
+	-- else
+	-- 	dataList = BankMgr.getTransRecord()
+	-- end
+    local data = dataList[index]
+    -- GlobalFun.printTableEx(data)
+    self:setCellItemInfo2(cellItem,data,index) 
+    if not cellItem.isCreate then
+  		cellItem.isCreate = true
+  		table.insert(self.mCellItemList, cellItem)
+  	end
+  
+    return cell  
+end  
+
+function BankUI:setCellItemInfo2(cellItem,data,index)
+	if cellItem == nil or data == nil then
+		return
+	end
+
+	-- local typebg = cellItem:getChildByName("Image_typebg")
+	local typestr = cellItem:getChildByName("Text_typestr")
+	local num = cellItem:getChildByName("Text_number")
+	local sendId = cellItem:getChildByName("Text_SendId")
+    local targetId = cellItem:getChildByName("Text_TargetId")
+    
+	local time = cellItem:getChildByName("Text_time")
+	local getBtn = cellItem:getChildByName("Button_recordget")
+	local recallBtn = cellItem:getChildByName("btnCheHui")--撤回
+	local getimage = cellItem:getChildByName("Image_geted")
+    local waitget = cellItem:getChildByName("Image_wGeting")
+    waitget:setVisible(false)
+    getimage:setVisible(false)
+    recallBtn:setVisible(false)
+	--local recallimage = cellItem:getChildByName("Image_recall")
+
+	getBtn:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			BankMsg.sendGetTransferScoreEvent(data.wRecordID)
+		end
+	end)
+
+	recallBtn:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			BankMsg.sendRecallEvent(data.wRecordID)
+		end
+	end)
+	getimage:setVisible(false)
+	getBtn:setVisible(false)
+
+	if data.dwTargetGameID == PlayerMgr.getUserDate().dwUserID then
+		-- typebg:loadTexture("bank/image_typebg1.png")
+		--typeimage:setString("转入")
+		typestr:setString(GlobalString.BankTransType1)
+		num:setString("+"..data.lScore)
+		num:setColor(cc.c3b(0,255,0))
+        sendId:setColor(cc.c3b(0,255,0))
+		sendId:setString( data.dwSourceGameID)        
+        targetId:setString( data.dwTargetGameID)
+        targetId:setColor(cc.c3b(255,255,255))
+        recallBtn:setVisible(false)
+		if data.TransferScore > 0 then
+			getBtn:setVisible(true)
+			--recallimage:setVisible(false)
+			getimage:setVisible(false)
+		else
+			getBtn:setVisible(false)
+			getimage:setVisible(true)
+			--recallimage:setVisible(false)
+		end
+
+	else--转出
+		--typeimage:loadTexture("bank/imagetext_type4.png")
+		typestr:setString(GlobalString.BankTransType2)
+		num:setString("-"..data.lScore)
+		num:setColor(cc.c3b(255,0,0))
+        sendId:setColor(cc.c3b(255,255,255))
+        sendId:setString( data.dwSourceGameID)
+        targetId:setColor(cc.c3b(0,255,0))
+        targetId:setString( data.dwTargetGameID)
+        waitget:setVisible(false)
+        local memberorder = PlayerMgr.getUserDate().cbMemorder
+		if data.TransferScore > 0 then--and BankMgr.getRecallPower() then
+						
+			--recallimage:setVisible(false)
+            if memberorder == 10 then--vip
+                recallBtn:setVisible(true)
+            else
+                waitget:setVisible(true)
+            end
+            --
+            getBtn:setVisible(false)
+			getimage:setVisible(false)
+		else
+			recallBtn:setVisible(false)
+            --recallimage:setVisible(false)
+			getBtn:setVisible(false)			
+			getimage:setVisible(true)
+		end
+	end
+
+	time:setString(string.format(GlobalString.BankRecordTime,data.wMonth,data.wDay,data.wHour,data.wMinute,data.wSecond))
+
+	cellItem.recordid = data.wRecordID
+end
+
+function BankUI:initPage_5()
+	self.mOldPass = GlobalFun.createEditbox(self.ctrlMap["TextField_oldpwd"])
+	self.mNewPass = GlobalFun.createEditbox(self.ctrlMap["TextField_newpwd"])
+
+	local modifyBtn = self.ctrlMap["Button_reset"]
+	modifyBtn:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+
+			local oldpass = self.mOldPass:getString()
+			local newpass = self.mNewPass:getString()
+
+			if oldpass == "" or newpass == "" then
+				CommonMgr.showCue(GlobalString.BankPassErr)
+				return
+			end
+
+			if not GlobalFun.checkChar(oldpass) or not GlobalFun.checkChar(newpass) then
+				CommonMgr.showCue(GlobalString.LoginPwdNumErr)
+				return
+			end
+
+			if newpass == oldpass then
+				CommonMgr.showCue(GlobalString.BankChangePassErr)
+				return
+			end
+
+			local pwdlen = string.len(newpass)
+			if pwdlen < 6 or pwdlen > 31 then
+				CommonMgr.showCue(GlobalString.LoginPwdLenErr)
+				return
+			end
+
+			BankMsg.sendInsureEnablePassEvent(2,oldpass,newpass,"")
+			self.mOldPass:setString("")
+			self.mNewPass:setString("")
+		end
+	end)
+
+	self.pwdStateImg1 = self.ctrlMap["Image_pwdstate1"]
+	self.pwdStateImg1:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			self:updatePwdState1()
+		end
+	end)
+
+	self.pwdStateImg2 = self.ctrlMap["Image_pwdstate2"]
+	self.pwdStateImg2:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			self:updatePwdState2()
+		end
+	end)
+end
+function BankUI:initPage_6()
+	self.page5 = {}
+	self.page5.userID = GlobalFun.createEditbox(self.ctrlMap["TextField_userIDPage5"])
+
+	self.page5.userName = self.ctrlMap["txt_username"]
+	self.page5.user_id = self.ctrlMap["txt_userID"]
+	self.page5.current_score = self.ctrlMap["txt_userScore"]
+	self.page5.user_day_win = self.ctrlMap["txt_userDayWin"]
+
+	self.page5.mTablePanel = self.ctrlMap["Panel_TableView"]
+	self.page5.mTableView = GlobalFun.createTableView(self.page5.mTablePanel)
+	self.page5.mTableView:registerScriptHandler( handler(self, self.tableCellTouched5), cc.TABLECELL_TOUCHED)
+	self.page5.mTableView:registerScriptHandler( handler(self, self.cellSizeForTable5), cc.TABLECELL_SIZE_FOR_INDEX)
+	self.page5.mTableView:registerScriptHandler( handler(self, self.tableCellAtIndex5), cc.TABLECELL_SIZE_AT_INDEX)
+	self.page5.mTableView:registerScriptHandler( handler(self, self.numberOfCellsInTableView5), cc.NUMBER_OF_CELLS_IN_TABLEVIEW)
+
+	self.page5.mModel = self.ctrlMap["Panel_cellView"]
+	self.page5.mTableView:reloadData()
+
+	local btn_query = self.ctrlMap["Button_queryPage5"]
+	btn_query:onTouch(function(event)
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			local userid = self.page5.userID:getText()
+			if tonumber(userid) then
+				BankMgr.setGiveRecord(nil)
+				self.page5.mTableView:reloadData()
+				BankMsg.sendVipQueryUserInfo(userid)
+			else
+				CommonMgr.showCue(GlobalString.BankGiveUserId)
+				return	
+			end
+		end
+	end)
+end
+
+function BankUI:tableCellTouched5(view, cell)
+end
+
+function BankUI:cellSizeForTable5(view, idx)
+	local itemSize = self.page5.mModel:getContentSize() 
+    return itemSize.width,itemSize.height  
+end
+
+function BankUI:numberOfCellsInTableView5(view) 
+    return #BankMgr.getGiveRecord()
+end
+
+function BankUI:tableCellAtIndex5(view, idx)  
+    local index = idx + 1
+
+    local cell,cellItem = GlobalFun.tableViewCreateCell(view,self.page5.mModel)
+    cell.index = index
+
+    local dataList = BankMgr.getGiveRecord()
+    local data = dataList[index]
+    self:setCellItemInfo5(cellItem,data,index) 
+  
+    return cell  
+end  
+
+function BankUI:setCellItemInfo5(cellItem,data,index)
+	if cellItem == nil or data == nil then
+		return
+	end
+	local gameName = cellItem:getChildByName("Text_gamename")
+	local scroe = cellItem:getChildByName("Text_cell_score")
+	local win_scroe = cellItem:getChildByName("Text_cell_score_win")
+	local today = cellItem:getChildByName("Text_cell_day")
+	gameName:setString(data.game_room)
+	scroe:setString(data.SrcScore)
+	local str = data.ChangeScore
+	if data.ChangeScore > 0 then
+		str = "+"..data.ChangeScore
+	end
+	win_scroe:setString(str)
+	today:setString(data.Year.."/"..data.Month.."/"..data.Day.." "..data.Hour..":"..data.Minute..":"..data.Second)
+end
+
+function BankUI:initPage_7()
+	self.page6 = {}
+	self.page6.Panel_baseView = self.ctrlMap["Panel_baseView"]
+	self.page6.Panel_record = self.ctrlMap["Panel_record"]
+	self.page6.total_card = self.ctrlMap["txt_total_card"]
+	self.page6.surplus_card = self.ctrlMap["txt_surplus_card"]
+	self.page6.userId = GlobalFun.createEditbox(self.ctrlMap["TextField_userIDPage6"])
+	self.page6.nickname = self.ctrlMap["Text_give_namePage"]
+	self.page6.card_count = GlobalFun.createEditbox(self.ctrlMap["Text_give_card_count"])
+	self.page6.today_count = self.ctrlMap["today_count"]   ---今日赠送数量
+	self.page6.today_give_count = self.ctrlMap["today_surplus_count"]   ---今日赠送领取数量
+
+	self.ctrlMap["Text_TID"]:setString(PlayerMgr.getUserDate().dwUserID)
+	self.ctrlMap["Text_T_nickName"]:setString(PlayerMgr.getUserDate().szNickName)
+
+	self.page6.mTablePanel = self.ctrlMap["Panel_recordView"]
+	self.page6.mTableView = GlobalFun.createTableView(self.page6.mTablePanel)
+	self.page6.mTableView:registerScriptHandler( handler(self, self.tableCellTouched6), cc.TABLECELL_TOUCHED)
+	self.page6.mTableView:registerScriptHandler( handler(self, self.cellSizeForTable6), cc.TABLECELL_SIZE_FOR_INDEX)
+	self.page6.mTableView:registerScriptHandler( handler(self, self.tableCellAtIndex6), cc.TABLECELL_SIZE_AT_INDEX)
+	self.page6.mTableView:registerScriptHandler( handler(self, self.numberOfCellsInTableView6), cc.NUMBER_OF_CELLS_IN_TABLEVIEW)
+
+	self.page6.mModel = self.ctrlMap["record_cell"]
+	self.page6.mTableView:reloadData()
+	
+	local Button_give_record = self.ctrlMap["Button_give_record"]
+	local Button_give = self.ctrlMap["Button_page6_give"]
+	local Button_add = self.ctrlMap["Button_page6_add"]
+	local Button_del = self.ctrlMap["Button_page6_del"]
+	local Button_hide = self.ctrlMap["Button_hide"]
+	local Button_queryPage6 = self.ctrlMap["Button_queryPage6"]
+
+	Button_give_record:onTouch(function( event )
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			BankMgr.clearGiveToOut()
+			BankMsg:sendCmdQueryGivewRecord( tonumber(PlayerMgr.getUserDate().dwUserID))
+		end
+	end)
+
+	Button_queryPage6:onTouch(function( event )
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			---查玩家昵称
+			local userId = self.page6.userId:getText()
+			if tonumber(userId) then
+				BankMsg.sendRequestUserInfoEvent(tonumber(userId))
+			else
+				CommonMgr.showCue(GlobalString.BankTransIdErr)
+			end
+		end
+	end)
+
+	Button_give:onTouch(function( event )
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			---发送赠送消息
+			local cardCount = self.page6.card_count:getString()
+			local userId = self.page6.userId:getText()
+			local username = self.page6.nickname:getString()
+			local surplus_card = self.page6.surplus_card:getString()
+			if tonumber(cardCount) > tonumber(surplus_card) then
+				CommonMgr.showCue(GlobalString.BankGiveCardError)
+				return
+			elseif tonumber(userId) and tonumber(cardCount) and tonumber(cardCount) > 0 then
+				---发生赠送消息
+				BankMsg.sendExperienceCardGive(tonumber(userId),username,tonumber(cardCount))
+			else
+				if not tonumber(userId) then
+					CommonMgr.showCue(GlobalString.BankGiveUserId)
+					return
+				end
+				CommonMgr.showCue(GlobalString.BankGiveCardError2)
+				return
+				
+			end
+		end
+	end)
+
+	Button_add:onTouch(function( event )
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			---卡数量增加
+			local count = tonumber(self.page6.card_count:getString())
+			if count then
+				BankMgr.setAssignment(count)
+			end
+			BankMgr.setCardChoose(1)
+			self.page6.card_count:setString(BankMgr.getGiveCard())
+		end
+	end)
+
+	Button_del:onTouch(function( event )
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			---卡数量减少
+			local count = tonumber(self.page6.card_count:getString())
+			if count then
+				BankMgr.setAssignment(count)
+			end
+			BankMgr.setCardChoose(-1)
+			self.page6.card_count:setString(BankMgr.getGiveCard())
+		end
+	end)
+
+	Button_hide:onTouch(function( event )
+		if event.name == "began" then
+			GlobalFun.touchButtonEffect()
+		elseif event.name == "ended" then
+			self.page6.Panel_record:setVisible(false)
+			self.page6.Panel_baseView:setVisible(true)
+		end
+	end)
+end
+
+function BankUI:tableCellTouched6(view, cell)
+end
+
+function BankUI:numberOfCellsInTableView6(view)
+	return #BankMgr.getGiveToOut()
+end
+
+function BankUI:cellSizeForTable6(view, index)
+	local itemSize = self.page6.mModel:getContentSize() 
+    return itemSize.width,itemSize.height  
+end
+
+function BankUI:tableCellAtIndex6(view,idx)
+	local index = idx + 1
+
+    local cell,cellItem = GlobalFun.tableViewCreateCell(view,self.page6.mModel)
+    cell.index = index
+
+    local dataList = BankMgr.getGiveToOut()
+    local data = dataList[index]
+    self:setCellItemInfo6(cellItem,data,index) 
+  
+    return cell 
+end
+
+function BankUI:setCellItemInfo6(cellItem,data,index)
+	local give_record_date = cellItem:getChildByName("Text_record_date")
+	local give_record_userId = cellItem:getChildByName("Text_record_userId")
+	local give_record_username = cellItem:getChildByName("Text_record_username")
+	local give_record_score = cellItem:getChildByName("Text_record_score")
+
+	give_record_date:setString(data.Year.."/"..data.Month.."/"..data.Day.." "..data.Hour..":"..data.Minute..":"..data.Second)
+	give_record_userId:setString(data.TargetGameID)
+	give_record_username:setString(data.TargetNickName)
+	give_record_score:setString(data.GiveCardCount)
+end
+
+function BankUI:bankUpdate()
+
+	local score1 = self.ctrlMap["AtlasLabel_page1_score"]
+	score1:setString(PlayerMgr.getInsureDate().lUserScore)
+
+	local insure1 = self.ctrlMap["AtlasLabel_page1_insure"]
+	insure1:setString(PlayerMgr.getInsureDate().lUserInsure)
+
+	local score2 = self.ctrlMap["AtlasLabel_page2_score"]
+	score2:setString(PlayerMgr.getInsureDate().lUserScore)
+
+	local insure2 = self.ctrlMap["AtlasLabel_page2_insure"]
+	insure2:setString(PlayerMgr.getInsureDate().lUserInsure)
+    
+    local score3 = self.ctrlMap["AtlasLabel_page3_score"]
+	score3:setString(PlayerMgr.getInsureDate().lUserScore)
+
+	local insure3 = self.ctrlMap["AtlasLabel_page3_insure"]
+	insure3:setString(PlayerMgr.getInsureDate().lUserInsure)
+
+end
+
+function BankUI:bankShowName(name)
+	if name == "" then
+		CommonMgr.showCue(GlobalString.BankFindUserErr)
+	else
+		local targetName = self.ctrlMap["Text_nickname"]
+		targetName:setString(name)
+		self.page6.nickname:setString(name)
+	end
+end
+
+function BankUI:bankUpdateRecord(index)
+	if index == 1 then
+		self.mTableView1:reloadData()
+	else
+		self.mTableView2:reloadData()
+	end
+end
+
+function BankUI:bankTips(tips)
+	if tips == 0 then
+		self.mRedPoint1:setVisible(false)
+		self.mRedPoint2:setVisible(false)
+	else
+		self.mRedPoint1:setVisible(true)
+		self.mRedPoint2:setVisible(true)
+	end
+end
+
+function BankUI:bankTransferScoreSuccess(recordid)
+    printToLog("BankUI:bankTransferScoreSuccess ~~~~~~~~~~~~~~~ recordid = " .. recordid)
+	for i = 1,#self.mCellItemList do
+		local cellItem = self.mCellItemList[i]
+		printToLog("BankUI:bankTransferScoreSuccess ~~~~~~~~~~~~~~~ i = " .. i ..  " cellItem.recordid = " .. cellItem.recordid)
+		if cellItem.recordid == recordid then
+			local getBtn = cellItem:getChildByName("Button_recordget")
+			local getimage = cellItem:getChildByName("Image_geted")
+            local recallBtn = cellItem:getChildByName("btnCheHui")--撤回
+			-- local recallimage = cellItem:getChildByName("Image_recall")
+			if ret == 0 or ret == 2 then
+				getimage:setVisible(true)
+				getBtn:setVisible(false)
+				recallBtn:setVisible(false)
+				-- recallimage:setVisible(false)
+			elseif ret == 3 then--撤回
+				self.mTableView2:reloadData()
+			end
+		end
+	end    
+end
+
+
+function BankUI:bankRecallSuccess(recordid, ret)
+	printToLog("BankUI:bankTransferScoreSuccess ~~~~~~~~~~~~~~~ recordid = " .. recordid)
+	for i = 1,#self.mCellItemList do
+		local cellItem = self.mCellItemList[i]
+		printToLog("BankUI:bankTransferScoreSuccess ~~~~~~~~~~~~~~~ i = " .. i ..  " cellItem.recordid = " .. cellItem.recordid)
+		if cellItem.recordid == recordid then
+			local getBtn = cellItem:getChildByName("Button_recordget")
+			local getimage = cellItem:getChildByName("Image_get")
+			local recallBtn = cellItem:getChildByName("Button_recall")
+			local recallimage = cellItem:getChildByName("Image_recall")
+			if ret == 0 or ret == 3 then
+				getimage:setVisible(false)
+				getBtn:setVisible(false)
+				recallBtn:setVisible(false)
+				recallimage:setVisible(true)
+			elseif ret == 2 then
+				getimage:setVisible(true)
+				getBtn:setVisible(false)
+				recallBtn:setVisible(false)
+				recallimage:setVisible(false)
+			end 
+		end
+	end
+end
+
+function BankUI:QueryUserInfo( data )
+	self.page5.userName:setString(data.NickName)
+	self.page5.user_id:setString(data.TargetUserID)
+	self.page5.current_score:setString(data.UserScore)
+	self.page5.user_day_win:setString(data.TodayWinOrLose)
+	self.page5.mTableView:reloadData()
+end
+
+function BankUI:onQueryUserCardInfo( data )
+	self.page6.total_card:setString(data.AllCardCount)
+	self.page6.surplus_card:setString(data.SurplusCount)
+	self.page6.today_count:setString(data.TodayGiveCardCount)
+	self.page6.today_give_count:setString(data.TodayReceiveCardCount)
+end
+----赠送结果
+function BankUI:onGiveReults( msg )
+	if msg.Enabled==0 then
+		BankMsg.sendExperienceCardGET()
+		self.page6.userId:setString("")
+		self.page6.nickname:setString("")
+		self.page6.card_count:setString("1")
+		BankMgr.setCardChoose(-10000000)
+		CommonMgr.showMsgBox(msg.DescribeString)
+	end
+end
+
+function BankUI:onGiveToOut( ... )
+	self.page6.Panel_record:setVisible(true)
+	self.page6.Panel_baseView:setVisible(false)
+	self.page6.mTableView:reloadData()
+end
+
+
+function BankUI:updatePwdState1()
+	if self.mPwdState1 == 0 then
+		self.mPwdState1 = 1
+		self.mOldPass:setInputFlag(cc.EDITBOX_INPUT_FLAG_INITIAL_CAPS_SENTENCE)
+		self.pwdStateImg1:loadTexture("common/img_pwd_open.png")
+	else
+		self.mPwdState1 = 0
+		self.mOldPass:setInputFlag(cc.EDITBOX_INPUT_FLAG_PASSWORD)
+		self.pwdStateImg1:loadTexture("common/img_pwd_close.png")
+	end		
+	local pwd = self.mOldPass:getText()
+	self.mOldPass:setText("")
+	self.mOldPass:setText(pwd)
+end
+
+function BankUI:updatePwdState2()
+	if self.mPwdState2 == 0 then
+		self.mPwdState2 = 1
+		self.mNewPass:setInputFlag(cc.EDITBOX_INPUT_FLAG_INITIAL_CAPS_SENTENCE)
+		self.pwdStateImg2:loadTexture("common/img_pwd_open.png")
+	else
+		self.mPwdState2 = 0
+		self.mNewPass:setInputFlag(cc.EDITBOX_INPUT_FLAG_PASSWORD)
+		self.pwdStateImg2:loadTexture("common/img_pwd_close.png")
+	end		
+	local pwd = self.mNewPass:getText()
+	self.mNewPass:setText("")
+	self.mNewPass:setText(pwd)
+end

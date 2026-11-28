@@ -1,0 +1,1892 @@
+
+SlotsUI = class("SlotsUI", GameMainUI)
+rewardLastId = 1312
+local coinActName = {}
+coinActName[1] = "coinActName1"
+coinActName[2] = "coinActName2"
+local coinPath = "slots/coin/"
+local Division_WIN = 3   ---大小奖分隔点
+local DelayTime_bigwin_2 = {2.5,4,9}---95至尊时间间隔
+
+local AniType ={
+	FreeAllEnd = 10001,
+	SlotEnd = 10002,
+    RollBackEnd = 10003,
+}
+local SlotRollModel = require("app.gamebase.slotRollModel")
+
+local lineConfig = {
+	xConfig = {1, 53, 153, 253, 353, 453, 506},
+	yConfig = {175, 89, 3},
+}
+
+local lineParticleCou = {3,6,6,6,6,3}
+local lineParticleTime = {0.2,0.4,0.4,0.4,0.4,0.2}
+
+function SlotsUI:init(mgr)
+	SlotsUI.super.init(self)
+	printToLog("SlotsUI:init(mgr)")
+	self.mgr = mgr
+	self.mgr:init()
+	self.mgr:setView(self)
+
+	self.itemCou = self.mgr._itemCou
+	self.imgLineCou = self.mgr._linesNum
+    self.useDefaultWinEffect = true
+
+	self.addSpeedCol = 0 								--是否加速转    
+	self.isUpSpeed = false								--是否加速
+
+	self.ruleCou = 3									--规则个数
+	self.ruleIndex = 1									--规则index
+
+	self.resPath = ""									--游戏资源路径 如：“game/wzsgj/res/”
+    self.resItemPath = ""
+    self.viewRes = ""
+    self.layerRuleRes = ""                              --规则弹框
+    self.armRes = {}									--拉霸游戏每个item的特效
+
+	self.imgLines = {}									--游戏中的中奖线
+    self.delayRollTime = 0                              --滚动延迟间隔	
+
+    self.poolNeedAni = false
+	self.isLongStartAuto = true                        --是否长按自动
+
+	self.curPool = 0									--当前奖次值
+	self.showPool = 0
+    self.temRunEndCol = 0
+    self.rollOverEndCol = 0
+
+	self.canStopReward = true 							--可以停止reward
+    self.canStopRoll = true                             --可以停止滚动
+    self.isGrayDisAbleBtn = false                       --EnabledBtn
+	self.scheduleEndReward = "slots_end_reward"			--停止演示reward延时
+    self.audioWin = {"slots/audio/win1.mp3", 
+        "slots/audio/win2.mp3",
+        "slots/audio/win3.mp3",
+        "slots/audio/superwin2.mp3",
+        "slots/audio/superwin2.mp3",
+        "slots/audio/superwin2.mp3"}
+    self.touchStartTimeBegin = 0
+    self.uiSize = cc.Director:getInstance():getVisibleSize()
+    --播放中奖特效
+    self.showRewardState = {
+        showCoinOver = 0,--中金币特效
+        showFreeOver = 0,--中免费特效
+        showPoolOver = 0,--中奖池特效
+        showGameOver = 0 --中小游戏特效
+    }
+	--创建
+	local act = cc.Animation:create()
+	for i=1,2 do
+		for j=1,9 do
+			local path = string.format(coinPath.."%d/%d.png",i,j)
+			act:addSpriteFrameWithFile(path)
+		end
+		act:setDelayPerUnit(1/30)
+		act:setRestoreOriginalFrame(true)
+		cc.AnimationCache:getInstance():addAnimation(act, coinActName[i])
+	end
+
+end
+
+function SlotsUI:registerDataMsg(args)
+    self:registEvent(SlotsGameEvent.event_init, self.onStateInit, self)
+    self:registEvent(SlotsGameEvent.event_reset, self.onStateReset, self)
+    self:registEvent(SlotsGameEvent.event_start, self.onStateStart, self)
+    self:registEvent(SlotsGameEvent.event_run, self.onStateRun, self)
+    self:registEvent(SlotsGameEvent.event_reward, self.onStateReward, self)
+    self:registEvent(SlotsGameEvent.event_slotend, self.onStateSlotEnd, self)
+    
+    self:registEvent(SlotsGameEvent.event_smallgame, self.onStateMGame, self)
+
+    self:registEvent(SlotsGameEvent.event_updatePool, self.onUpdatePool, self)
+    self:registEvent(EVT.SlotSceneReconnectSuccess, self.SlotSceneReconnectSuccess, self)
+    self:registEvent(EVT.MLSGJMsgInsure,self.onInsureSuccess,self)  
+end
+
+function SlotsUI:updateLeaveTime(dt)
+	SlotsUI.super.updateLeaveTime(self, dt)
+end
+
+function SlotsUI:checkLeaveTime()
+	if self.mgr:getIsFree() or self.mgr:getIsAuto() then
+		return true
+	end
+	return false
+end
+
+function SlotsUI:closeGame()    
+    self.view:unschedule("updateTime")	
+    AudioManager.stopMusic()
+	AudioManager.stopAllEffects()
+	
+    self:stopCallBack({name = "ended",target=self.btnStop})
+	if self.mgr:getGameType() == 1 then 
+		for k,v in pairs(self.rollNodeModel) do
+			v:stopAllActions()
+		end
+	end
+	
+	ServerGameMgr.exitGame()
+end
+
+function SlotsUI:onRemove(args)    
+    for i=1,#self.itemCou do
+		if self.rollNodeModel and self.rollNodeModel[i] then
+			self.rollNodeModel[i]:exitModel()
+		end
+	end   
+    SlotsUI.super.onRemove(self,args) 
+end
+
+function SlotsUI:onAdd(scene, autofix)
+	SlotsUI.super.onAdd(self, scene, autofix)
+    printToLog("SlotsUI:onAdd(mgr)")
+	local view, ctrl = GlobalFun.createUI(self.viewRes)
+	
+	self:addCCNode(view)
+	self.view = view
+	self.ctrl = ctrl
+
+	self.panelGameBg = ctrl["Panel_normal_bg"]
+	self.panelFreeBg = ctrl["Panel_free_bg"]
+
+	self.armStart = ctrl["ArmatureNode_start"]
+    if self.armStart then self.armStart:setVisible(false) end
+	self.btnStart = ctrl["BtnBase_start"]       --开始游戏
+	self.btnCancelAuto = ctrl["BtnBase_canselAuto"] --取消自动
+    self.btnAuto = ctrl["BtnBase_auto"]    --自动
+	self.btnStop = ctrl["BtnBase_stop"]          --停止转动
+    self.btnStopFree = ctrl["BtnBase_stop_free"]
+	self.btnFree = ctrl["BtnBase_free"]          --免费开始
+	self.btnReturn = ctrl["BtnBase_return"]        --退出游戏
+	self.btnRule = ctrl["BtnBase_rule"]          --游戏规则
+	self.btnBank = ctrl["BtnBase_bank"]          --银行
+
+	self.btnLineDel = ctrl["BtnBase_line_del"]   --减线
+	self.btnLineAdd = ctrl["BtnBase_line_add"]   --加线
+	self.btnBetDel = ctrl["BtnBase_bet_del"]     --减注
+	self.btnBetAdd = ctrl["BtnBase_bet_add"]     --加注
+	self.btnBetMax = ctrl["BtnBase_bet_max"]        --最大下注
+	self.txtAutoCou = ctrl["Text_autocou"]
+
+	self.panelLine = ctrl["Panel_line"]         --线条
+
+	self.panelFree = ctrl["Panel_free_hit"]         --免费
+	self.panelReward = ctrl["Panel_reward"]
+	self.panelFreeReward = ctrl["Panel_free_reward"]
+
+	self.panelGoldPos = ctrl["Panel_gold_pos"]
+	self.txtGold = NumberBounceNode:create(ctrl["Text_Me_gold"], false, true)             --玩家金币
+    self.txtGetGold = ctrl["Text_One_getscore"]     --一局得到的金币
+
+	self.txtLine = ctrl["Text_Choose_line"]       --选择线数
+	self.txtBet = ctrl["Text_Choose_bet"]         --下注数量
+    self.txtMaxBet = ctrl["Text_Choose_maxbet"]   --最大下注数量
+
+    self.panelAutoWind = ctrl["Panel_auto_wind"]
+    self.btnAutoCou = {}
+    for i=1,5 do
+    	self.btnAutoCou[i] = ctrl["Button_autocou"..i]
+    	if self.btnAutoCou[i] then
+	    	self.btnAutoCou[i]:onTouch(function(event)
+	    		self:autoCouCallBack(i, event)
+	    	end)
+	    end
+    end
+
+    --
+	self.txtFree = ctrl["Text_free"]            --
+    local txtJack = ctrl["Text_jackpot"]
+    if txtJack then
+	    self.txtPool = NumberBounceNode:create(txtJack, false, true)         --奖池数量
+    end
+	self.armFree = ctrl["ArmatureNode_freegame"]--免费命中的入场动画
+	self.imgFree = ctrl["Image_free"]
+
+	self.panelFreeCoin = ctrl["Panel_free_coin"]
+
+	self.panelRewardCoin = ctrl["Panel_reward3_coin"]
+
+-------------------------------new begin win------------------begin
+    
+    self.Panel_exportJson = ctrl["Panel_exportJson"]  ---中奖的panel层
+    if self.Panel_exportJson then
+        self.Panel_exportJson:setVisible(false)
+    end
+    self.small_win_Panel = ctrl["basePanel_small_reward"]---普通奖层
+    self.bigin_win_panel_1 = ctrl["basePanel_big_reward1"]---bigwin1(95至尊版)
+    self.bigin_win_panel_2 = ctrl["basePanel_big_reward2"]---bigwin2(烟花版)
+    self.bigin_win_panel_3 = ctrl["basePanel_big_reward3"]---bigwin3(大bigwin,轮流播放版)
+    self.bigin_win_panel_4 = ctrl["basePanel_big_reward4"]
+    self.superWinGE_panel = ctrl["basePanel_super_reward"]----第四种中奖特效
+
+    self.baseArmature_small_reward = ctrl["baseArmature_small_reward"]
+    if ctrl["baseText_small_reward_score"] then
+        self.baseText_small_score =  NumberBounceNode:create(ctrl["baseText_small_reward_score"], false, true)
+    end
+    
+    self.baseArmature_big_reward1 = ctrl["baseArmature_reward1"]
+    self.baseArmature_big_reward2 = ctrl["baseArmature_reward2"]
+    self.baseArmature_big_reward3 = ctrl["baseArmature_reward3"]
+    self.baseArmature_big_reward4 = ctrl["baseArmature_reward4"]
+    self.baseArmature_super_reward = ctrl["base_armature_bigGE"]
+    if ctrl["baseAtlasLabel_reward1"] then
+        self.baseText_big_score1 = NumberBounceNode:create(ctrl["baseAtlasLabel_reward1"], false, true)
+    end
+    if ctrl["baseAtlasLabel_reward2"] then
+        self.baseText_big_score2 = NumberBounceNode:create(ctrl["baseAtlasLabel_reward2"], false, true)
+    end
+    if ctrl["baseAtlasLabel_reward3"] then
+        self.baseText_big_score3 = NumberBounceNode:create(ctrl["baseAtlasLabel_reward3"], false, true)
+    end
+    if ctrl["baseAtlasLabel_reward4"] then
+        self.baseText_big_score4 = NumberBounceNode:create(ctrl["baseAtlasLabel_reward4"], false, true)
+    end
+    if ctrl["base_text_winGE"] then
+        self.base_text_winGE = NumberBounceNode:create(ctrl["base_text_winGE"], false, true)
+    end
+    --基本的中奖表现
+    local viewReward, ctrlReward = GlobalFun.createUI(LanguageManager.getLanguageRes("gameSlotRewardLayer.csb"),false)
+    self:addCCNode(viewReward)
+    self.viewRewardNode = viewReward
+    self.Panel_exportJsonBase = ctrlReward["Panel_reward"]  ---中奖的panel层
+    self.small_win_Panel = ctrlReward["basePanel_small_reward"]---普通奖层
+    self.super_win_panel = ctrlReward["basePanel_supper_reward"]----第四种中奖特效
+    self.Panel_exportJsonBase:setVisible(false)
+    
+    local smallArmRoot = self.small_win_Panel:getChildByName("ArmatureNode")    
+    self.baseArmature_super_reward = self.super_win_panel:getChildByName("ArmatureNode")
+        
+    self.baseText_small_score = NumberBounceNode:create(ctrlReward["small_reward_score"], false, true)
+    self.baseText_super_score = NumberBounceNode:create(ctrlReward["supper_reward_score"], false, true)
+
+    -----特效粒子
+    self.particle_gold = {}
+    self.particle_gold[1] = self.super_win_panel:getChildByName("Particle_Gold_1")
+    self.particle_gold[2] = self.super_win_panel:getChildByName("Particle_Gold_2")
+    self.particle_gold[3] = self.super_win_panel:getChildByName("Particle_Gold_3")
+    for idx=1,3 do
+        if self.particle_gold[idx] then
+            self.particle_gold[idx]:stopSystem()
+        end
+    end
+    -----------不用
+    self.samll_Particle_jb1 = self.small_win_Panel:getChildByName("Particle_jb1")
+    self.samll_Particle_jb2 = self.small_win_Panel:getChildByName("Particle_jb2")
+    self.samll_Particle_jb3 = self.small_win_Panel:getChildByName("Particle_jb3")
+    self.samll_Particle_jb1:setVisible(false)
+    self.samll_Particle_jb2:setVisible(false)
+    self.samll_Particle_jb3:setVisible(false)
+    
+    self.baseArmature_small_reward = sp.SkeletonAnimation:create(
+        "slots/SlotsCommon_win_effect/SlotsCommon_win_effect.json", 
+        "slots/SlotsCommon_win_effect/SlotsCommon_win_effect.atlas")
+    self.baseArmature_small_reward:addTo(smallArmRoot)
+
+	self.panelRewardEx = ctrl["basePanel_reward_ex"]
+	if self.panelRewardEx then
+		self.armRewardEx = ctrl["ArmatureNode_reward_ex"]
+	end
+------------------------------------------------end----------------------------------------	
+    --初始化
+    if self.txtPool then
+        self.txtPool:setNumber(0)
+    end
+   self:addSelfNeedUI(ctrl)
+    self.imgLineNum = {}
+	for i=1,self.imgLineCou do
+		self.imgLineNum[i] = ctrl["Image_linenum"..i]
+		self.imgLines[i] = ctrl["ArmatureNode_line"..i]
+	end 
+	
+	self.btnStart:onTouch(function(event)
+		self:startCallBack(event)
+        printToLog("=============btnStart============")
+	end)
+
+	self.btnCancelAuto:onTouch(function(event)
+        printToLog("=============btnCancelAuto============")
+		self:cancelAutoCallBack(event)
+	end)
+    if self.btnAuto then
+        self.btnAuto:onTouch(function(event)
+        	self:autoCallBack(event)
+        end)
+    end
+
+	self.btnStop:onTouch(function(event)
+        printToLog("=============btnSotp============")
+        if self.canStopReward==true then
+            self:stopCallBack(event)
+        end
+	end)
+    if self.btnStopFree then
+        self.btnStopFree:onTouch(function(event)
+        	self:stopCallBack(event)
+	    end)
+    end
+
+	self.btnFree:onTouch(function(event)
+        printToLog("=============btnFree============")        
+		self:freeCallBack(event)
+	end)
+
+	self.btnReturn:onTouch(function(event)
+		self:closeCallBack(event)
+	end)
+
+	self.btnRule:onTouch(function(event)
+		self:ruleCallBack(event)
+	end)
+    if self.btnBank then
+        --self.btnBank:setVisible(false)
+        self.btnBank:onTouch(function(event)
+            self:bankCallBack(event)
+        end)
+    end
+
+	if self.btnLineDel then
+		self.btnLineDel:onTouch(function(event)
+			self:lineDelCallBack(event)
+		end)
+	end
+	if self.btnLineAdd then
+		self.btnLineAdd:onTouch(function(event)
+			self:lineAddCallBack(event)
+		end)
+	end
+
+	self.btnBetDel:onTouch(function(event)
+		self:betDelCallBack(event)
+	end)
+
+	self.btnBetAdd:onTouch(function(event)
+		self:betAddCallBack(event)
+	end)
+
+	self.btnBetMax:onTouch(function(event)
+		self:maxCallBack(event)
+	end)
+
+	self.panelReward:onTouch(function(event)
+		self:stopRewardCallBack(event)
+	end)
+
+	if self.panelAutoWind then
+		self.panelAutoWind:onTouch(function(event)
+			self:hideAutoWindCallBack(event)
+		end)
+	end
+
+	self.view:schedule(function(dt)
+		self:updateLeaveTime(dt)
+	end, 0, "updateTime")
+
+    self:poolAniHeat()
+    self:preLoadArmatureRes()--预加载资源
+    self:createRollMode(ctrl)
+    self:onStateInit()
+
+    self:registerDataMsg()
+
+    self:hideSpecialEffects()
+	return view,ctrl
+end
+
+function SlotsUI:poolAniHeat(dt)       
+    if self.poolNeedAni then--奖池动画
+        self.view:schedule(function(dt)
+            self:onUpdatePool()
+        end, 5, "poolAniHeat")
+    end
+end
+
+
+function SlotsUI:hideSpecialEffects()
+    if self.Panel_exportJsonBase then
+        self.Panel_exportJsonBase:setVisible(false)
+    end
+	if self.Panel_exportJson then
+		self.Panel_exportJson:setVisible(false)
+	end
+	if self.small_win_Panel then
+		self.small_win_Panel:setVisible(false)
+	end
+	if self.bigin_win_panel_1 then
+		self.bigin_win_panel_1:setVisible(false)
+	end
+	if self.bigin_win_panel_2 then
+		self.bigin_win_panel_2:setVisible(false)
+	end
+	if bigin_win_panel_3 then
+		self.bigin_win_panel_3:setVisible(false)
+	end
+	if self.panelReward then
+		self.panelReward:setVisible(false)
+	end
+	if self.panelRewardEx then
+		self.panelRewardEx:setVisible(false)
+	end
+end
+function SlotsUI:addSelfNeedUI(ctrl)
+	-- body
+end
+function SlotsUI:createRollMode(ctrl)
+	self.rollNodeModel = {}
+    local runModelData = {}
+    runModelData.itemPath       = self.resItemPath.."item/"
+    runModelData.resItemPlist   = self.resItemPath.."item/PlistItem.plist"
+   	dump(self.itemCou,"self.itemCou:")
+    for i=1,#self.itemCou do
+    	runModelData.itemWidth      = self.iconItemSize[i][1]--width
+    	runModelData.itemHeight     = self.iconItemSize[i][2]--height
+
+        local rollNode = ctrl["Panel_roll"..i]
+        local showNum = self.mgr._itemCou[i]
+        local exShow = self.mgr._showOnePageNums[i]-showNum
+        self.rollNodeModel[i] = SlotRollModel:create(runModelData,rollNode,i,self,showNum,exShow)
+        self.rollNodeModel[i]:setRunItemData(self.mgr._dataRollItems[i],true)
+    end
+end
+
+function SlotsUI:preLoadArmatureRes()
+end
+
+function SlotsUI:initView()
+	printToLog("base initView")
+	if self.panelFreeBg then
+		self.panelFreeBg:setVisible(false)
+	end
+	if self.armStart then
+		self.armStart:setVisible(false)
+	end
+	if self.armFree then
+		self.armFree:setVisible(false)
+	end
+    if self.panelFree then
+    	self.panelFree:setVisible(false)
+    end
+	
+	if self.panelFreeReward then
+		self.panelFreeReward:setVisible(false)
+	end
+
+	self.txtGold:setNumber(0)
+    self.txtGetGold:setString(0)
+	self.txtLine:setString(0)
+	self.txtBet:setString(0)
+	self.txtMaxBet:setString(0)
+	self.txtFree:setString(0)
+    
+	-- self.armDefen:setVisible(false)
+	self.panelReward:setVisible(false)
+	if self.Panel_exportJson then
+		self.Panel_exportJson:setVisible(false)
+	end
+    if self.Panel_exportJsonBase then
+        self.Panel_exportJsonBase:setVisible(false)
+    end
+	for i=1,self.imgLineCou do
+        if self.imgLineNum[i] then
+		    self.imgLineNum[i]:setVisible(false)
+		end
+	end 
+	for k,v in pairs(self.imgLines) do
+		v:setVisible(false)
+	end
+	self.firstInGame = true
+	
+ --    local gameItem = ServerGameMgr.getServerGameItem()
+	-- if gameItem and gameItem.wSortID == 0 then 
+	-- 	self.btnBank:setVisible(false)
+	-- else
+	-- 	self.btnBank:setVisible(true)
+	-- end
+	-- if self.btnBank then
+	-- 	self.btnBank:setVisible(false)
+	-- end
+
+	if self.small_win_Panel then
+		self.small_win_Panel:setVisible(false)
+	end
+
+	if self.bigin_win_panel_1 then
+		self.bigin_win_panel_1:setVisible(false)
+	end
+	if self.bigin_win_panel_2 then
+		self.bigin_win_panel_2:setVisible(false)
+	end
+	if self.bigin_win_panel_3 then
+		self.bigin_win_panel_3:setVisible(false)
+	end
+	if self.bigin_win_panel_4 then
+		self.bigin_win_panel_4:setVisible(false)
+	end
+	if self.superWinGE_panel then
+		self.superWinGE_panel:setVisible(false)
+	end
+end
+
+
+function SlotsUI:initShowPool()
+    math.randomseed(os.time())
+	local pool = self.mgr:getPool()
+	self.curPool = pool
+	self.showPool = pool
+	self.delPool = 0
+    if self.txtPool then
+        self.txtPool:setNumber(self.showPool)
+    end
+end
+
+-------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------
+--空闲状态
+function SlotsUI:onStateInit(args)
+	printToLog("SlotsUI:onStateInit")
+    self:showUserGold()
+    self:endRewardLight()
+	self:showBet()
+    self:showWinScore()
+    self:initShowPool()
+    self:changeUIState()
+    self:showAutoWind(false)
+    self.mgr:setGameStateOverNext()
+end
+
+--一轮完成
+function SlotsUI:onStateReset()
+	printToLog("SlotsUI:onStateReset")
+    self:changeUIState()
+    self:showUserGold()--刷新玩家扣分后的金币
+    self:onUpdatePool()
+    self:showWinScore()
+    self:showBet()
+    self:endReward()
+    self.mgr:setGameStateOverNext()
+ --    local isFree = self.mgr:getIsFree()
+	-- if isFree and self.audioFree then
+	--     AudioManager.playMusic(self.audioFree)
+	-- end
+end
+
+function SlotsUI:onStateStart()
+	printToLog("SlotsUI:onStateStart")
+    self:changeUIState()
+    self:showWinScore(true)--清空或者免费累计当前得分
+    self:endRewardLight()--隐藏连线
+    self:showUserGold()--刷新玩家扣分后的金币
+    self:onUpdatePool()
+    self:updateFreeLeftTime()
+    self:endReward()
+    
+    local isFree = self.mgr:getIsFree()
+	if isFree and self.audioFree then
+	    AudioManager.playMusic(self.audioFree)
+	end
+end
+
+--游戏开始
+function SlotsUI:onStateRun()
+	self:showAutoCou()
+    self:changeUIState()
+    self:updateFreeLeftTime()
+	-- local isFree = self.mgr:getIsFree()
+	-- if isFree and self.audioFree then
+	--     AudioManager.playMusic(self.audioFree)
+	-- end
+	self:startRollAction()
+end
+
+--滚动完成,显示结果
+function SlotsUI:onStateReward()
+	printToLog("滚动完成,显示结果")
+    self:changeUIState()
+    local cbFreeHit = self.mgr:getCurFree()>0 and 1 or 2
+    local cbPoolHit = self.mgr:getWinPool()>0 and 1 or 2
+    local cbGameHit = self.mgr:getSmallGameFlag()>0 and 1 or 2
+    local cbGetCoin = self.mgr:getWinScore()>0 and 1 or 2
+    self.showRewardState = {
+        showCoinOver = cbGetCoin,--中金币特效
+        showFreeOver = cbFreeHit,--中免费特效
+        showPoolOver = cbPoolHit,--中奖池特效
+        showGameOver = cbGameHit --中小游戏特效
+    }
+    --播放金币特效
+    self:showHitCoinAni()
+    --播放免费\奖池\小游戏特效
+    -- self:showSpecialAniNext()
+    
+    local curWinScore = self.mgr:getWinScore()
+    if curWinScore>0 then--播放中奖线条和图案动画
+        self:showRewardLines()		
+	elseif self.mgr:getLightIconNum() > 0 then
+        printToLog("======getLightIconNum()=======",self.mgr:getLightIconNum())
+		self:showRewardLight()
+	end
+    self:showWinScore(true)--显示得到的金币
+end
+
+function SlotsUI:onStateSlotEnd()
+    if self.mgr:getWinScore()>0 then
+    	printToLog("SlotsUI:onStateSlotEnd", 1)
+            self:showUserGold(true,0.5)
+	    local seqAni = cc.Sequence:create(cc.DelayTime:create(0.8),cc.CallFunc:create(function()
+	    	printToLog("SlotsUI:onStateSlotEnd", 2)
+		    self.mgr:setGameStateOverNext()--完成奖励特效
+	    end))
+	    seqAni:setTag(AniType.SlotEnd)
+	    printToLog("SlotsUI:onStateSlotEnd", 4)
+	    self.view:runAction(seqAni)
+    else
+    	printToLog("SlotsUI:onStateSlotEnd", 3)
+    	self:showUserGold(false)
+        self.mgr:setGameStateOverNext()--完成奖励特效
+    end
+end
+
+--进入小游戏
+function SlotsUI:onStateMGame(args)
+    self:changeUIState()
+    self:showWinScore(true)--清空或者免费累计当前得分
+    self:showUserGold()--刷新玩家扣分后的金币
+    self:showBet()
+    self:onUpdatePool()
+    self:updateFreeLeftTime()
+end
+
+--更新奖池
+function SlotsUI:onUpdatePool()
+    self.curPool = self.mgr:getPool()
+    if self.poolNeedAni== true then
+        if self.showPool==0 then
+            self.showPool = self.curPool
+        end
+        local changeProbMax = math.random(1.008,1.011);
+        local changeProbMin = math.random(0.098,1.002);
+        local limitMax = math.floor(self.curPool * changeProbMax);
+        local limitMin = math.floor(self.curPool * changeProbMin);
+        if self.showPool>limitMax then
+            self.showPool = limitMin
+        else
+            local randAddNum = math.floor((limitMax-self.showPool)/math.random(20,50))
+            self.showPool = self.showPool+randAddNum
+        end
+    else
+        self.showPool = self.curPool
+    end
+    if self.txtPool then
+	    self.txtPool:bounceToNumber(self.showPool,1)
+    end
+end
+
+
+-------重连回来
+function SlotsUI:SlotSceneReconnectSuccess()
+	
+end
+------------------------------------------------------------------------------------------------------------------------
+--播放中奖动画
+
+function SlotsUI:showHitCoinAni()
+	-- printToLog("SlotsUI:showHitCoinAni", debug.traceback())
+	local effectsType = self.mgr:getBigWinType()
+	 printToLog("effectsType:",effectsType)
+    local level = self.mgr:getRewardLevel()
+	if effectsType == 0 or level==0 then
+		self:showHitCoinAiEnd()
+    	return
+	end
+	--self:hideSpecialEffects()
+    if level <= 3 then
+       self:showSamllWin(level)
+    else
+        self:showSuperWinAni(level)
+    end
+end
+
+function SlotsUI:showHitCoinAiEnd()
+	-- printToLog("中奖效果播放完成")   
+    self.small_win_Panel:stopAllActions()    
+    self.super_win_panel:stopAllActions()
+    self.Panel_exportJsonBase:setVisible(false)
+    if(self.Panel_exportJson)then
+        self.Panel_exportJson:stopAllActions()
+        self.Panel_exportJson:setVisible(false)
+    end
+	self.showRewardState.showCoinOver = 2    
+    self:showSpecialAniNext()
+    -- self:playRewardOverCallBack()
+end
+--中特殊奖励特效
+function SlotsUI:showSpecialAniNext()
+	-- printToLog("<----------------------进入流程控制---------------------->")
+	printToLog("------------------>免费:",self.showRewardState.showFreeOver)
+    if self.showRewardState.showFreeOver == 1 then--未播放
+        printToLog("self.showRewardState.showFreeOver")
+        self:showHitFreeAni()--免费
+        if self.audioFree then
+        	AudioManager.playMusic(self.audioFree)
+        end
+    elseif self.showRewardState.showPoolOver == 1 then
+    	printToLog("中奖池")
+        self:showHitPoolAni()--奖池
+    elseif self.showRewardState.showGameOver == 1 then
+    	printToLog("中小游戏")
+        self:showHitGameAni()--小游戏
+    else
+        self:playRewardOverCallBack()
+    end
+end
+
+--中免费
+function SlotsUI:showHitFreeAni()
+    self.showRewardState.showFreeOver = 2--播放中
+    self:showSpecialAniNext()
+end
+
+--中奖池
+function SlotsUI:showHitPoolAni()
+    self.showRewardState.showPoolOver = 2
+    self:showSpecialAniNext()
+end
+
+--中小游戏
+function SlotsUI:showHitGameAni()
+    self.showRewardState.showGameOver = 2
+    self:showSpecialAniNext()
+end
+
+--滚轴滚动完成,state表示滚动的阶段，1表示启动往上，2表示开始滚动，3表示开始回弹
+function SlotsUI:rollOverCallBack(col,state)	
+    local overState = state or 4
+    if state == 4 then	--回弹完成
+        printToLog("====rollOverCallBack",self.rollOverEndCol,#self.itemCou)
+    	
+    	self.rollOverEndCol = self.rollOverEndCol + 1
+	    if self.rollOverEndCol>=#self.itemCou then  
+            local seqAni = cc.Sequence:create(cc.DelayTime:create(0.2),cc.CallFunc:create(function()
+		        self.mgr:setGameStateOverNext()--完成转动
+	        end))
+	        seqAni:setTag(AniType.RollBackEnd)
+	        self.view:runAction(seqAni)
+	    end
+    elseif state == 3 then--滚动完成
+    	self.temRunEndCol = self.temRunEndCol + 1
+    	if self.temRunEndCol>=#self.itemCou then 
+    	    AudioManager.stopAllEffects()
+        end
+        if self.audioRollStop then
+            AudioManager.playEffect(self.audioRollStop)
+        end
+    end
+end
+
+--播放奖励动画完成
+function SlotsUI:playRewardOverCallBack()    
+    local state = self.mgr:getStatus()
+    if state ~= SlotsGameStatus.status_reward then
+        return
+    end
+    printToLog("播奖状态~~~~~~~~~~~~~~~~~~~~~~~~~~~~")
+    if self.audioWinId then
+		AudioManager.stopEffect(self.audioWinId)
+	end
+    if self.audioWinSuperId then
+		AudioManager.stopEffect(self.audioWinSuperId)
+	end
+    local isFree = self.mgr:getIsFree()
+	if not isFree then
+		self:showUserGold()
+	end
+	printToLog("self.showRewardState.showCoinOver:",self.showRewardState.showCoinOver)
+	printToLog("self.showRewardState.showFreeOver:",self.showRewardState.showFreeOver)
+	printToLog("self.showRewardState.showGameOver:",self.showRewardState.showGameOver)
+	
+    if self.showRewardState.showCoinOver == 2 then
+        self:endReward()
+        if self.showRewardState.showCoinOver == 2 and
+            self.showRewardState.showFreeOver == 2 and
+            self.showRewardState.showGameOver == 2 then
+               	if isFree and self.mgr:getFreeCou() == 0 then
+               		self:showFreeAllTimesEnd()
+               	else
+               		printToLog("完成特殊奖励")
+                	self.mgr:setGameStateOverNext()--完成奖励特效
+            	end
+        end
+    end
+end
+
+function SlotsUI:showFreeAllTimesEnd()
+	if not self.audioBG then
+		AudioManager.stopMusic()
+	else
+		AudioManager.playMusic(self.audioBG)
+	end
+	self.mgr:setIsFree(false)
+	self.mgr:setGameStateOverNext()--完成奖励特效
+end
+-----------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------
+function SlotsUI:showRuleUi(needChange, width, height)
+    if self.layerRuleRes~="" then
+        local maskRoot,ctrl = GlobalFun.createUI(self.layerRuleRes,true)
+	    self.view:addChild(maskRoot)
+
+	    local isNeedChange = needChange or false
+	    if(isNeedChange)  then
+	    	local layerWind = ctrl["Panel_wind"]
+	    	if(layerWind) then
+	    		local screeSize = cc.Director:getInstance():getVisibleSize()
+	    		width = width or 1440
+	    		height = height or 810
+	    		if screeSize.width/width>screeSize.height/height then
+	    			layerWind:setScale(screeSize.height/height)
+	    		else
+	    			layerWind:setScale(screeSize.width/width)
+	    		end
+				-- layerWind:setScale(screeSize.width/width, screeSize.height/height)
+	    	end
+	    end
+
+        local btnRulePro = ctrl["BtnBase_Rule_pro"]            --规则上一页
+	    local btnRuleNext = ctrl["BtnBase_Rule_next"]          --规则下一页
+	    local btnRuleBack = ctrl["BtnBase_Rule_back"]          --退出规则
+        for i=1,self.ruleCou do--规则页面
+		    self["imgRule"..i] = ctrl["Image_rule"..i]
+	    end
+        local function showRulePage()
+	        for i=1,self.ruleCou do
+		        if i == self.ruleIndex then
+			        self["imgRule"..i]:setVisible(true)
+		        else
+			        self["imgRule"..i]:setVisible(false)
+		        end
+	        end
+        end
+        self.ruleIndex = 1
+        showRulePage()
+        if btnRulePro then
+            btnRulePro:onTouch(function(event)
+		        if event.name == "began" then
+		            AudioManager.playEffect(2)
+	            elseif event.name == "ended" then
+		            self.ruleIndex = (self.ruleIndex+self.ruleCou-2)%self.ruleCou+1
+		            showRulePage()
+	            end
+	        end)
+        end
+        if btnRuleNext then
+	        btnRuleNext:onTouch(function(event)
+		        if event.name == "began" then
+		            AudioManager.playEffect(2)
+	            elseif event.name == "ended" then
+		            self.ruleIndex = self.ruleIndex%self.ruleCou+1
+		            showRulePage()
+	            end
+	        end)
+        end
+        if btnRuleBack then
+	        btnRuleBack:onTouch(function(event)
+		        if event.name == "began" then
+		            AudioManager.playEffect(2)
+	            elseif event.name == "ended" then
+		            maskRoot:removeFromParent()
+	            end
+	        end)
+        end
+    end
+end
+
+function SlotsUI:setButtonEnable(btn,bEnable)
+    if self.isGrayDisAbleBtn==true then
+        btn:setEnabled(bEnable)   --减线
+    else
+        btn:setTouchEnabled(bEnable)   --减线
+    end
+end
+--设置通用按钮状态
+function SlotsUI:setTongBtnState(bEnable)
+    self:setButtonEnable(self.btnLineDel,bEnable) --减线
+    self:setButtonEnable(self.btnLineAdd,bEnable)   --加线
+    self:setButtonEnable(self.btnBetDel,bEnable)    --减注
+    self:setButtonEnable(self.btnBetAdd,bEnable)    --加注
+    self:setButtonEnable(self.btnBetMax,bEnable)    --最大下注    
+end
+
+--设置通用按钮状态(禁用,置灰)
+function SlotsUI:setTongBtnEnable(bEnable)
+	self:setTongBtnState(bEnable)
+end
+
+function SlotsUI:hideStartBtn(bEnable,bVisible)
+    if bVisible then
+        self.btnStart:setVisible(false)
+	    self.btnCancelAuto:setVisible(false)
+	    self.btnStop:setVisible(false)
+	    self.btnFree:setVisible(false)
+        if self.btnAuto then
+            self.btnAuto:setVisible(false)
+        end
+        if self.btnStopFree then
+            self.btnStopFree:setVisible(false)
+        end
+    end
+    if bEnable then        
+        self:setButtonEnable(self.btnStart,false)
+        self:setButtonEnable(self.btnCancelAuto,false)
+        self:setButtonEnable(self.btnStop,false)
+        self:setButtonEnable(self.btnFree,false)
+        if self.btnAuto then
+            self:setButtonEnable(self.btnAuto,false)
+        end
+        if self.btnStopFree then
+            self:setButtonEnable(self.btnStopFree,false)
+        end
+    end
+end
+
+--设置启动按钮状态
+function SlotsUI:changeRollBtnState()
+    self:hideStartBtn(true) 
+    local state = self.mgr:getStatus()
+    local bAuto  =self.mgr:getIsAuto()
+    local isFree = self.mgr:nextIsFree()
+    print("changeRollBtnState==",state,bAuto,isFree)
+    if state == SlotsGameStatus.status_init then
+        self:hideStartBtn(true)
+    elseif state == SlotsGameStatus.status_reset then--空闲 -- or state == SlotsGameStatus.status_reward -- 只有空闲才能点击下注，加减线操作
+        self:hideStartBtn(true,true)
+        local bShowStartBtn = false
+        if isFree==true then--免费中
+            self.btnFree:setVisible(true)
+            self:setButtonEnable(self.btnFree,true)
+            self:setTongBtnState(false)	
+        elseif bAuto==true then--自动
+            self.btnCancelAuto:setVisible(true)
+            self:setButtonEnable(self.btnCancelAuto,true)   
+            self:setTongBtnState(false)	
+            if self.isLongStartAuto==false then
+                bShowStartBtn = true
+            end
+        else
+            bShowStartBtn = true
+        end
+        if bShowStartBtn==true then
+            if self.isLongStartAuto==false and self.btnAuto and bAuto==false then
+                self.btnAuto:setVisible(true)
+                self:setButtonEnable(self.btnAuto,true)   
+            end
+            self.btnStart:setVisible(true)
+            if self.mgr:isStartAbleState()==true then
+                self:setButtonEnable(self.btnStart,true)   
+            end
+            self:setTongBtnState(true)	
+        end
+	elseif state == SlotsGameStatus.status_start then--发送滚动
+        self:setTongBtnState(false)
+        self:setButtonEnable(self.btnStart,false)  
+		if self.isLongStartAuto==false and self.btnAuto then
+            self:setButtonEnable(self.btnAuto,false)  
+		end
+    elseif state == SlotsGameStatus.status_run then--滚动中
+        self:hideStartBtn(true,true)
+        if self.mgr:getIsFree()==true then--免费中            
+            if self.btnStopFree then
+                self.btnStopFree:setVisible(true)
+                self:setButtonEnable(self.btnStopFree,true)          
+            else
+            	if not self.mgr:getIsFree() then
+	                self.btnStop:setVisible(true)
+                    self:setButtonEnable(self.btnStop,self.canStopRoll)  
+	            else
+		            self.btnFree:setVisible(true)
+                    self:setButtonEnable(self.btnFree,true)  
+	            end
+            end
+        elseif bAuto==true then--自动
+            self.btnCancelAuto:setVisible(true)
+            self:setButtonEnable(self.btnCancelAuto,true)  
+        else
+            if self.btnAuto then
+                self.btnAuto:setVisible(true)
+                self:setButtonEnable(self.btnAuto,true)  
+            end
+            if not self.mgr:getIsFree() then
+	            self.btnStop:setVisible(true)
+                self:setButtonEnable(self.btnStop,self.canStopRoll)  
+	        else
+	        	self.btnFree:setVisible(true)
+                self:setButtonEnable(self.btnFree,true)  
+	        end
+        end
+        self:setTongBtnState(false)
+    elseif state == SlotsGameStatus.status_reward or state == SlotsGameStatus.status_slotend then--播奖励
+        if self.mgr:getSmallGameFlag() == 0 then--不进小游戏
+            self:hideStartBtn(true,true)
+            if isFree==false and bAuto==false then--非免费中\非自动中
+                self.btnStart:setVisible(true)
+                if self.mgr:isStartAbleState()==true then
+                    self:setButtonEnable(self.btnStart,true)  
+                end
+                self:setTongBtnState(true)	
+            elseif isFree==true then
+                if not self.mgr:getIsFree() then
+	                self.btnStop:setVisible(true)
+                    self:setButtonEnable(self.btnStop,false)  
+	            else
+	        	    self.btnFree:setVisible(true)
+                    self:setButtonEnable(self.btnFree,false)  
+	            end
+            elseif bAuto==true then    
+                self.btnCancelAuto:setVisible(true)
+                self:setButtonEnable(self.btnCancelAuto,false)  
+            end
+        end
+    else
+        self:setTongBtnState(false)
+    end	
+end
+
+--设置启动按钮状态
+function SlotsUI:changeUIState() 
+    local state = self.mgr:getStatus()
+    local bAuto  =self.mgr:getIsAuto()
+    local isFree = self.mgr:getIsFree()
+    --免费背景图
+    if self.panelFreeBg then
+		self.panelFreeBg:setVisible(isFree or false)
+	end
+    --小游戏背景图
+	if self.panelGameBg then
+		self.panelGameBg:setVisible(not isFree or false)
+	end
+    self:changeRollBtnState()
+end
+
+function SlotsUI:aniRunAuto(bRun)
+    if self.isLongStartAuto==true then
+        if bRun then
+            self.autoAniHandle = GlobalFun.performWithDelayGlobal(function()
+                local isarmVisible = self.armStart:isVisible()
+                self.armStart:setVisible(true)
+			    self.armStart:getAnimation():playWithIndex(0)
+			    if self.audioBtnLong then
+				    self.audioLongId = AudioManager.playEffect(self.audioBtnLong)
+			    end
+			    self:showAutoWind(true)
+            end,1)
+        else
+            if self.audioLongId then
+			    AudioManager.stopEffect(self.audioLongId)
+			    self.audioLongId = nil
+		    end
+            if self.autoAniHandle then
+                local scheduler = cc.Director:getInstance():getScheduler()
+		        scheduler:unscheduleScriptEntry(self.autoAniHandle)
+		        self.autoAniHandle = nil
+            end
+            self:changeRollBtnState()
+        end
+    end
+end
+
+function SlotsUI:showAutoWind(isEnable)
+	if self.panelAutoWind then
+		self.panelAutoWind:setVisible(isEnable)
+	else
+		if isEnable then
+			self.mgr:doAuto(true)--不立即开始  
+		end
+	end
+end
+
+function SlotsUI:showAutoCou()
+	local cou = self.mgr:getAutoCou()
+	if self.txtAutoCou then
+		self.txtAutoCou:setString(cou)
+		if cou == -1 then
+			self.txtAutoCou:setString("∞")
+		end
+	end
+end
+
+------------------------------------------------------按钮事件-----------------------------------------
+local touchDelay = nil
+function SlotsUI:startCallBack(event)
+	local status = self.mgr:getStatus()
+	printToLog("SlotsUI:startCallBack", status)
+	if event.name == "began" then
+		-- if(self.audioStart)then
+  --       	AudioManager.playEffect(self.audioStart)
+  --       else
+  --       	AudioManager.playEffect(2)
+  --       end
+		if self.mgr:isStartAbleState()==false then--不能开始
+			return false
+		end        
+        self.touchStartTimeBegin = os.time()
+        self:aniRunAuto(true)
+	elseif event.name == "ended" then   
+		self:aniRunAuto(false)
+		if not (self.panelAutoWind and self.panelAutoWind:isVisible()) then
+			printToLog("btnStart-----------------------------------------2", false)
+	        if self.mgr:sendStart() then
+                self:setButtonEnable(event.target,false) 
+	        end
+	    end
+	elseif event.name == "cancelled" then
+		self:aniRunAuto(false)
+		if self.mgr:getIsAuto() then
+			if self.mgr:sendStart() then
+                self:setButtonEnable(event.target,false) 
+			end
+		end
+	end
+end
+
+function SlotsUI:cancelAutoCallBack(event)
+	if event.name == "began" then
+		if(self.audioCancelAuto)then
+        	AudioManager.playEffect(self.audioCancelAuto)
+        else
+        	AudioManager.playEffect(2)
+        end		
+	elseif event.name == "ended" then
+        self.mgr:stopAuto()		
+		self:changeRollBtnState()
+	end
+end
+
+function SlotsUI:autoCallBack(event)
+	if event.name == "began" then
+		if(self.audioAuto)then
+	        AudioManager.playEffect(self.audioAuto)
+	    else
+	       	AudioManager.playEffect(2)
+	    end		
+	elseif event.name == "ended" then
+        self.mgr:doAuto()
+		self:changeRollBtnState()
+	end
+end
+
+function SlotsUI:stopCallBack(event,idx)
+	idx = idx or 1
+	local status = self.mgr:getStatus()
+    if status~=SlotsGameStatus.status_run then--不能停
+		return false
+	end        
+	if event.name == "began" then
+		if(self.audioStop)then
+	    	AudioManager.playEffect(self.audioStop)
+	    else
+	    	AudioManager.playEffect(2)
+	    end		
+	elseif event.name == "ended" then
+		if self.audioAddSpeedId then
+			AudioManager.stopEffect(self.audioAddSpeedId)
+			self.audioAddSpeedId = nil
+		end
+        if self.audioHandStart then
+            AudioManager.stopEffect(self.audioHandStart)
+			self.audioHandStart = nil
+        end
+		if self.mgr:getIsAuto() and self.isLongStartAuto==true then--长按自动，停止自动
+            self.mgr:stopAuto()
+			self:changeRollBtnState()
+		end
+		printToLog("=============stopAction===================")
+		self:stopRollAction()
+        self:setButtonEnable(event.target,false) 
+	end
+end
+
+function SlotsUI:freeCallBack(event)
+	if event.name == "began" then
+        AudioManager.playEffect(2)
+	elseif event.name == "ended" then
+		local status = self.mgr:getStatus()
+	    if status~=SlotsGameStatus.status_run then--不能停
+			return false
+		end
+		if self.mgr:getIsAuto() and self.isLongStartAuto==true then--长按自动，停止自动
+            self.mgr:stopAuto()
+			self:changeRollBtnState()
+		end
+		self:stopRollAction()
+        self:setButtonEnable(event.target,false) 
+	end
+end
+
+
+function SlotsUI:closeCallBack(event)
+	if event.name == "began" then
+		AudioManager.playEffect(2)
+	elseif event.name == "ended" then
+		CommonMgr.showMsgBox(GlobalString.GameExitSure,MsgBoxType.cancel,function()
+			self:closeGame()
+		end)
+	end
+end
+
+function SlotsUI:ruleCallBack(event)
+	if event.name == "began" then
+		AudioManager.playEffect(2)
+	elseif event.name == "ended" then
+		self:showRuleUi()
+	end
+end
+
+function SlotsUI:bankCallBack(event)
+	if event.name == "began" then
+		AudioManager.playEffect(2)
+	elseif event.name == "ended" then
+		ServerGameMgr.openGameBank()
+	end
+end
+
+function SlotsUI:lineDelCallBack(event)
+	if event.name == "began" then
+		if self.audioDown then
+			AudioManager.playEffect(self.audioDown)
+        else
+            AudioManager.playEffect(2)
+		end
+	elseif event.name == "ended" then
+		self.mgr:doDelLine()
+        self:showBet()
+	end
+end
+
+function SlotsUI:lineAddCallBack(event)
+	if event.name == "began" then
+		if self.audioUp then
+			AudioManager.playEffect(self.audioUp)
+        else    
+            AudioManager.playEffect(2)
+		end
+	elseif event.name == "ended" then
+		self.mgr:doAddLine()
+        self:showBet()
+	end
+end
+
+function SlotsUI:betDelCallBack(event)
+	if event.name == "began" then
+		if self.audioDown then
+			AudioManager.playEffect(self.audioDown)
+        else
+            AudioManager.playEffect(2)
+		end
+	elseif event.name == "ended" then
+		self.mgr:doDelBet()
+        self:showBet()
+        self:betLightPot()
+	end
+end
+
+function SlotsUI:betAddCallBack(event)
+	if event.name == "began" then
+		if self.audioUp then
+			AudioManager.playEffect(self.audioUp)
+        else
+            AudioManager.playEffect(2)
+		end
+	elseif event.name == "ended" then
+		self.mgr:doAddBet()
+        self:showBet()
+        self:betLightPot()
+	end
+end
+
+function SlotsUI:maxCallBack(event)
+	if event.name == "began" then
+		AudioManager.playEffect(2)
+	elseif event.name == "ended" then
+		self.mgr:doMaxBet()
+        self:showBet()
+        self:betLightPot()
+	end
+end
+
+function SlotsUI:stopRewardCallBack(event)
+	if event.name == "ended" then
+		local state = self.mgr:getStatus()
+	    if state ~= SlotsGameStatus.status_reward then
+	        return
+	    end
+	    if self.showRewardState.showCoinOver == 1 then
+	    	if self.mgr:getRewardLevel() < SlotsRewardLevel.level_4 then
+	    		if self.armRewardEx then
+		    		self.armRewardEx:getAnimation():gotoAndPause(0)
+		    		self.panelRewardEx:setVisible(false)
+		    	end
+		    	if self.small_win_Panel then
+			    	self.small_win_Panel:stopAllActions()
+			    end
+			    self:showHitCoinAiEnd()
+			else
+				if self.mgr:getBigWinType() == 1 then
+					self.baseText_big_score1:setNumber(self.mgr:getWinScore())
+				elseif self.mgr:getBigWinType() == 2 then
+				elseif self.mgr:getBigWinType() == 3 then
+					if self.bigin_win_panel_3 and self.bigin_win_panel_3.winAct and #self.bigin_win_panel_3.winAct > 0 then
+						local temLevel = self.bigin_win_panel_3.winAct[#self.bigin_win_panel_3.winAct]
+						self.bigin_win_panel_3.winAct = {}
+						self.baseArmature_big_reward3:stopAllActions()
+						self.baseArmature_big_reward3:getAnimation():playWithIndex(temLevel - 4)
+						AudioManager.stopAllEffects()
+						if self.audioWin and self.audioWin[temLevel] then
+							AudioManager.playEffect(self.audioWin[temLevel])
+						end
+						self.baseText_big_score3:setNumber(self.mgr:getWinScore())
+					end
+				elseif self.mgr:getBigWinType() == 4 then 
+				end
+				-- if self.baseArmature_big_reward4 then
+				-- 	self.baseArmature_big_reward4:getAnimation():gotoAndPause(0)
+				-- end
+	    	end
+	    end
+	end
+end
+
+function SlotsUI:autoCouCallBack(index, event)
+	printToLog("SlotsUI:autoCouCallBack", index, event.name)
+	if event.name == "began" then
+		AudioManager.playEffect(2)
+	elseif event.name == "ended" then
+		self:showAutoWind(false)
+		self.mgr:setAutoCou(index)
+		self:showAutoCou()
+		self.mgr:doAuto(true)
+		self.mgr:sendStart()
+	end
+end
+
+function SlotsUI:hideAutoWindCallBack(event)
+	if event.name == "began" then
+		AudioManager.playEffect(2)
+	elseif event.name == "ended" then
+		self:showAutoWind(false)
+	end
+end
+
+-- 亮奖池
+function SlotsUI:betLightPot()
+	printToLog("SlotsUI:betLightPot")
+end
+-----------------------------------------------------按钮事件end--------------------------------------
+--免费总结算
+function SlotsUI:showFreeEndAllReward()
+	if not self.audioBG then
+		AudioManager.stopMusic()
+	else
+		AudioManager.playMusic(self.audioBG)
+	end
+	local freeTime,freeWinScore = self.mgr:getTotalFree()
+	self.panelFreeReward:setVisible(true)
+	local endFreeRewardAni = cc.Sequence:create(
+		cc.DelayTime:create(3),
+		cc.CallFunc:create(function()
+			if self.audioReward3 then
+				self.audioWinId = AudioManager.playEffect(self.audioReward3)
+			end
+			if freeWinScore > 0 then
+				self:showRewardCoin(function(index)
+					if index == 1 then
+						self:showRollFreeRewardNum(self.mgr:getUserScore())
+					end
+				end)
+			end
+		end),
+		cc.DelayTime:create(freeWinScore>0 and 3 or 0),
+		cc.CallFunc:create(function()
+			self.panelFreeReward:setVisible(false)
+			self.mgr:resetStart()
+			self:changeGameFree(false)
+		end))
+	endFreeRewardAni:setTag(AniType.FreeAllEnd)
+	self.view:runAction(endFreeRewardAni)
+end
+----------------------------------------------旋转函数--------------------------------------------
+function SlotsUI:stopRollAction( ... )
+	AudioManager.stopAllEffects()
+
+	local rollRunAniData = {}
+    rollRunAniData.runDir=1
+    rollRunAniData.runAniTime = 0.3
+    rollRunAniData.runAniType = SlotRollModel.RollAniType.EaseSineOut
+    rollRunAniData.runAniParam = {}
+    rollRunAniData.endPosMatch = true
+    rollRunAniData.funSlowOk = self.rollOverCallBack
+
+    for i=1,#self.itemCou do
+    	if self.mgr:getGameType() == 1 then    ----区分开掉落消失模式
+    		rollRunAniData.runRollDes = self.iconItemSize[i][2]*self.mgr._showOnePageNums[i]
+        	self.rollNodeModel[i]._nodeList:stopAllActions()            
+        	self.rollNodeModel[i]:slowRollToStop(rollRunAniData)--播放
+    	end
+    end        
+end
+
+function SlotsUI:startRollAction()
+	printToLog("SlotsUI-滚动动画")
+    --滚动动画    
+    local rollallTime = self.mgr.runFirstListTime
+    local rollCellTime = rollallTime/self.mgr._runRollAllItemNums[1]
+    local returnBackTime = self.mgr.returnBackTime --回弹的时间
+    local returnBackDesNum = self.mgr.returnBackDesNum--回弹的距离
+    local frontInTime = self.mgr.frontInTime--启动往上时间
+    local frontDesNum = self.mgr.frontDesNum--启动往上距离
+
+    self.temRunEndCol = 0
+    self.rollOverEndCol = 0
+    local rollRunAniData = {}
+    rollRunAniData.runDir=1
+    
+    rollRunAniData.runAniType = SlotRollModel.RollAniType.RunSlotNormal
+    --rollRunAniData.runAniParam = {inProb=0.2,outProb=0.2}
+    rollRunAniData.posMustMatch = true
+    rollRunAniData.funSlowOk = self.rollOverCallBack
+    for i=1,#self.itemCou do
+    	if self.iconItemSize and self.iconItemSize[i][2] then
+	        rollRunAniData.runAniTime = frontInTime + rollCellTime*self.mgr._runRollAllItemNums[i] + returnBackTime
+
+	        local tmOut = returnBackTime/rollRunAniData.runAniTime
+	        local DesOut= returnBackDesNum/self.mgr._runRollAllItemNums[i]
+	        local tmIn = frontInTime/rollRunAniData.runAniTime
+	        local DesIn= frontDesNum/self.mgr._runRollAllItemNums[i]
+
+	        rollRunAniData.runAniParam = {inProb=tmIn,inDesProb=DesIn,outProb=tmOut,outDesProb=DesOut}
+
+	    	rollRunAniData.runRollDes = self.iconItemSize[i][2]*self.mgr._runRollAllItemNums[i]
+	        self.rollNodeModel[i]:clearAniParameter()
+	        self.rollNodeModel[i]:addAniParameter(rollRunAniData)   
+	        self.rollNodeModel[i]:setRunItemData(self.mgr._dataRollItems[i],true)
+	        local delayTm = self.delayRollTime*(i-1)
+	        self.rollNodeModel[i]._nodeList:runAction(cc.Sequence:create(
+				cc.DelayTime:create(delayTm),
+				cc.CallFunc:create(function()
+	                self.rollNodeModel[i]:doRunAni()--播放
+	            end)))
+        end
+    end
+
+    if self.audioRollStart then
+		self.audioHandStart = AudioManager.playEffect(self.audioRollStart)
+	end
+	if self.audioRolling then
+		AudioManager.playEffect(self.audioRolling, true)
+	end
+	printToLog("SlotsUI-滚动动画-end")
+end
+
+function SlotsUI:showRewardLines(lineRes)
+	local lines = self.mgr:getResultLine()
+    -- dump(lines,"showRewardLines")
+	local iconLines = {}
+	for k,v in pairs(lines) do
+		if v[1] ~= -1 and v[1] ~= 255 then
+			-- printToLog("k="..k)
+			local line = self.imgLines[k]	
+            if self.imgLineNum[k] then		
+			    self.imgLineNum[k]:setVisible(true)
+            end
+            if(line) then
+				line:setVisible(true)
+				table.insert(iconLines, line)
+			end
+		end
+	end
+
+	if #iconLines>0 then
+        for k,v in pairs(iconLines) do
+			v:setVisible(true)
+		end
+		self.panelLine:setVisible(true)
+	end
+
+    self:showRewardLight()
+end
+
+function SlotsUI:showRewardLight()
+	local lights = self.mgr:getLightTab()
+	local results = self.mgr:getResultTab()
+--    dump(lights,"showRewardLight111")
+--    dump(results,"showRewardLight222")
+	for i=1,#self.itemCou do
+		for j=1,self.itemCou[i] do
+			if lights[j][i] == 1 then
+				local item = results[j][i]+1
+				if self.armRes[item] then--播放图标动画
+                    local posDownEx = self.rollNodeModel[i]._showNumsEx*0.5
+                    local lightDownUpIdx = self.itemCou[i]-j+posDownEx
+                    -- printToLog("lightDownUpIdx:",i,lightDownUpIdx)
+					self.rollNodeModel[i]:setAniTypeAndPlay(self.armRes[item],lightDownUpIdx)
+				end
+			end
+		end
+	end
+end
+
+
+function SlotsUI:createCoin(parentNode)
+	--使用
+	local spr = cc.Sprite:create(coinPath.."1/1.png")
+	spr:move(cc.p(0,0)):addTo(parentNode)
+
+	local act = cc.AnimationCache:getInstance():getAnimation(coinActName[math.random(1,2)])
+	local act2 = cc.RepeatForever:create(cc.Animate:create(act))
+	-- local act2 = cc.Animate:create(act:clone())
+	spr:runAction(act2)
+
+	return spr
+end
+
+function SlotsUI:showRewardCoin(callback)
+	local toPos = self.panelGoldPos:convertToWorldSpace(cc.p(0,0))
+	toPos = self.panelFreeCoin:convertToNodeSpace(toPos)
+	local rota2 = cc.pGetAngle(cc.p(0,0), toPos)
+	local speed = (cc.pGetDistance(cc.p(0,0), toPos)+150)/1
+
+	for i=1,30 do
+		local spr = self:createCoin(self.panelFreeCoin)
+
+		local minLen = 100
+		local maxLen = 300
+		local rota = (360/30)*i
+		local len = math.random(minLen, maxLen)
+		local toPos1 = cc.p(len*math.cos(rota), len*math.sin(rota))
+		local delayTime = (math.abs(rota-rota2)/360)*0.5*1+0.5
+		local moveTime = cc.pGetDistance(toPos1, toPos)/speed
+		spr:setScale(math.random(300,400)/1000)
+		spr:runAction(cc.Sequence:create(
+			cc.MoveTo:create(0.4, toPos1),
+			cc.DelayTime:create(delayTime),
+			cc.CallFunc:create(function()
+				spr:runAction(cc.MoveTo:create(moveTime, toPos))
+				spr:runAction(cc.Sequence:create(
+					cc.DelayTime:create(moveTime-0.1),
+					cc.ScaleTo:create(0.1, 0),
+					cc.CallFunc:create(function()
+						if callback then
+							callback(i)
+						end
+					end)
+				))
+				-- spr:runAction(cc.ScaleTo:create(moveTime, 0))
+			end)
+		))
+	end
+end
+
+function SlotsUI:showRewardCoinBoom(goldCou, callback)
+	local maxTime = 0
+	local delayTime = 0.03
+	for i=1,goldCou do
+		local spr = self:createCoin(self.panelRewardCoin)
+
+		local minLen = 300
+		local maxLen = 600
+		local rota = math.random(0, 355)--(360/30)*i+math.floor(-10, 10)
+		local len = math.random(minLen, maxLen)
+		spr:setRotation(rota)
+		local toPos1 = cc.p(len*math.cos(rota), len*math.sin(rota))
+		local moveTime = len/math.random(300, 600)
+		maxTime = maxTime>moveTime and maxTime or moveTime
+
+		spr:setScale(math.random(200,500)/1000)
+		-- spr:setOpacity(0)
+		spr:runAction(cc.Sequence:create(
+			-- cc.DelayTime:create(delayTime*i),
+			-- cc.FadeIn:create(0),
+			cc.CallFunc:create(function()
+				spr:runAction(cc.Spawn:create(
+					cc.MoveTo:create(moveTime, toPos1),
+					cc.Sequence:create(
+						cc.DelayTime:create(moveTime*0.5),
+						cc.FadeOut:create(moveTime*0.5),
+						cc.RemoveSelf:create()
+					)
+				))
+			end)
+		))
+	end
+
+	self.panelRewardCoin:runAction(cc.Sequence:create(
+		cc.DelayTime:create(maxTime+0.5),
+		cc.CallFunc:create(function()
+			if callback then
+				callback()
+			end
+		end)
+	))
+end
+
+function SlotsUI:showRewardCoinDown(goldCou, callback)
+	local delayTime = 0.03
+	local moveTime = 1.5
+	local index = 0
+	self.panelRewardCoin:runAction(cc.RepeatForever:create(cc.Sequence:create(
+		cc.DelayTime:create(delayTime),
+		cc.CallFunc:create(function()
+			local spr = self:createCoin(self.panelRewardCoin)
+			spr:setRotation(math.random(0,360))
+			local posX = math.random(0,700)
+			posX = math.random(0,1)==0 and posX or display.width-posX
+			local posY = display.height+100
+			local pos = cc.p(posX, posY)
+			pos = self.panelRewardCoin:convertToNodeSpace(pos)
+			spr:setPosition(pos)
+
+			local toPos = cc.p(posX, -100)
+			toPos = self.panelRewardCoin:convertToNodeSpace(toPos)
+
+			spr:setScale(math.random(200,500)/1000)
+			spr:runAction(cc.Sequence:create(
+				cc.MoveTo:create(moveTime, toPos),
+				cc.RemoveSelf:create()
+			))
+			index = index + 1
+			if index>goldCou then
+				self.panelRewardCoin:stopAllActions()
+				self.panelRewardCoin:runAction(cc.Sequence:create(
+					cc.DelayTime:create(moveTime),
+					cc.CallFunc:create(function()
+						self.panelRewardCoin:removeAllChildren()
+					end)
+				))
+			end
+		end)
+	)))
+end
+---只是金币播放结束
+function SlotsUI:endReward()
+	printToLog("特效播放完成------------")
+	self.view:unschedule("showReward")
+	self.view:stopActionByTag(AniType.FreeAllEnd)
+	self.view:stopActionByTag(AniType.SlotEnd)
+    self.view:stopActionByTag(AniType.RollBackEnd)
+    self.panelReward:setVisible(false)
+    self.panelReward:stopAllActions()
+
+    if self.audioWinId then
+		AudioManager.stopEffect(self.audioWinId)
+        self.audioWinId = nil
+	end
+    if self.audioWinSuperId then
+		AudioManager.stopEffect(self.audioWinSuperId)
+	end
+    
+    if self.small_win_Panel then
+		self.small_win_Panel:setVisible(false)
+	end
+
+	if self.bigin_win_panel_1 then
+		self.bigin_win_panel_1:setVisible(false)
+	end
+	if self.bigin_win_panel_2 then
+		self.bigin_win_panel_2:setVisible(false)
+	end
+	if self.bigin_win_panel_3 then
+		self.bigin_win_panel_3:setVisible(false)
+	end
+	if self.bigin_win_panel_4 then
+		self.bigin_win_panel_4:setVisible(false)
+	end
+	if self.superWinGE_panel then
+		self.superWinGE_panel:setVisible(false)
+	end
+    if self.Panel_exportJsonBase then
+        self.Panel_exportJsonBase:setVisible(false)
+    end
+    if self.small_win_Panel then
+    	self.small_win_Panel:stopAllActions()
+    end
+    if self.baseArmature_big_reward1 then
+    	self.baseArmature_big_reward1:stopAllActions()
+    end
+   	if self.baseText_big_score1 then
+   		self.baseText_big_score1:stopAllActions()
+   	end
+    if self.baseArmature_big_reward2 then
+    	self.baseArmature_big_reward2:stopAllActions()
+    end
+    if self.baseArmature_big_reward3 then
+    	self.baseArmature_big_reward3:stopAllActions()
+    end
+    if self.baseArmature_big_reward4 then
+    	self.baseArmature_big_reward4:stopAllActions()
+    end
+end
+
+function SlotsUI:endRewardLight()
+    printToLog("隐藏连线")
+	self.panelLine:unschedule("showStartLight")
+	self.panelLine:unschedule("showLines")
+	self.panelLine:unschedule("runRewardLight")
+	self.panelLine:setVisible(false)
+	for k,v in pairs(self.imgLines) do
+		v:setVisible(false)
+		-- v:stopAllActions()
+	end
+	for k,v in pairs(self.imgLineNum) do
+		v:setVisible(false)
+	end
+	for i=1,#self.itemCou do
+        self.rollNodeModel[i]:clearAniParameter()
+	end
+end
+
+---------------------------------------------------设置函数-------------------------------
+
+--刷新剩余免费次数
+function SlotsUI:updateFreeLeftTime()
+	local freeCou = self.mgr:getFreeCou()
+	printToLog("免费次数::::",freeCou)
+	self.txtFree:setString(freeCou)
+    if self.btnStopFree then
+        local txtStopFree = self.btnStopFree:getChildByName("Text_free_stop")
+        txtStopFree:setString(freeCou)
+    end
+end
+
+function SlotsUI:anctionFree()
+	if tolua.type(self.armFree) == "ccs.Armature" then
+		self.armFree:getAnimation():playWithIndex(0)
+	elseif tolua.type(self.armFree) == "cc.ParticleSystemQuad" then
+		self.armFree:resetSystem()
+	end
+end
+
+function SlotsUI:showUserGold(bAni,ntm)
+	local userScore = self.mgr:getUserScore() or 0
+	-- if status == SlotsGameStatus.status_reward then
+	-- 	userScore = userScore - self.mgr:getWinScore()
+	-- end
+    printToLog("===showUserGold======",userScore)
+    if bAni then        
+        self.txtGold:bounceToNumber(math.floor(userScore),ntm or 1)
+    else
+	    self.txtGold:setNumber(userScore)
+    end
+end
+
+function SlotsUI:showWinScore(bReset)  
+	-- printToLog("SlotsUI:showWinScore", debug.traceback())  
+	if self.mgr:getIsFree() then
+		local totalWinScore = self.mgr:getTotalFreeWin() or 0
+		self.txtGetGold:setString(string.format("%d", totalWinScore))
+	else
+		local winScore = self.mgr:getWinScore() or 0
+		self.txtGetGold:setString(string.format("%d", winScore))
+	end
+end
+
+function SlotsUI:showBet()
+	local bet,betLine,betGold = self.mgr:getBet()
+    printToLog("===showBet",bet,betLine,betGold)
+	if self.mgr:getHaveLine() then
+		self.txtLine:setString(betLine)
+	else
+		self.txtLine:setString(self.mgr:getMaxLine())
+	end
+	self.txtBet:setString(string.format("%d", bet))
+	self.txtMaxBet:setString(string.format("%d", betGold))
+
+	if(betGold <= self.mgr:getUserScore()) then
+		print("------------")
+        self:setButtonEnable(self.btnStart,true)  
+	end
+end
+
+function SlotsUI:Screenshots()
+end
+
+function SlotsUI:showSuperWinAni(level)
+  --   if level<=3 then 
+  --       self:hideSpecialEffects()
+		-- self:showHitCoinAiEnd()
+  --   end
+    if self.Panel_exportJson then
+        self.Panel_exportJson:setVisible(false)
+    end
+	level=6
+    local delayTm = 3.6
+	self.Panel_exportJsonBase:setVisible(true)
+	--self.panelReward:setVisible(true)
+    self.small_win_Panel:setVisible(false)
+	self.super_win_panel:setVisible(true)
+    local showPtIdx = level-3
+    
+	if self.audioWin and self.audioWin[level] then
+		self.audioWinId = AudioManager.playEffect(self.audioWin[level]) 
+        self.audioWinSuperId = AudioManager.playEffect("slots/audio/big_win6.mp3")         
+	end
+    self.baseText_super_score:setVisible(true)
+	self.baseText_super_score:setNumber(0)
+	self.baseText_super_score:bounceToNumber(self.mgr:getWinScore(), delayTm-1.2)	
+	
+	self.baseArmature_super_reward:setVisible(true)
+	self.baseArmature_super_reward:getAnimation():play("dajiang_3")
+	self.baseArmature_super_reward:getAnimation():setMovementEventCallFunc(function (armature, movementType, movementID)
+		if movementType == ccs.MovementEventType.complete then
+            --self.baseText_super_score:setVisible(false)
+		end
+	end)
+	self.super_win_panel:stopAllActions()
+	self.super_win_panel:runAction(cc.Sequence:create(cc.DelayTime:create(delayTm),cc.CallFunc:create(function ()
+            self.baseText_super_score:setVisible(false)
+            self.super_win_panel:setVisible(false)
+            self.baseArmature_super_reward:stopAllActions()
+            self.baseArmature_super_reward:setVisible(false)
+            self:hideSpecialEffects()
+            self:showHitCoinAiEnd()
+        end)))
+end
+
+function SlotsUI:showSamllWin(level)
+	----不存在
+    
+	printToLog("level:",level)
+	local idx = level-1
+	self.Panel_exportJsonBase:setVisible(true)
+	self.small_win_Panel:setVisible(true)
+    self.super_win_panel:setVisible(false)
+	self.baseArmature_small_reward:setVisible(true)
+    
+    local anims = {"animation", "animation2", "animation3"}
+    self.baseArmature_small_reward:setAnimation(0, anims[level], false)
+    print("SlotsUI:showSamllWin", anims[level])
+	-- end
+	if self.audioWin and self.audioWin[level] then
+        print("self.audioWin[level]:",self.audioWin[level])
+        AudioManager.playEffect(self.audioWin[level])
+	end
+	self.baseText_small_score:setNumber(0)
+	self.baseText_small_score:bounceToNumber(self.mgr:getWinScore(), 1.0)
+
+	---延迟一定时间后关闭
+    self.small_win_Panel:stopAllActions()
+	self.small_win_Panel:runAction(cc.Sequence:create(
+		cc.DelayTime:create(2.5),
+		cc.CallFunc:create(function()
+			self:hideSpecialEffects()
+			self:showHitCoinAiEnd()
+		end),
+		cc.Hide:create()
+	))
+end
+
+
+function SlotsUI:onInsureSuccess( )
+	local userScore = self.mgr:getUserScore() or 0
+	self.txtGold:setNumber(userScore)
+end

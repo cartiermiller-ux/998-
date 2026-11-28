@@ -1,0 +1,4 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-18 00:01:32 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-18 00:01:34 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-18 02:51:28 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-18 02:51:29 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!

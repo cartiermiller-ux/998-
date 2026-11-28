@@ -1,0 +1,37 @@
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-08 23:02:38 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-08 23:02:44 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-09 05:14:44 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 3,byteIndex = 141
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-09 05:14:47 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 3,byteIndex = 148
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-09 05:14:47 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-09 05:14:47 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-10 21:26:32 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-10 21:26:33 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-10 21:26:33 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-10 23:36:26 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-10 23:36:26 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-12 01:42:03 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-12 01:42:03 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-12 09:56:42 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 3,byteIndex = 141
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-12 09:56:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 3,byteIndex = 148
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-12 09:56:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-12 09:56:45 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-12 13:05:40 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-12 13:05:40 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51402: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51406: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51367: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51404: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).close]: 服务器serverid = 418掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51353: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51403: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51407: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).close]: 服务器serverid = 460掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).close]: 服务器serverid = 470掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51381: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).close]: 服务器serverid = 420掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).close]: 服务器serverid = 462掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).close]: 服务器serverid = 419掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51391: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).close]: 服务器serverid = 461掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).close]: 服务器serverid = 471掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-12 20:12:53 func[main.(*ServerNode).close]: 服务器serverid = 472掉线

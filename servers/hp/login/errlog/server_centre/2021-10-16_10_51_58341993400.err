@@ -1,0 +1,167 @@
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-16 10:51:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51824: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51807: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51818: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51810: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51805: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51804: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51823: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51814: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 372掉线
+ last log timeOut 
+totaltime 204.0221ms  t1 time 197.4297ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51813: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 232.0666ms  t1 time 205.4434ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51808: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 224.5521ms  t1 time 217.8775ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51811: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 225.1531ms  t1 time 217.3681ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51817: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 231.3004ms  t1 time 225.1531ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51798: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 226.6788ms  t1 time 217.916ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51800: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 229.2332ms  t1 time 223.5909ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 373掉线
+ last log timeOut 
+totaltime 244.71ms  t1 time 229.2332ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 388掉线
+ last log timeOut 
+totaltime 299.8427ms  t1 time 296.7728ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51812: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 244.7041ms  t1 time 242.6372ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51815: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 249.3293ms  t1 time 244.7048ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51801: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 255.496ms  t1 time 233.9131ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 368掉线
+ last log timeOut 
+totaltime 261.6102ms  t1 time 256.4682ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51799: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 266.2243ms  t1 time 261.6102ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51806: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 274.1476ms  t1 time 257.2717ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51819: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 275.1641ms  t1 time 274.1476ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51809: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 252.758ms  t1 time 249.113ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51803: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 255.8031ms  t1 time 252.758ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 383掉线
+ last log timeOut 
+totaltime 256.9032ms  t1 time 255.3362ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51821: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 263.0233ms  t1 time 256.9032ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51802: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 262.5013ms  t1 time 249.6659ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51816: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 265.0906ms  t1 time 263.0472ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51820: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 270.2236ms  t1 time 265.0906ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51837: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 282.0011ms  t1 time 270.2236ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51825: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 282.0011ms  t1 time 282.0011ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 375掉线
+ last log timeOut 
+totaltime 280.4335ms  t1 time 279.4124ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51822: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 278.316ms  t1 time 277.2895ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51846: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 276.2653ms  t1 time 276.2653ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 382掉线
+ last log timeOut 
+totaltime 272.1886ms  t1 time 271.1584ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 374掉线
+ last log timeOut 
+totaltime 262.4465ms  t1 time 262.4465ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51843: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 263.4779ms  t1 time 262.4465ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51836: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 261.3388ms  t1 time 261.3388ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51850: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 244.3257ms  t1 time 243.3001ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51826: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 220.7874ms  t1 time 220.7874ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51830: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 221.8176ms  t1 time 220.7874ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51840: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 219.7553ms  t1 time 219.7553ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51839: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 227.0771ms  t1 time 214.6261ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 389掉线
+ last log timeOut 
+totaltime 222.3996ms  t1 time 222.3996ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 392掉线
+ last log timeOut 
+totaltime 216.722ms  t1 time 216.722ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 387掉线
+ last log timeOut 
+totaltime 216.722ms  t1 time 216.722ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51842: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 211.6007ms  t1 time 211.6007ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51848: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 211.1068ms  t1 time 210.049ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 394掉线
+ last log timeOut 
+totaltime 203.8896ms  t1 time 202.8699ms
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 384掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51852: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 393掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51833: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51851: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 367掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51849: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51831: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 407掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 369掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51841: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51828: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51844: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51835: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 409掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 408掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51827: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51853: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 399掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 397掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 398掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51834: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51838: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51847: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 403掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51845: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 404掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:51832: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 11:37:28 func[main.(*ServerNode).close]: 服务器serverid = 412掉线

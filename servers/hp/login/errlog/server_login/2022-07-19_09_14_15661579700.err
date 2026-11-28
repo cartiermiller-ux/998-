@@ -1,0 +1,42 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-19 09:14:15 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-19 09:14:18 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-19 09:20:34 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-19 10:10:54 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-19 10:10:57 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-19 10:16:27 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-19 10:28:59 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-19 13:05:30 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-19 14:29:14 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-19 18:46:01 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-19 19:05:06 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:26:38 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:27:09 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:27:39 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:28:09 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:28:40 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:29:10 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:29:41 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:30:11 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:30:41 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:31:12 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:31:42 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:32:13 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:32:43 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:33:14 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:33:44 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:34:14 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:34:45 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:35:15 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:35:46 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:36:16 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:36:46 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:37:17 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:37:47 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:38:18 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:38:49 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:39:19 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:39:50 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:40:21 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:40:52 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-07-19 19:41:22 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2022-07-19 20:42:50 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!

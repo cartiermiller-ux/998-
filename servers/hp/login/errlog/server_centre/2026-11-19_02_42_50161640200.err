@@ -1,0 +1,13 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2026-11-19 02:42:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2026-11-19 02:46:44 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-19 02:50:29 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-19 02:50:29 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-19 04:44:30 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 26164,byteIndex = 14
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-19 04:44:40 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-19 04:44:40 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-19 04:44:40 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 42684,byteIndex = 14
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-19 04:44:50 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-19 04:44:50 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-19 05:50:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 78
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-19 05:50:30 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-19 05:50:30 func[main.(*ServerNode).close]: 服务器serverid = 0掉线

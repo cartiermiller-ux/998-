@@ -1,0 +1,1 @@
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:823: [Erro]: 2021-09-07 03:08:37 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！

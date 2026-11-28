@@ -1,0 +1,24 @@
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:31:49 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:32:46 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 2,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:33:47 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:34:47 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:34:55 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:35:38 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 2,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:35:46 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 2,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:36:27 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:38:02 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:38:49 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:38:52 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:38:55 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:38:58 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:39:02 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:46:58 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:47:01 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:47:04 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:47:54 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:48:41 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:48:47 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:53:39 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 11:03:44 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 2,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 11:10:03 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 11:10:07 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!

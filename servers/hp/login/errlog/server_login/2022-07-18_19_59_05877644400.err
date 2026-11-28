@@ -1,0 +1,6 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/myRedis/redisLogic.go:79: [Erro]: 2022-07-18 19:59:05 func[myRedis.CheckCtrBlack]: CheckCtrBlack error: read tcp 127.0.0.1:53975->127.0.0.1:6379: i/o timeout
+E:/congServer/Serverxinyue/LoginServerHN/src/myRedis/redisLogic.go:79: [Erro]: 2022-07-18 20:00:04 func[myRedis.CheckCtrBlack]: CheckCtrBlack error: read tcp 127.0.0.1:53987->127.0.0.1:6379: i/o timeout
+E:/congServer/Serverxinyue/LoginServerHN/src/myRedis/redisLogic.go:79: [Erro]: 2022-07-18 20:00:18 func[myRedis.CheckCtrBlack]: CheckCtrBlack error: read tcp 127.0.0.1:53991->127.0.0.1:6379: i/o timeout
+E:/congServer/Serverxinyue/LoginServerHN/src/myRedis/redisLogic.go:79: [Erro]: 2022-07-18 20:00:18 func[myRedis.CheckCtrBlack]: CheckCtrBlack error: read tcp 127.0.0.1:53992->127.0.0.1:6379: i/o timeout
+E:/congServer/Serverxinyue/LoginServerHN/src/myRedis/redisLogic.go:79: [Erro]: 2022-07-18 20:01:17 func[myRedis.CheckCtrBlack]: CheckCtrBlack error: read tcp 127.0.0.1:54014->127.0.0.1:6379: i/o timeout
+E:/congServer/Serverxinyue/LoginServerHN/src/myRedis/redisLogic.go:79: [Erro]: 2022-07-18 20:01:19 func[myRedis.CheckCtrBlack]: CheckCtrBlack error: read tcp 127.0.0.1:54016->127.0.0.1:6379: i/o timeout

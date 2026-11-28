@@ -1,0 +1,3 @@
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-09-10 23:38:44 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-09-10 23:38:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-09-10 23:38:45 func[main.(*ServerNode).close]: 服务器serverid = 0掉线

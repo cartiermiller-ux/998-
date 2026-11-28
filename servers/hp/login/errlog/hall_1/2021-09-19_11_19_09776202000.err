@@ -1,0 +1,8 @@
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2021-09-19 11:19:09 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=785466)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2021-09-19 11:19:10 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=785466)
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-09-19 14:46:53 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-09-19 15:00:21 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-09-19 15:07:26 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-09-19 15:51:39 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-09-19 17:27:47 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-09-19 17:42:09 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！

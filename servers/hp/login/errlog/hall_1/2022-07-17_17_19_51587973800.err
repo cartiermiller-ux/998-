@@ -1,0 +1,12 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-17 17:19:51 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-17 18:10:27 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-17 18:18:19 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 3,lang=0,str=登录失效,密码失效，该账号可能已在其他设备登录
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-17 20:20:21 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-17 21:03:58 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-17 21:10:36 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-17 21:26:48 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-17 21:26:59 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-17 21:28:26 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 03:13:49 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 03:27:36 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 3,lang=0,str=登录失效,密码失效，该账号可能已在其他设备登录
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 03:32:28 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！

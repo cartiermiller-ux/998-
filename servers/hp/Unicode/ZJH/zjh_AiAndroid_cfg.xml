@@ -1,0 +1,2087 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 机器人AI配置
+注：1.只要有上下限即代表，要在之间随机
+	2.权重区间为累加，比如A,B,C配置为20;50;100 则代表对应的权重A=20，B=50-20=30，C=100-50=50
+<data rate="触发概率百分比值" robottype="0=专闷 1=专跟 2=小心 3=常规 4=遇到就看类型" lookroundmax="看牌需要最大轮数|当为遇到就看牌型时大于对10及以上牌看牌的概率百分比值" lookroundmin="看牌需要最小轮数|当为遇到就看牌型时小于对10时看牌的概率百分比值">
+	<lookcutrounds(闷牌根据当前下注缩减轮数)>
+		<lcrconf times="闷牌当前总下注倍数" rounds="缩减轮数（本来预置的闷牌轮数减去这个值，当小于0立即看牌）"/>
+	</lookcutrounds>
+	<ladd>
+		<laconf rate="加倍的百分比概率" times="加注倍数"/> =1代表就是跟住，=2代表下注金额=原来基础上*2
+	</ladd>
+	<best(最好牌)>（即机器人知道自己的牌是否是场上的最大的牌）
+		<conf type="0=散牌小于Q和235 1=散牌大于对于Q 2=对子小于10 3=对子大于等于10 4=顺子 5=金花 6=顺金 7=豹子" giveuprate="弃牌百分比值" followroundmax="看牌后跟的轮数上限" followroundmin="看牌后跟的轮数下限" giveupate="到达开牌时弃牌的百分比概率">
+			<followcutrounds>
+				<fcrconf times="看牌后当前跟注倍数" rounds="缩减倍数"/>
+			</followcutrounds>
+			<fadd>
+				<faconf rate="看牌后加注百分比概率值" times="加注倍数"/>
+			</fadd>
+		</conf>
+	<best>
+	<notbest>
+		<conf type="0=散牌小于Q和235 1=散牌大于对于Q 2=对子小于10 3=对子大于等于10 4=顺子 5=金花 6=顺金 7=豹子" giveuprate="弃牌百分比值" followroundmax="看牌后跟的轮数上限" followroundmin="看牌后跟的轮数下限" giveupate="到达开牌时弃牌的百分比概率">
+			<followcutrounds>
+				<fcrconf times="看牌后加注百分比概率值" times="加注倍数"/>
+			</followcutrounds>
+			<fadd>
+				<faconf rate="看牌后加注百分比概率值" times="加注倍数"/>
+			</fadd>
+		</conf>
+	</notbest>
+</data>
+-->
+<zjh>
+	<data rate= "1" robottype="0" lookroundmax="15" lookroundmin="11">
+		<lookcutrounds>
+			<lcrconf times="1" rounds="0" />
+			<lcrconf times="2" rounds="0" />
+			<lcrconf times="4" rounds="0" />
+			<lcrconf times="8" rounds="0" />
+			<lcrconf times="16" rounds="0" />
+			<lcrconf times="32" rounds="0" />
+		</lookcutrounds>
+		<ladd>
+			<laconf rate="70" times="1" />
+			<laconf rate="85" times="2" />
+			<laconf rate="94" times="4" />
+			<laconf rate="97" times="8" />
+			<laconf rate="99" times="16" />
+			<laconf rate="100" times="32" />
+		</ladd>
+		<best>
+			<conf type="0" followroundmax="0" followroundmin="0" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="1" followroundmax="0" followroundmin="0" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="2" followroundmax="0" followroundmin="0" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="3" followroundmax="0" followroundmin="0" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="4" followroundmax="0" followroundmin="0" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="5" followroundmax="0" followroundmin="0" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>			
+			</conf>
+			<conf type="6" followroundmax="0" followroundmin="0" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="7" followroundmax="0" followroundmin="0" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>			
+			</conf>
+		</best>
+		<notbest>
+			<conf type="0" followroundmax="15" followroundmin="15" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>			
+			</conf>
+			<conf type="1" followroundmax="15" followroundmin="15" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="2" followroundmax="15" followroundmin="15" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>			
+			</conf>
+			<conf type="3" followroundmax="15" followroundmin="15" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>			
+			</conf>
+			<conf type="4" followroundmax="15" followroundmin="15" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="5" followroundmax="15" followroundmin="15" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>			
+			</conf>
+			<conf type="6" followroundmax="15" followroundmin="15" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>			
+			</conf>
+			<conf type="7" followroundmax="15" followroundmin="15" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+		</notbest>
+	</data>
+	<data rate= "5" robottype="0" lookroundmax="15" lookroundmin="10">
+		<lookcutrounds>
+			<lcrconf times="1" rounds="0" />
+			<lcrconf times="2" rounds="0" />
+			<lcrconf times="4" rounds="1" />
+			<lcrconf times="8" rounds="2" />
+			<lcrconf times="16" rounds="3" />
+			<lcrconf times="32" rounds="4" />
+		</lookcutrounds>
+		<ladd>
+			<laconf rate="70" times="1" />
+			<laconf rate="85" times="2" />
+			<laconf rate="94" times="4" />
+			<laconf rate="97" times="8" />
+			<laconf rate="99" times="16" />
+			<laconf rate="100" times="32" />
+		</ladd>
+		<best>
+			<conf type="0" followroundmax="0" followroundmin="0" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="1" followroundmax="2" followroundmin="1" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="1" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="2" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="90" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="2" followroundmax="2" followroundmin="2" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="3" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="75" times="1" />
+					<faconf rate="95" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="3" followroundmax="3" followroundmin="2" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="3" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="40" times="1" />
+					<faconf rate="65" times="2" />
+					<faconf rate="85" times="4" />
+					<faconf rate="95" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="4" followroundmax="4" followroundmin="3" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="1" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="3" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="22" times="1" />
+					<faconf rate="44" times="2" />
+					<faconf rate="69" times="4" />
+					<faconf rate="84" times="8" />
+					<faconf rate="94" times="16" />
+					<faconf rate="99" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="5" followroundmax="6" followroundmin="4" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="1" />
+					<fcrconf times="32" rounds="1" />
+					<fcrconf times="64" rounds="2" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="10" times="1" />
+					<faconf rate="25" times="2" />
+					<faconf rate="45" times="4" />
+					<faconf rate="70" times="8" />
+					<faconf rate="85" times="16" />
+					<faconf rate="95" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="6" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="5" times="1" />
+					<faconf rate="10" times="2" />
+					<faconf rate="20" times="4" />
+					<faconf rate="35" times="8" />
+					<faconf rate="60" times="16" />
+					<faconf rate="85" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="7" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="0" times="1" />
+					<faconf rate="5" times="2" />
+					<faconf rate="15" times="4" />
+					<faconf rate="30" times="8" />
+					<faconf rate="50" times="16" />
+					<faconf rate="75" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>	
+			</conf>
+		</best>
+		<notbest>
+			<conf type="0" followroundmax="0" followroundmin="0" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="1" followroundmax="2" followroundmin="1" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="1" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="2" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="90" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="2" followroundmax="2" followroundmin="2" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="3" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="75" times="1" />
+					<faconf rate="95" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="3" followroundmax="3" followroundmin="2" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="3" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="40" times="1" />
+					<faconf rate="65" times="2" />
+					<faconf rate="85" times="4" />
+					<faconf rate="95" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="4" followroundmax="4" followroundmin="3" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="1" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="3" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="22" times="1" />
+					<faconf rate="44" times="2" />
+					<faconf rate="69" times="4" />
+					<faconf rate="84" times="8" />
+					<faconf rate="94" times="16" />
+					<faconf rate="99" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>				
+			</conf>
+			<conf type="5" followroundmax="6" followroundmin="4" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="1" />
+					<fcrconf times="32" rounds="1" />
+					<fcrconf times="64" rounds="2" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="10" times="1" />
+					<faconf rate="25" times="2" />
+					<faconf rate="45" times="4" />
+					<faconf rate="70" times="8" />
+					<faconf rate="85" times="16" />
+					<faconf rate="95" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="6" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="5" times="1" />
+					<faconf rate="10" times="2" />
+					<faconf rate="20" times="4" />
+					<faconf rate="35" times="8" />
+					<faconf rate="60" times="16" />
+					<faconf rate="85" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="7" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="0" times="1" />
+					<faconf rate="5" times="2" />
+					<faconf rate="15" times="4" />
+					<faconf rate="30" times="8" />
+					<faconf rate="50" times="16" />
+					<faconf rate="75" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+		</notbest>
+	</data>
+	<data rate= "6" robottype="1" lookroundmax="1" lookroundmin="0" >
+		<lookcutrounds>
+			<lcrconf times="1" rounds="0" />
+			<lcrconf times="2" rounds="0" />
+			<lcrconf times="4" rounds="0" />
+			<lcrconf times="8" rounds="0" />
+			<lcrconf times="16" rounds="0" />
+			<lcrconf times="32" rounds="0" />
+		</lookcutrounds>
+		<ladd>
+			<laconf rate="100" times="1" />
+			<laconf rate="100" times="2" />
+			<laconf rate="100" times="4" />
+			<laconf rate="100" times="8" />
+			<laconf rate="100" times="16" />
+			<laconf rate="100" times="32" />
+		</ladd>
+		<best>
+			<conf type="0" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="70" times="1" />
+					<faconf rate="90" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="1" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="70" times="1" />
+					<faconf rate="90" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="2" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="70" times="1" />
+					<faconf rate="90" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="3" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="35" times="1" />
+					<faconf rate="60" times="2" />
+					<faconf rate="85" times="4" />
+					<faconf rate="95" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="4" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="20" times="1" />
+					<faconf rate="40" times="2" />
+					<faconf rate="70" times="4" />
+					<faconf rate="85" times="8" />
+					<faconf rate="94" times="16" />
+					<faconf rate="99" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="5" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="10" times="1" />
+					<faconf rate="20" times="2" />
+					<faconf rate="40" times="4" />
+					<faconf rate="65" times="8" />
+					<faconf rate="80" times="16" />
+					<faconf rate="90" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="6" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="5" times="1" />
+					<faconf rate="10" times="2" />
+					<faconf rate="20" times="4" />
+					<faconf rate="35" times="8" />
+					<faconf rate="60" times="16" />
+					<faconf rate="85" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="7" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="0" times="1" />
+					<faconf rate="5" times="2" />
+					<faconf rate="15" times="4" />
+					<faconf rate="30" times="8" />
+					<faconf rate="50" times="16" />
+					<faconf rate="75" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+		</best>
+		<notbest>
+			<conf type="0" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="70" times="1" />
+					<faconf rate="90" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="1" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="70" times="1" />
+					<faconf rate="90" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="2" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="70" times="1" />
+					<faconf rate="90" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="3" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="35" times="1" />
+					<faconf rate="60" times="2" />
+					<faconf rate="85" times="4" />
+					<faconf rate="95" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="4" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="20" times="1" />
+					<faconf rate="40" times="2" />
+					<faconf rate="70" times="4" />
+					<faconf rate="85" times="8" />
+					<faconf rate="94" times="16" />
+					<faconf rate="99" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="5" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="10" times="1" />
+					<faconf rate="20" times="2" />
+					<faconf rate="40" times="4" />
+					<faconf rate="65" times="8" />
+					<faconf rate="80" times="16" />
+					<faconf rate="90" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="6" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="5" times="1" />
+					<faconf rate="10" times="2" />
+					<faconf rate="20" times="4" />
+					<faconf rate="35" times="8" />
+					<faconf rate="60" times="16" />
+					<faconf rate="85" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="7" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="0" times="1" />
+					<faconf rate="5" times="2" />
+					<faconf rate="15" times="4" />
+					<faconf rate="30" times="8" />
+					<faconf rate="50" times="16" />
+					<faconf rate="75" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+		</notbest>
+	</data>
+	<data rate= "36" robottype="2" lookroundmax="1" lookroundmin="0" >
+		<lookcutrounds>
+			<lcrconf times="1" rounds="0" />
+			<lcrconf times="2" rounds="0" />
+			<lcrconf times="4" rounds="0" />
+			<lcrconf times="8" rounds="0" />
+			<lcrconf times="16" rounds="0" />
+			<lcrconf times="32" rounds="0" />
+		</lookcutrounds>
+		<ladd>
+			<laconf rate="100" times="1" />
+			<laconf rate="100" times="2" />
+			<laconf rate="100" times="4" />
+			<laconf rate="100" times="8" />
+			<laconf rate="100" times="16" />
+			<laconf rate="100" times="32" />
+		</ladd>
+		<best>
+			<conf type="0" followroundmax="2" followroundmin="1" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="1" followroundmax="2" followroundmin="1" giveuprate="20">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="1" />
+					<fcrconf times="4" rounds="2" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="2" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="2" followroundmax="5" followroundmin="2" giveuprate="5">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="1" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="3" />
+					<fcrconf times="32" rounds="4" />
+					<fcrconf times="64" rounds="5" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="90" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="3" followroundmax="8" followroundmin="4" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="3" />
+					<fcrconf times="32" rounds="4" />
+					<fcrconf times="64" rounds="5" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="50" times="1" />
+					<faconf rate="75" times="2" />
+					<faconf rate="90" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="4" followroundmax="10" followroundmin="6" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="4" />
+					<fcrconf times="64" rounds="6" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="35" times="1" />
+					<faconf rate="65" times="2" />
+					<faconf rate="85" times="4" />
+					<faconf rate="95" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="5" followroundmax="15" followroundmin="10" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="1" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="4" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="20" times="1" />
+					<faconf rate="40" times="2" />
+					<faconf rate="65" times="4" />
+					<faconf rate="80" times="8" />
+					<faconf rate="90" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="6" followroundmax="15" followroundmin="13" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="1" />
+					<fcrconf times="64" rounds="2" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="5" times="1" />
+					<faconf rate="10" times="2" />
+					<faconf rate="20" times="4" />
+					<faconf rate="40" times="8" />
+					<faconf rate="65" times="16" />
+					<faconf rate="90" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="7" followroundmax="15" followroundmin="13" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="0" times="1" />
+					<faconf rate="5" times="2" />
+					<faconf rate="15" times="4" />
+					<faconf rate="30" times="8" />
+					<faconf rate="50" times="16" />
+					<faconf rate="75" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+		</best>
+		<notbest>
+			<conf type="0" followroundmax="2" followroundmin="1" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="1" followroundmax="2" followroundmin="1" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="1" />
+					<fcrconf times="4" rounds="2" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="2" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="2" followroundmax="3" followroundmin="2" giveuprate="5">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="1" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="3" />
+					<fcrconf times="32" rounds="4" />
+					<fcrconf times="64" rounds="5" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="90" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="3" followroundmax="5" followroundmin="3" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="3" />
+					<fcrconf times="32" rounds="4" />
+					<fcrconf times="64" rounds="5" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="50" times="1" />
+					<faconf rate="75" times="2" />
+					<faconf rate="90" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="4" followroundmax="8" followroundmin="5" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="4" />
+					<fcrconf times="64" rounds="6" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="35" times="1" />
+					<faconf rate="65" times="2" />
+					<faconf rate="85" times="4" />
+					<faconf rate="95" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="5" followroundmax="12" followroundmin="8" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="1" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="4" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="20" times="1" />
+					<faconf rate="40" times="2" />
+					<faconf rate="65" times="4" />
+					<faconf rate="80" times="8" />
+					<faconf rate="90" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="6" followroundmax="15" followroundmin="12" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="1" />
+					<fcrconf times="64" rounds="2" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="5" times="1" />
+					<faconf rate="10" times="2" />
+					<faconf rate="20" times="4" />
+					<faconf rate="40" times="8" />
+					<faconf rate="65" times="16" />
+					<faconf rate="90" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="7" followroundmax="15" followroundmin="12" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="0" times="1" />
+					<faconf rate="5" times="2" />
+					<faconf rate="15" times="4" />
+					<faconf rate="30" times="8" />
+					<faconf rate="50" times="16" />
+					<faconf rate="75" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+		</notbest>
+	</data>
+	<data rate= "81" robottype="3" lookroundmax="6" lookroundmin="2">
+		<lookcutrounds>
+			<lcrconf times="1" rounds="0" />
+			<lcrconf times="2" rounds="1" />
+			<lcrconf times="4" rounds="2" />
+			<lcrconf times="8" rounds="3" />
+			<lcrconf times="16" rounds="4" />
+			<lcrconf times="32" rounds="5" />
+		</lookcutrounds>
+		<ladd>
+			<laconf rate="80" times="1" />
+			<laconf rate="90" times="2" />
+			<laconf rate="98" times="4" />
+			<laconf rate="100" times="8" />
+			<laconf rate="100" times="16" />
+			<laconf rate="100" times="32" />
+		</ladd>
+		<best>
+			<conf type="0" followroundmax="0" followroundmin="0" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="1" followroundmax="2" followroundmin="1" giveuprate="20">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="1" />
+					<fcrconf times="4" rounds="2" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="2" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="2" followroundmax="5" followroundmin="2" giveuprate="5">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="3" />
+					<fcrconf times="64" rounds="4" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="85" times="1" />
+					<faconf rate="95" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="3" followroundmax="8" followroundmin="4" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="3" />
+					<fcrconf times="64" rounds="4" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="40" times="1" />
+					<faconf rate="70" times="2" />
+					<faconf rate="90" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="4" followroundmax="10" followroundmin="6" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="3" />
+					<fcrconf times="64" rounds="5" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="30" times="1" />
+					<faconf rate="60" times="2" />
+					<faconf rate="85" times="4" />
+					<faconf rate="95" times="8" />
+					<faconf rate="98" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="5" followroundmax="15" followroundmin="10" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="1" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="3" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="20" times="1" />
+					<faconf rate="40" times="2" />
+					<faconf rate="65" times="4" />
+					<faconf rate="80" times="8" />
+					<faconf rate="90" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="6" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="5" times="1" />
+					<faconf rate="10" times="2" />
+					<faconf rate="20" times="4" />
+					<faconf rate="40" times="8" />
+					<faconf rate="65" times="16" />
+					<faconf rate="90" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="7" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="0" times="1" />
+					<faconf rate="5" times="2" />
+					<faconf rate="15" times="4" />
+					<faconf rate="30" times="8" />
+					<faconf rate="50" times="16" />
+					<faconf rate="75" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+		</best>
+		<notbest>
+			<conf type="0" followroundmax="0" followroundmin="0" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="1" followroundmax="0" followroundmin="0" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="1" />
+					<fcrconf times="4" rounds="2" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="2" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="2" followroundmax="3" followroundmin="2" giveuprate="5">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="3" />
+					<fcrconf times="64" rounds="4" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="85" times="1" />
+					<faconf rate="95" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="3" followroundmax="5" followroundmin="3" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="3" />
+					<fcrconf times="64" rounds="4" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="40" times="1" />
+					<faconf rate="70" times="2" />
+					<faconf rate="90" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="4" followroundmax="8" followroundmin="5" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="3" />
+					<fcrconf times="64" rounds="5" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="30" times="1" />
+					<faconf rate="60" times="2" />
+					<faconf rate="85" times="4" />
+					<faconf rate="95" times="8" />
+					<faconf rate="98" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="5" followroundmax="12" followroundmin="8" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="1" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="3" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="20" times="1" />
+					<faconf rate="40" times="2" />
+					<faconf rate="65" times="4" />
+					<faconf rate="80" times="8" />
+					<faconf rate="90" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="6" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="5" times="1" />
+					<faconf rate="10" times="2" />
+					<faconf rate="20" times="4" />
+					<faconf rate="40" times="8" />
+					<faconf rate="65" times="16" />
+					<faconf rate="90" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="7" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="0" times="1" />
+					<faconf rate="5" times="2" />
+					<faconf rate="15" times="4" />
+					<faconf rate="30" times="8" />
+					<faconf rate="50" times="16" />
+					<faconf rate="75" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+		</notbest>
+	</data>
+	<data rate= "100" robottype="4" lookroundmax="30" lookroundmin="20">
+		<lookcutrounds>
+			<lcrconf times="1" rounds="0" />
+			<lcrconf times="2" rounds="0" />
+			<lcrconf times="4" rounds="0" />
+			<lcrconf times="8" rounds="0" />
+			<lcrconf times="16" rounds="0" />
+			<lcrconf times="32" rounds="0" />
+		</lookcutrounds>
+		<ladd>
+			<laconf rate="80" times="1" />
+			<laconf rate="90" times="2" />
+			<laconf rate="98" times="4" />
+			<laconf rate="100" times="8" />
+			<laconf rate="100" times="16" />
+			<laconf rate="100" times="32" />
+		</ladd>
+		<best>
+			<conf type="0" followroundmax="0" followroundmin="0" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="1" followroundmax="2" followroundmin="1" giveuprate="20">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="1" />
+					<fcrconf times="4" rounds="2" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="2" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="90" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="2" followroundmax="5" followroundmin="3" giveuprate="5">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="3" />
+					<fcrconf times="64" rounds="4" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="90" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="3" followroundmax="8" followroundmin="4" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="3" />
+					<fcrconf times="64" rounds="4" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="40" times="1" />
+					<faconf rate="70" times="2" />
+					<faconf rate="90" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="4" followroundmax="10" followroundmin="6" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="3" />
+					<fcrconf times="64" rounds="5" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="30" times="1" />
+					<faconf rate="60" times="2" />
+					<faconf rate="85" times="4" />
+					<faconf rate="95" times="8" />
+					<faconf rate="98" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="5" followroundmax="15" followroundmin="10" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="1" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="3" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="20" times="1" />
+					<faconf rate="40" times="2" />
+					<faconf rate="65" times="4" />
+					<faconf rate="80" times="8" />
+					<faconf rate="90" times="16" />
+					<faconf rate="95" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="6" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="5" times="1" />
+					<faconf rate="10" times="2" />
+					<faconf rate="20" times="4" />
+					<faconf rate="40" times="8" />
+					<faconf rate="65" times="16" />
+					<faconf rate="90" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="7" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="0" times="1" />
+					<faconf rate="5" times="2" />
+					<faconf rate="15" times="4" />
+					<faconf rate="30" times="8" />
+					<faconf rate="50" times="16" />
+					<faconf rate="75" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+		</best>
+		<notbest>
+			<conf type="0" followroundmax="0" followroundmin="0" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="100" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="1" followroundmax="0" followroundmin="0" giveuprate="100">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="1" />
+					<fcrconf times="4" rounds="2" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="2" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="90" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="2" followroundmax="3" followroundmin="2" giveuprate="5">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="2" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="3" />
+					<fcrconf times="64" rounds="4" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="90" times="1" />
+					<faconf rate="100" times="2" />
+					<faconf rate="100" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="3" followroundmax="5" followroundmin="3" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="1" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="3" />
+					<fcrconf times="64" rounds="4" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="40" times="1" />
+					<faconf rate="70" times="2" />
+					<faconf rate="90" times="4" />
+					<faconf rate="100" times="8" />
+					<faconf rate="100" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="4" followroundmax="8" followroundmin="5" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="1" />
+					<fcrconf times="16" rounds="2" />
+					<fcrconf times="32" rounds="3" />
+					<fcrconf times="64" rounds="5" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="30" times="1" />
+					<faconf rate="60" times="2" />
+					<faconf rate="85" times="4" />
+					<faconf rate="95" times="8" />
+					<faconf rate="98" times="16" />
+					<faconf rate="100" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="5" followroundmax="12" followroundmin="8" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="1" />
+					<fcrconf times="32" rounds="2" />
+					<fcrconf times="64" rounds="3" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="20" times="1" />
+					<faconf rate="40" times="2" />
+					<faconf rate="65" times="4" />
+					<faconf rate="80" times="8" />
+					<faconf rate="90" times="16" />
+					<faconf rate="95" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="6" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="5" times="1" />
+					<faconf rate="10" times="2" />
+					<faconf rate="20" times="4" />
+					<faconf rate="40" times="8" />
+					<faconf rate="65" times="16" />
+					<faconf rate="90" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+			<conf type="7" followroundmax="15" followroundmin="15" giveuprate="0">
+				<followcutrounds>
+					<fcrconf times="1" rounds="0" />
+					<fcrconf times="2" rounds="0" />
+					<fcrconf times="4" rounds="0" />
+					<fcrconf times="8" rounds="0" />
+					<fcrconf times="16" rounds="0" />
+					<fcrconf times="32" rounds="0" />
+					<fcrconf times="64" rounds="0" />
+				</followcutrounds>
+				<fadd>
+					<faconf rate="0" times="1" />
+					<faconf rate="5" times="2" />
+					<faconf rate="15" times="4" />
+					<faconf rate="30" times="8" />
+					<faconf rate="50" times="16" />
+					<faconf rate="75" times="32" />
+					<faconf rate="100" times="64" />
+				</fadd>
+			</conf>
+		</notbest>
+	</data>
+</zjh>

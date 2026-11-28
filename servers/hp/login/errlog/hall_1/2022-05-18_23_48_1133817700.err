@@ -1,0 +1,1 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-05-18 23:48:11 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！

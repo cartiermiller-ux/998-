@@ -1,0 +1,1 @@
+server_centre.exe 2>log/server_centre.ini &

@@ -1,0 +1,3 @@
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-12 22:41:55 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-12 22:44:45 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-12 22:45:25 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!

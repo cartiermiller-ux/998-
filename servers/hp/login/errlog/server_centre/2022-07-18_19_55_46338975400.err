@@ -1,0 +1,4 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-18 19:55:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-18 19:55:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-18 19:56:17 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-18 20:00:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！

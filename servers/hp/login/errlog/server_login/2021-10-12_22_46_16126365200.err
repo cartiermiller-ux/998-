@@ -1,0 +1,14 @@
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-12 22:46:16 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-12 22:47:11 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-12 22:52:18 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-12 22:53:02 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-12 22:55:26 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-12 22:57:39 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-12 23:25:16 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-12 23:30:30 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-13 08:16:03 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-13 08:16:11 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-13 08:16:14 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-13 08:16:15 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-13 08:16:29 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-14 16:26:34 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)

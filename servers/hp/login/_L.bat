@@ -1,0 +1,1 @@
+server_login.exe 2>log/server_login.ini &

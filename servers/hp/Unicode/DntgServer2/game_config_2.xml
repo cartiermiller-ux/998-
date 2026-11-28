@@ -1,0 +1,255 @@
+<?xml version="1.0"?>
+<!--		是否发送广播			比赛时间（未使用） 场景切换时间				子弹校验时间			能量炮时间（未使用） 有效子弹数量  			（未使用）						（未使用）-->
+<GameConfig broadcast_msg="true" match_time="600" scene_switch_time="120.0000" bullet_check_time="5" energy_Allow_time="0" bullet_valid_count="0" black_list_user_reduce="0.800" white_list_user_add="0.500" room_name="0">
+	<ScoreExchange exchange_ratio="1:1" exchange_count="1000" />
+	<!--ScoreControl totalReturnRate="0.9500" level_range="0.4,0.7,1,1.3,1.6" level_change="30" /-->
+	<!--FishMultipleContorl multiple = "70,15,10,5" /-->
+	<!--新增说明catchpro_type命中率修正类型 handsel奖池id默认0没有/-->
+	<!--新加配置 鱼类型 ,type 1小鱼，2中鱼，3大鱼，4BOSS鱼，5盘子鱼，技能鱼-->
+	
+        <BirdConfig>
+		<Bird name="蜗牛鱼" kind="0" size="26,72" mulriple_min="2" mulriple_max="2" speed="48" capture_probability="0.49875" distribute_interval_min="8" distribute_interval_max="15" distribute_count_min="1" distribute_count_max="5" energy_value="0" path_type="0" catchpro_type="1" />
+		<Bird name="绿草鱼" kind="1" size="51,106" mulriple_min="2" mulriple_max="2" speed="48" capture_probability="0.49875" distribute_interval_min="10" distribute_interval_max="15" distribute_count_min="1" distribute_count_max="5" energy_value="0" path_type="0" catchpro_type="1" />
+		<Bird name="黄草鱼" kind="2" size="46,86" mulriple_min="3" mulriple_max="3" speed="35" capture_probability="0.3325" distribute_interval_min="11" distribute_interval_max="17" distribute_count_min="1" distribute_count_max="4" energy_value="0" path_type="0" catchpro_type="1" />
+		<Bird name="大眼鱼" kind="3" size="58,102" mulriple_min="4" mulriple_max="4" speed="35" capture_probability="0.24938" distribute_interval_min="12" distribute_interval_max="18" distribute_count_min="1" distribute_count_max="4" energy_value="0" path_type="0" catchpro_type="1" />
+		<Bird name="黄边鱼" kind="4" size="52,125" mulriple_min="5" mulriple_max="5" speed="28" capture_probability="0.1995" distribute_interval_min="12" distribute_interval_max="20" distribute_count_min="1" distribute_count_max="4" energy_value="0" path_type="0" catchpro_type="1" />
+		<Bird name="小丑鱼" kind="5" size="69,111" mulriple_min="6" mulriple_max="6" speed="32" capture_probability="0.16625" distribute_interval_min="14" distribute_interval_max="21" distribute_count_min="1" distribute_count_max="4" energy_value="0" path_type="0" catchpro_type="1" />
+		<Bird name="小刺鱼" kind="6" size="64,116" mulriple_min="7" mulriple_max="7" speed="28" capture_probability="0.1425" distribute_interval_min="15" distribute_interval_max="22" distribute_count_min="1" distribute_count_max="3" energy_value="0" path_type="0" catchpro_type="1" />
+		<Bird name="蓝鱼" kind="7" size="74,133" mulriple_min="8" mulriple_max="8" speed="32" capture_probability="0.12469" distribute_interval_min="16" distribute_interval_max="23" distribute_count_min="1" distribute_count_max="3" energy_value="0" path_type="0" catchpro_type="1" />
+		<Bird name="灯笼鱼" kind="8" size="91,195" mulriple_min="9" mulriple_max="9" speed="28" capture_probability="0.11083" distribute_interval_min="17" distribute_interval_max="24" distribute_count_min="1" distribute_count_max="3" energy_value="0" path_type="0" catchpro_type="1" />
+		<Bird name="海龟" kind="9" size="94,194" mulriple_min="10" mulriple_max="10" speed="12" capture_probability="0.09975" distribute_interval_min="18" distribute_interval_max="25" distribute_count_min="1" distribute_count_max="3" energy_value="0" path_type="0" catchpro_type="1" />
+		<Bird name="花斑鱼" kind="10" size="144,135" mulriple_min="12" mulriple_max="12" speed="28" capture_probability="0.08313" distribute_interval_min="15" distribute_interval_max="26" distribute_count_min="1" distribute_count_max="3" energy_value="0" path_type="0" catchpro_type="2" />
+		<Bird name="蝴蝶鱼" kind="11" size="84,190" mulriple_min="15" mulriple_max="15" speed="28" capture_probability="0.0665" distribute_interval_min="16" distribute_interval_max="26" distribute_count_min="1" distribute_count_max="2" energy_value="0" path_type="0" catchpro_type="2" />
+		<Bird name="孔雀鱼" kind="12" size="180,123" mulriple_min="18" mulriple_max="18" speed="25" capture_probability="0.05542" distribute_interval_min="17" distribute_interval_max="27" distribute_count_min="1" distribute_count_max="2" energy_value="0" path_type="1" catchpro_type="2" />
+		<Bird name="剑鱼" kind="13" size="47,153" mulriple_min="20" mulriple_max="20" speed="35" capture_probability="0.04988" distribute_interval_min="15" distribute_interval_max="28" distribute_count_min="1" distribute_count_max="2" energy_value="0" path_type="1" catchpro_type="2"  />
+		<Bird name="蝙蝠鱼" kind="14" size="130,165" mulriple_min="25" mulriple_max="25" speed="25" capture_probability="0.0399" distribute_interval_min="20" distribute_interval_max="29" distribute_count_min="1" distribute_count_max="2" energy_value="0" path_type="1" catchpro_type="2" />
+		<Bird name="银鲨" kind="15" size="129,167" mulriple_min="30" mulriple_max="30" speed="20" capture_probability="0.03322" distribute_interval_min="20" distribute_interval_max="30" distribute_count_min="1" distribute_count_max="2" energy_value="0" path_type="2" catchpro_type="2" />
+		<Bird name="金鲨" kind="16" size="123,240" mulriple_min="50" mulriple_max="50" speed="20" capture_probability="0.01993" distribute_interval_min="20" distribute_interval_max="33" distribute_count_min="1" distribute_count_max="2" energy_value="0" path_type="2" catchpro_type="2" />
+		<Bird name="海豚" kind="17" size="142,300" mulriple_min="100" mulriple_max="100" speed="20" capture_probability="0.00997" distribute_interval_min="30" distribute_interval_max="35" distribute_count_min="1" distribute_count_max="2" energy_value="0" path_type="2" catchpro_type="2" />
+		<Bird name="双头企鹅" kind="18" size="83,277" mulriple_min="80" mulriple_max="120" speed="12" capture_probability="0.00997" distribute_interval_min="50" distribute_interval_max="65" distribute_count_min="1" distribute_count_max="1" energy_value="0" path_type="2" catchpro_type="2" />
+		<Bird name="小银龙" kind="19" size="180,163" mulriple_min="70" mulriple_max="70" speed="18" capture_probability="0.01424" distribute_interval_min="100" distribute_interval_max="120" distribute_count_min="1" distribute_count_max="1" energy_value="0" path_type="2" catchpro_type="3" />
+		<Bird name="小金龙" kind="20" size="105,405" mulriple_min="40" mulriple_max="180" speed="18" capture_probability="0.00906" distribute_interval_min="80" distribute_interval_max="100" distribute_count_min="1" distribute_count_max="1" energy_value="0" path_type="2" catchpro_type="3" />		
+		<Bird name="霸王鲸" kind="21" size="100,440" mulriple_min="80" mulriple_max="150" speed="16" capture_probability="0.00867" distribute_interval_min="80" distribute_interval_max="100" distribute_count_min="1" distribute_count_max="1" energy_value="0" path_type="2" catchpro_type="3" handsel="1" />
+		<Bird name="章鱼" kind="22" size="123,803" mulriple_min="80" mulriple_max="200" speed="18" capture_probability="0.00712" distribute_interval_min="80" distribute_interval_max="100" distribute_count_min="1" distribute_count_max="1" energy_value="0" path_type="2" catchpro_type="3" handsel="2" />
+		<Bird name="美人鱼" kind="23" size="500,256" mulriple_min="120" mulriple_max="120" speed="18" capture_probability="0.0083" distribute_interval_min="80" distribute_interval_max="100" distribute_count_min="1" distribute_count_max="1" energy_value="0" path_type="2" catchpro_type="3" handsel="4" />
+		<Bird name="神仙船" kind="24" size="420,400" mulriple_min="140" mulriple_max="140" speed="15" capture_probability="0.00712" distribute_interval_min="80" distribute_interval_max="110" distribute_count_min="1" distribute_count_max="1" energy_value="0" path_type="2" catchpro_type="3" handsel="3" />
+		<Bird name="玉皇大帝" kind="25" size="182,180" mulriple_min="200" mulriple_max="300" speed="12" capture_probability="0.00397" distribute_interval_min="50" distribute_interval_max="60" distribute_count_min="1" distribute_count_max="1" energy_value="0" path_type="2" catchpro_type="4" />
+		<Bird name="孙悟空 " kind="26" size="210,180" mulriple_min="160" mulriple_max="300" speed="12" capture_probability="0.00431" distribute_interval_min="100" distribute_interval_max="200" distribute_count_min="1" distribute_count_max="1" energy_value="0" path_type="2" catchpro_type="4" />
+		<Bird name="镇妖塔" kind="27" size="210,180" mulriple_min="10" mulriple_max="10" speed="15" capture_probability="0.0495" distribute_interval_min="150" distribute_interval_max="225" distribute_count_min="1" distribute_count_max="1" energy_value="0" path_type="2" catchpro_type="5" />
+		<Bird name="金箍棒" kind="28" size="210,180" mulriple_min="10" mulriple_max="10" speed="15" capture_probability="0.0033" distribute_interval_min="150" distribute_interval_max="275" distribute_count_min="1" distribute_count_max="1" energy_value="0" path_type="2" catchpro_type="5" />
+		<Bird name="风火轮" kind="29" size="210,180" mulriple_min="20" mulriple_max="20" speed="15" capture_probability="0.00198" distribute_interval_min="150" distribute_interval_max="200" distribute_count_min="1" distribute_count_max="1" energy_value="0" path_type="2" catchpro_type="5" />
+		<Bird name="佛手" kind="30" size="146,286" mulriple_min="100" mulriple_max="100" speed="16" capture_probability="0.002" distribute_interval_min="80" distribute_interval_max="110" distribute_count_min="1" distribute_count_max="1" energy_value="0" path_type="2" catchpro_type="5"  />
+
+	</BirdConfig>
+	<!--盘子鱼-->
+	<!--新增说明catchpro_type命中率修正类型 /-->
+	<BirdSameConfig>
+		<!--   名字             类型        大小         盘子鱼数量      盘子鱼的类型       最多有几种类型     盘子鱼整体的倍数     整体捕捉概率     		速度		-->
+		<Bird name="一箭一雕" kind="31" size="90,90" bird_count="1" bird_type_max="10" capture_probability="0.166,0.166,0.11067,0.083,0.0664,0.05533,0.04743,0.0415,0.03689,0.0332" multiple="6,6,9,12,15,18,21,24,27,30" speed="18" distribute_interval_min="20" distribute_interval_max="40" distribute_count_min="1" distribute_count_max="1" path_type="2" catchpro_type="5" />
+		<Bird name="一箭双雕" kind="32" size="225,90" bird_count="2" bird_type_max="5" capture_probability="0.02541,0.02541,0.02753,0.0236,0.03303" mulriple="39,39,36,42,30" speed="16" distribute_interval_min="20" distribute_interval_max="50" distribute_count_min="1" distribute_count_max="1" path_type="2" catchpro_type="5" />
+		<Bird name="一箭三雕" kind="33" size="150,150" bird_count="3" bird_type_max="6" capture_probability="0.03003,0.02753,0.02202,0.01943,0.01739,0.01943" mulriple="33,36,45,51,57,51" speed="15" distribute_interval_min="25" distribute_interval_max="45" distribute_count_min="1" distribute_count_max="1" path_type="2" catchpro_type="5" />
+		<Bird name="一箭五雕" kind="34" size="165,165" bird_count="5" bird_type_max="2"  capture_probability="0.01101,0.01271" mulriple="90,78" speed="6" distribute_interval_min="35" distribute_interval_max="50" distribute_count_min="1" distribute_count_max="1" path_type="2" catchpro_type="5" />
+	</BirdSameConfig>
+	
+	<BirdSameConfigEx>
+		<!-- 盘子鱼的类型   鱼类型          	-->
+		<Bird kind="31" fishCount="1"  bird_0="0" bird_1="1" bird_2="2" bird_3="3" bird_4="4" bird_5="5" bird_6="6" bird_7="7" bird_8="8" bird_9="9" />
+		<Bird kind="32" fishCount="2"  bird_0="4,7" bird_1="5,6" bird_2="4,6" bird_3="5,7" bird_4="2,6" />
+		<Bird kind="33" fishCount="3"  bird_0="1,5,2" bird_1="0,5,3" bird_2="0,5,6" bird_3="3,7,4" bird_4="3,9,4" bird_5="3,5,6" />
+		<Bird kind="34" fishCount="5"  bird_0="8,0,9,1,6" bird_1="3,2,7,5,4"/>
+	</BirdSameConfigEx>
+	
+	
+	<!--特殊鱼交叉鱼群-->
+	<BridSpecialConfig distribute_interval_min="500" distribute_interval_max="600" path_type="3" />
+	<!--小鱼群-->
+	<BirdGroupConfig distribute_interval_min="2" distribute_interval_max="5" distribute_count_min="3" distribute_count_max="7" path_type="0" />
+	<!--连线红鱼-->
+	<BirdRedSeriesConfig bird_type_max="9" capture_probability="0.02,0.02,0.0133,0.01,0.008,0.0067,0.0057,0.005,0.0044" speed="5" red_probability="5" distribute_interval_min="4" distribute_interval_max="10" distribute_count_min="2" distribute_count_max="6" path_type="2" />
+	<!--鼓出红鱼-->
+	<BirdRedBloatingConfig bird_type_max="9" capture_probability="0.001,0.001,0.0006,0.0005,0.0004,0.0003,0.0002,0.0002,0.0002" red_probability="100" distribute_interval_min="400" distribute_interval_max="500" ring_count_min="1" ring_count_max="3" />
+	<!--闪电鱼  未使用-->
+	<!--BirdChainConfig bird_type_max="10" capture_probability="0.02,0.02,0.01,0.01,0.01,0.02,0.05,0.07,0.05" distribute_interval_min="1000" distribute_interval_max="1500" distribute_count_min="2" distribute_count_max="3" path_type="0" />
+	<!--元宝鱼 未使用-->
+	<!--BirdIngotConfig bird_type_max="10" capture_probability="0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01" reward_ingot="1,2,3,4,5,6,7,8,9,10" distribute_interval_min="5" distribute_interval_max="10" distribute_count_min="2" distribute_count_max="3" path_type="2" /-->
+	
+	<BulletConfig>                            <!--子弹速度，碰撞半径，开火速度   -->
+		<Bullet kind="0" name="2炮筒" speed="800.0000" bounding_radius="10.0" fire_interval="200.0000" />
+		<Bullet kind="1" name="3炮筒" speed="800.0000" bounding_radius="12.0" fire_interval="200.0000" />
+		<Bullet kind="2" name="4炮筒" speed="800.0000" bounding_radius="14.0" fire_interval="200.0000" />
+		<Bullet kind="3" name="2炮筒" speed="800.0000" bounding_radius="14.0" fire_interval="180.0000" />
+		<Bullet kind="4" name="3炮筒" speed="800.0000" bounding_radius="14.0" fire_interval="180.0000" />
+		<Bullet kind="5" name="4炮筒" speed="800.0000" bounding_radius="14.0" fire_interval="180.0000" />
+	</BulletConfig>
+	<!--机器人库存控制 未使用-->
+	<AndroidStock is_open="true" stock="72017305075" small_ratio="0.2" spit_ratio_small="0.2" spit_ratio_big="0.6" />
+	<!--机器人开炮控制-->
+	<AndroidControl change_bullet_mulriple_min="25" change_bullet_mulriple_max="100" change_mulriple_time_min="1" change_mulriple_time_max="25" change_bullet_rote_min="10" change_bullet_rote_max="30" />
+	<!--游戏库存控制 未使用-->
+	<GameStock stock_range="200,400,600,800,1001" init_stock="711586206,1693211529,1693821449,915094243,1689662967" put_ratio="0.0000,0.0000,0.0000,0.0000,0.0000" cell_stock="1000" />
+<!-- 	<WinScoreLimit>
+		<key />
+		<key win_score="-2000000" probability="1.1500" />
+		<key win_score="-7000000" probability="1.2500" />
+		<key win_score="-9000000" probability="1.3500" />
+		<key win_score="-10000000" probability="1.4500" />
+		<key win_score="0" probability="1.0000" />
+		<key win_score="300000" probability="0.8800" />
+		<key win_score="600000" probability="0.8500" />
+		<key win_score="700000" probability="0.8000" />
+		<key win_score="800000" probability="0.7800" />
+		<key win_score="1000000" probability="0.7500" />
+		<key win_score="2000000" probability="0.7200" />
+		<key win_score="3000000" probability="0.6800" />
+		<key win_score="4000000" probability="0.5900" />
+		<key win_score="6000000" probability="0.5000" />
+		<key win_score="10000000" probability="0.0000" />
+	</WinScoreLimit> -->
+	<!--炮的档次-->
+	<CannonMulriple mulriple="100,200,300,400,500,600,700,800,900,1000" />
+	<!-- 控制机制生效配置，qfcs中1表示抽大鱼概率；jfkz中1表示被净分控制，qfhb中1表示会强发的鱼-->
+	<FishContrlConfig>
+		<Key kind="0" qfcs="0" jfkz="0" qfhb="0" />
+		<Key kind="1" qfcs="0" jfkz="0" qfhb="0" />
+		<Key kind="2" qfcs="0" jfkz="0" qfhb="0" />
+		<Key kind="3" qfcs="0" jfkz="0" qfhb="0" />
+		<Key kind="4" qfcs="0" jfkz="0" qfhb="0" />
+		<Key kind="5" qfcs="0" jfkz="1" qfhb="0" />
+		<Key kind="6" qfcs="0" jfkz="1" qfhb="0" />
+		<Key kind="7" qfcs="0" jfkz="1" qfhb="0" />
+		<Key kind="8" qfcs="0" jfkz="1" qfhb="0" />
+		<Key kind="9" qfcs="0" jfkz="1" qfhb="0" />
+		<Key kind="10" qfcs="0" jfkz="1" qfhb="0" />
+		<Key kind="11" qfcs="0" jfkz="1" qfhb="0" />
+		<Key kind="12" qfcs="1" jfkz="1" qfhb="0" />
+		<Key kind="13" qfcs="1" jfkz="1" qfhb="0" />
+		<Key kind="14" qfcs="1" jfkz="1" qfhb="0" />
+		<Key kind="15" qfcs="1" jfkz="1" qfhb="1" />
+		<Key kind="16" qfcs="1" jfkz="1" qfhb="1" />
+		<Key kind="17" qfcs="1" jfkz="1" qfhb="1" />
+		<Key kind="18" qfcs="1" jfkz="1" qfhb="1" />
+		<Key kind="19" qfcs="1" jfkz="1" qfhb="1" />
+		<Key kind="20" qfcs="1" jfkz="1" qfhb="1" />
+		<Key kind="21" qfcs="1" jfkz="1" qfhb="0" />
+		<Key kind="22" qfcs="1" jfkz="1" qfhb="0" />
+		<Key kind="23" qfcs="1" jfkz="1" qfhb="0" />
+		<Key kind="24" qfcs="1" jfkz="1" qfhb="0" />
+		<Key kind="25" qfcs="1" jfkz="1" qfhb="0" />
+		<Key kind="26" qfcs="1" jfkz="1" qfhb="0" />
+		<Key kind="27" qfcs="1" jfkz="1" qfhb="0" />
+		<Key kind="28" qfcs="1" jfkz="1" qfhb="0" />
+		<Key kind="29" qfcs="1" jfkz="1" qfhb="0" />
+		<Key kind="30" qfcs="1" jfkz="1" qfhb="1" />
+		<Key kind="31" qfcs="1" jfkz="1" qfhb="1" />
+		<Key kind="32" qfcs="1" jfkz="1" qfhb="0" />
+		<Key kind="33" qfcs="1" jfkz="1" qfhb="0" />
+
+	</FishContrlConfig>
+	
+	<!--净分抽水-->	
+	<ForceTaxodd odd = "10" />
+	<!-- 系统抽水（开关）-->
+	<GameTaxoddSwitch open = "1" />
+	<!--净分抽水写入全局奖池开关 默认是关  0：关闭   1：开启-->
+	<ForceTaxoddWriteToPondSwitch open = "1"/>	
+	<!-- 系统抽水（万分比） -->（未使用）
+	<GameTaxodd  odd = "2" />		
+	<!-- 把消耗写入强发库几率(万分比) -->
+	<ForceLibJoinOdd BigFish = "700" SmallFish="800" />
+	<!-- 强发库分值＜当前命中大鱼分值*炮弹倍数*0.5-->
+	<ForceLibMustOdd Odd = "0.08" />
+	<!-- 强发库存储金额≥当前鱼分值的20倍-->
+	<ForceLibMutil Mutil = "3" />
+	<!-- 连续100炮未命中大鱼, 5倍-->
+	<ForceLib100Hit Count = "166" Mutil = "3" />
+	<!-- 净分控制机制需要配置各个房间数据配置-->
+	<!--                   最大净分系数       最小净分系数			亏损系数--		房间最大炮倍			房间最大鱼倍		最大净分系数参数--	最小净分系数参数 最大净分生效阈值	最小净分生效阈值 最大净分生效阈值与入场金币倍率 最小净分生效阈值与入场金币倍率---->
+	<ForceLibControlScore maxwinratio = "1050" minwinratio = "1050" lossratio = "7000" roommaxbet = "100" fishmulitiple = "500" wininf = "1.1" loseinf = "1.5" winscore = "-40000" losescore = "80000" winScoreMax = "-5" loseScoreMin = "10"/>
+	
+	<!--  系统全局奖池系数 -->
+	<!-- 全局奖池线-->
+	<SystemPondLine one = "600000" two = "800000" three = "1000000" four = "1400000" />
+	<!-- 全局奖池系数 -->
+	<SystemPondCoefficient one = "0.8" two = "0.9" three = "1.0" four = "1.1" five = "1.15" />	
+	
+	<!-- 是否开启日志 0是关闭 1是开启-->
+	<LogSwitch open="1" goldSwitch="0"/>
+	<!-- 全屏炸弹  大型炸弹  小型炸弹的最高倍数 -->
+	<BombMultipleControl full = "1200" large = "600" small = "400"/>
+	<!--黑名单 未使用-->
+	<BlackList>
+		<Item gameid="2064" score="1150" />
+	</BlackList>
+	<!--白名单 未使用-->
+	<WhiteList />
+	<UserDifficulty />
+	<!--赠送名单 未使用-->
+	<UserGiveBird>
+		<Item gameid="2064" bird_type="16" catch_count="3" catch_probability="0.000000" />
+	</UserGiveBird>
+	
+	<AddFishRefreshConfig>
+		<Key kind="0"   prob="100"    interval="5" />
+		<Key kind="1"   prob="100"    interval="5" />
+		<Key kind="2"   prob="100"    interval="5" />
+		<Key kind="3"   prob="100"    interval="5" />
+		<Key kind="4"   prob="100"    interval="5" />
+		<Key kind="5"   prob="100"    interval="5" />
+		<Key kind="6"   prob="100"    interval="5" />
+		<Key kind="7"   prob="100"    interval="5" />
+		<Key kind="8"   prob="100"    interval="5" />
+		<Key kind="9"   prob="100"    interval="5" />
+		<Key kind="10"  prob="100"    interval="5" />
+		<Key kind="11"  prob="100"    interval="5" />
+		<Key kind="12"  prob="100"    interval="5" />
+		<Key kind="13"  prob="100"    interval="5" />
+		<Key kind="14"  prob="100"    interval="5" />
+		<Key kind="15"  prob="100"    interval="5" />
+		<Key kind="16"  prob="100"    interval="5" />
+		<Key kind="17"  prob="100"    interval="5" />
+		<Key kind="18"  prob="20"    interval="5" />
+		<Key kind="19"  prob="30"    interval="5" />
+		<Key kind="20"  prob="30"    interval="5" />
+		<Key kind="21"  prob="30"    interval="5" />
+		<Key kind="22"  prob="30"    interval="5" />
+		<Key kind="23"  prob="30"    interval="5" />
+		<Key kind="24"  prob="30"    interval="5" />
+		<Key kind="25"  prob="30"    interval="5" />
+		<Key kind="26"  prob="30"    interval="5" />
+		<Key kind="27"  prob="30"    interval="5" />
+		<Key kind="28"  prob="20"    interval="5" />
+		<Key kind="29"  prob="10"    interval="5" />
+	</AddFishRefreshConfig>
+	
+		<!--教授库新加配置 彩池比 boss提醒 奖池下阈值 boss刷新时间秒（不需要出现的boss把speed设置0）-->
+	<AddCfg jackpot_per = "0" boss_tip = "5" jackpot_limit = "25000" boss_time = "600" boss_time_over = "12"  invalid_bulled_catch = "4000" />
+	
+	
+	<!--教授库存配置 库存比例下限 库存比例上限 命中率(类型1-5的鱼命中加成） (命中率修正) （鱼基础概率+修正值）*命中加成-->
+	<StockPro>
+		<Key section_down="9700"   section_up="10200"    catch_pro_tpye="9900;9900;9900;9900;9900" catch_pro_add ="0;0;0;0;0" />
+		<Key section_down="10200"   section_up="11000"    catch_pro_tpye="11200;11232;11264;11318;11175"  catch_pro_add ="0;0;0;0;0"  />
+		<Key section_down="9000"   section_up="9700"    catch_pro_tpye="9200;9154;9108;9062;9117"  catch_pro_add ="0;0;0;0;0"  />
+		<Key section_down="11000"   section_up="1"    catch_pro_tpye="12800;12859;12918;12977;11929"  catch_pro_add ="0;0;0;0;0" />
+		<Key section_down="1"   section_up="9000"   catch_pro_tpye="8500;8432;8364;8296;8372"  catch_pro_add ="0;0;0;0;0" />
+	</StockPro>
+	<!--教授点控配置 点控力度下限 点控力度上限 命中率 是否打死boss01-->
+     <CtrPro>
+		<Key down_limit="-149"   up_limit="-1"    times="9900;9801;9751;9702;9652" proAdd="0;0;0;0;0" boss="1"/>
+		<Key down_limit="-299"   up_limit="-150"    times="9500;9405;9357;9310;9262" proAdd="0;0;0;0;0" boss="0"/>
+		<Key down_limit="-399"   up_limit="-300"    times="9200;9108;9062;9016;8970"  proAdd="0;0;0;0;0" boss="0"/>
+		<Key down_limit="-1000"   up_limit="-400"    times="9000;8910;8865;8820;8775"  proAdd="0;0;0;0;0" boss="0"/>
+		<Key down_limit="1"   up_limit="149"    times="10500;10605;10710;10815;10920" proAdd="0;0;0;0;0" boss="1"/>
+		<Key down_limit="150"   up_limit="299"    times="10800;10908;11016;11124;11232" proAdd="0;0;0;0;0" boss="1"/>
+		<Key down_limit="300"   up_limit="399"    times="11100;11211;11322;11433;11544" proAdd="0;0;0;0;0" boss="1"/>
+		<Key down_limit="400"   up_limit="1000"    times="11500;11615;11730;11845;11960" proAdd="0;0;0;0;0" boss="1"/>
+	</CtrPro>
+	
+	<!--教授奖池配置 id 步长-->
+	<Handsel>
+		<Key id="1"   step="100;150;200;250;300;350;400;450;500;550"   />
+		<Key id="2"   step="200;260;320;380;440;500;560;620;680;740"   />
+		<Key id="3"   step="300;370;440;510;580;650;720;790;860;930"   />
+		<Key id="4"   step="400;480;560;640;720;800;880;960;1040;1120"   />
+	</Handsel>
+</GameConfig>

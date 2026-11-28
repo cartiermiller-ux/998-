@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  roomid="房间ID" cheatrate="房间进行发牌作弊概率100000分比值"
+<cheatdata>玩家人数对应的发额外副牌的副数的概率，100000分比值
+		<user num="玩家人数" rate1="发一副牌的概率" rate2="发两副牌的概率" rate3="发三副牌的概率" rate4="发四副牌的概率" rate5="发五副牌的概率" rate6="发六副牌的概率" />
+</cheatdata>
+<carddata>玩家发牌类型的配置数据
+	<data Rate="随机到这个牌型的概率100000分比值" MaxPoint="最大点数" MinPoint="最小点数" Type="牌型 (1=散牌 2=对子 3=顺子 4=金花 5=顺金 6=豹子)"/>
+</carddata>
+-->
+<root>
+		<room roomid ="1" cheatrate ="20000">
+			<cheatdata>
+				<user num ="2" rate1 ="0" rate2 ="100000" rate3 ="0" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="3" rate1 ="0" rate2 ="100000" rate3 ="0" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="4" rate1 ="0" rate2 ="80000" rate3 ="100000" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="5" rate1 ="0" rate2 ="60000" rate3 ="90000" rate4 ="100000" rate5 ="0" rate6 ="0" />
+				<user num ="6" rate1 ="0" rate2 ="40000" rate3 ="80000" rate4 ="100000" rate5 ="0" rate6 ="0" />
+			</cheatdata>
+			<carddata>
+				<data Rate ="30000" MaxPoint ="6" MinPoint ="2" Type ="2" />
+				<data Rate ="56250" MaxPoint ="10" MinPoint ="6" Type ="2" />
+				<data Rate ="75000" MaxPoint ="14" MinPoint ="10" Type ="2" />
+				<data Rate ="82000" MaxPoint ="3" MinPoint ="7" Type ="3" />
+				<data Rate ="89000" MaxPoint ="11" MinPoint ="7" Type ="3" />
+				<data Rate ="95000" MaxPoint ="14" MinPoint ="11" Type ="3" />
+				<data Rate ="97500" MaxPoint ="8" MinPoint ="5" Type ="4" />
+				<data Rate ="99000" MaxPoint ="11" MinPoint ="8" Type ="4" />
+				<data Rate ="100000" MaxPoint ="14" MinPoint ="11" Type ="4" />
+			</carddata>
+		</room>
+		<room roomid ="2" cheatrate="20000">
+			<cheatdata>
+				<user num ="2" rate1 ="0" rate2 ="100000" rate3 ="0" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="3" rate1 ="0" rate2 ="100000" rate3 ="0" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="4" rate1 ="0" rate2 ="80000" rate3 ="100000" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="5" rate1 ="0" rate2 ="60000" rate3 ="90000" rate4 ="100000" rate5 ="0" rate6 ="0" />
+				<user num ="6" rate1 ="0" rate2 ="40000" rate3 ="80000" rate4 ="100000" rate5 ="0" rate6 ="0" />
+			</cheatdata>
+			<carddata>
+				<data Rate ="30000" MaxPoint ="6" MinPoint ="2" Type ="2" />
+				<data Rate ="56250" MaxPoint ="10" MinPoint ="6" Type ="2" />
+				<data Rate ="75000" MaxPoint ="14" MinPoint ="10" Type ="2" />
+				<data Rate ="82000" MaxPoint ="3" MinPoint ="7" Type ="3" />
+				<data Rate ="89000" MaxPoint ="11" MinPoint ="7" Type ="3" />
+				<data Rate ="95000" MaxPoint ="14" MinPoint ="11" Type ="3" />
+				<data Rate ="97500" MaxPoint ="8" MinPoint ="5" Type ="4" />
+				<data Rate ="99000" MaxPoint ="11" MinPoint ="8" Type ="4" />
+				<data Rate ="100000" MaxPoint ="14" MinPoint ="11" Type ="4" />
+			</carddata>
+		</room>
+		<room roomid ="3" cheatrate="20000">
+			<cheatdata>
+				<user num ="2" rate1 ="0" rate2 ="100000" rate3 ="0" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="3" rate1 ="0" rate2 ="100000" rate3 ="0" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="4" rate1 ="0" rate2 ="80000" rate3 ="100000" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="5" rate1 ="0" rate2 ="60000" rate3 ="90000" rate4 ="100000" rate5 ="0" rate6 ="0" />
+				<user num ="6" rate1 ="0" rate2 ="40000" rate3 ="80000" rate4 ="100000" rate5 ="0" rate6 ="0" />
+			</cheatdata>
+			<carddata>
+				<data Rate ="30000" MaxPoint ="6" MinPoint ="2" Type ="2" />
+				<data Rate ="56250" MaxPoint ="10" MinPoint ="6" Type ="2" />
+				<data Rate ="75000" MaxPoint ="14" MinPoint ="10" Type ="2" />
+				<data Rate ="82000" MaxPoint ="3" MinPoint ="7" Type ="3" />
+				<data Rate ="89000" MaxPoint ="11" MinPoint ="7" Type ="3" />
+				<data Rate ="95000" MaxPoint ="14" MinPoint ="11" Type ="3" />
+				<data Rate ="97500" MaxPoint ="8" MinPoint ="5" Type ="4" />
+				<data Rate ="99000" MaxPoint ="11" MinPoint ="8" Type ="4" />
+				<data Rate ="100000" MaxPoint ="14" MinPoint ="11" Type ="4" />
+			</carddata>
+		</room>
+		<room roomid ="4" cheatrate="20000">
+			<cheatdata>
+				<user num ="2" rate1 ="0" rate2 ="100000" rate3 ="0" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="3" rate1 ="0" rate2 ="100000" rate3 ="0" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="4" rate1 ="0" rate2 ="80000" rate3 ="100000" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="5" rate1 ="0" rate2 ="60000" rate3 ="90000" rate4 ="100000" rate5 ="0" rate6 ="0" />
+				<user num ="6" rate1 ="0" rate2 ="40000" rate3 ="80000" rate4 ="100000" rate5 ="0" rate6 ="0" />
+			</cheatdata>
+			<carddata>
+				<data Rate ="30000" MaxPoint ="6" MinPoint ="2" Type ="2" />
+				<data Rate ="56250" MaxPoint ="10" MinPoint ="6" Type ="2" />
+				<data Rate ="75000" MaxPoint ="14" MinPoint ="10" Type ="2" />
+				<data Rate ="82000" MaxPoint ="3" MinPoint ="7" Type ="3" />
+				<data Rate ="89000" MaxPoint ="11" MinPoint ="7" Type ="3" />
+				<data Rate ="95000" MaxPoint ="14" MinPoint ="11" Type ="3" />
+				<data Rate ="97500" MaxPoint ="8" MinPoint ="5" Type ="4" />
+				<data Rate ="99000" MaxPoint ="11" MinPoint ="8" Type ="4" />
+				<data Rate ="100000" MaxPoint ="14" MinPoint ="11" Type ="4" />
+			</carddata>
+		</room>
+		<room roomid ="5" cheatrate="20000">
+			<cheatdata>
+				<user num ="2" rate1 ="0" rate2 ="100000" rate3 ="0" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="3" rate1 ="0" rate2 ="100000" rate3 ="0" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="4" rate1 ="0" rate2 ="80000" rate3 ="100000" rate4 ="0" rate5 ="0" rate6 ="0" />
+				<user num ="5" rate1 ="0" rate2 ="60000" rate3 ="90000" rate4 ="100000" rate5 ="0" rate6 ="0" />
+				<user num ="6" rate1 ="0" rate2 ="40000" rate3 ="80000" rate4 ="100000" rate5 ="0" rate6 ="0" />
+			</cheatdata>
+			<carddata>
+				<data Rate ="30000" MaxPoint ="6" MinPoint ="2" Type ="2" />
+				<data Rate ="56250" MaxPoint ="10" MinPoint ="6" Type ="2" />
+				<data Rate ="75000" MaxPoint ="14" MinPoint ="10" Type ="2" />
+				<data Rate ="82000" MaxPoint ="3" MinPoint ="7" Type ="3" />
+				<data Rate ="89000" MaxPoint ="11" MinPoint ="7" Type ="3" />
+				<data Rate ="95000" MaxPoint ="14" MinPoint ="11" Type ="3" />
+				<data Rate ="97500" MaxPoint ="8" MinPoint ="5" Type ="4" />
+				<data Rate ="99000" MaxPoint ="11" MinPoint ="8" Type ="4" />
+				<data Rate ="100000" MaxPoint ="14" MinPoint ="11" Type ="4" />
+			</carddata>
+		</room>
+</root>

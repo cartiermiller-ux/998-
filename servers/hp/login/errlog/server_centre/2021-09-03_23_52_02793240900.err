@@ -1,0 +1,7 @@
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-09-03 23:52:02 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-09-03 23:52:02 func[main.(*ServerNode).close]: 服务器serverid = 440掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-09-03 23:52:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-09-03 23:52:17 func[main.(*ServerNode).close]: 服务器serverid = 441掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-09-03 23:52:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-09-03 23:52:27 func[main.(*ServerNode).close]: 服务器serverid = 442掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-04 01:50:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！

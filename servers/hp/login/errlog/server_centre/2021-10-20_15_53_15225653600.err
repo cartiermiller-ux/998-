@@ -1,0 +1,675 @@
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 15:53:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 16:04:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 16:24:53 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 16:25:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 16:48:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 16:56:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 17:08:42 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 17:16:24 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 17:23:06 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 17:43:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 17:44:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 19:04:06 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 19:10:32 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 19:18:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 19:21:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 19:22:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 19:30:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 19:41:35 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 19:56:48 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 19:58:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 20:28:04 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 20:44:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 21:00:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 21:21:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 21:49:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-20 23:54:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 00:22:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 01:10:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 01:16:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 01:35:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 01:45:24 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 01:50:48 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49368: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 372掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49378: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49388: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49398: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49408: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49439: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49429: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49545: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49521: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49418: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49449: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49501: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49511: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49459: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49480: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49490: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49500: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 373掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49555: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49566: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49586: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49576: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49607: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49597: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49651: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49641: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49618: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49630: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49629: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 374掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 375掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49661: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 382掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49688: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 387掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 384掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 407掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 369掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49691: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 383掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 388掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 394掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 368掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49709: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 389掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49710: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 392掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 393掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 367掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 408掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49722: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49732: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49742: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49762: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49752: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49782: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49787: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 409掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 398掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 397掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49793: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 402掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49803: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49824: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49813: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49834: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 399掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 414掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 413掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 403掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 412掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 404掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49844: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 417掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49854: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 433掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49864: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49874: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 434掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49885: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 435掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49895: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 440掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49905: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 441掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 442掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 450掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 452掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 451掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 460掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 461掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 462掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 475掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 477掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 476掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 14掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 15掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 16掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 17掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 465掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 466掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 467掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-21 08:21:35 func[main.(*ServerNode).close]: 服务器serverid = 468掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 14:18:06 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 14:21:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 14:24:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-21 14:30:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=888886 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 14:31:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 15:18:32 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 15:49:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 15:51:17 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 15:56:26 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 16:05:06 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 16:27:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 16:35:33 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 16:48:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 17:04:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 17:08:19 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 17:16:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 17:22:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 17:25:40 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 17:39:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 17:42:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 17:49:03 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 18:02:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 18:12:33 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 18:34:41 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 18:37:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 18:46:01 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 18:49:14 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 18:55:19 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 19:00:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 19:08:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 19:17:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 19:21:09 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 19:24:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 19:31:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 19:36:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 19:36:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 19:46:48 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 19:54:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 19:57:09 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 20:07:06 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 20:11:57 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 20:14:14 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 20:18:38 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 20:19:24 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 20:22:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 20:22:34 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 20:42:17 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 20:43:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 20:46:35 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 20:49:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:07:03 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:07:04 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:08:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:08:32 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:08:53 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:09:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-21 21:25:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=617156 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:41:40 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:45:53 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:46:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:49:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:49:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:49:44 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:50:48 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:53:43 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:53:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:56:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:57:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 21:59:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:00:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:03:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:06:48 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:08:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:14:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:18:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:22:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:24:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:24:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:26:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:30:21 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:34:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:46:16 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:49:04 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:50:57 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 22:56:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:00:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:10:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:11:45 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:11:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:12:17 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:23:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:24:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:34:02 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:34:41 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:35:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:35:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:39:02 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:41:43 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:42:06 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:49:40 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:56:06 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-21 23:57:53 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 00:00:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 00:18:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 00:19:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 00:32:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 00:34:26 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 00:43:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 00:44:21 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 00:44:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 00:45:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 00:45:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 00:46:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 00:48:27 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 00:50:06 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 00:53:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 01:04:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 01:10:19 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 01:14:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 01:31:02 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 01:39:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 01:47:01 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 02:05:33 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 02:08:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 02:18:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 02:19:14 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 02:26:09 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 02:32:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 02:38:35 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 02:38:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 02:43:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 02:47:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 03:12:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 03:18:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 03:31:21 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 03:31:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 03:34:14 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 03:35:40 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 03:38:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 03:43:57 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 03:51:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 04:17:57 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 04:21:48 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 04:25:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 04:31:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 04:53:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 04:59:45 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 05:10:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 05:11:03 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 05:22:35 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 05:24:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 05:24:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 05:28:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 05:34:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 05:41:27 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 06:09:17 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 06:18:16 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 06:28:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 06:35:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 06:39:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 06:41:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 06:45:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 06:45:24 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 06:51:34 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 06:53:43 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:03:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:07:40 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:07:41 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:10:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:14:42 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:42:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:44:44 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:46:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:47:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:48:52 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:50:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:52:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:53:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:53:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 07:53:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 07:54:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6206699 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 07:54:33 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6206699 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 08:05:06 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 08:12:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 08:13:32 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 08:21:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 08:38:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 08:42:40 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 08:49:33 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 08:53:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 08:57:24 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 09:05:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 09:35:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 09:48:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 09:50:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 09:50:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 09:52:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 10:15:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 10:19:24 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 10:24:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 10:34:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 10:35:17 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6394250 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 10:47:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 11:03:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 11:29:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 11:36:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 11:45:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 11:48:34 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 11:50:01 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 11:52:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 11:55:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 11:56:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 11:56:48 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 12:09:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 12:34:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 13:23:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 13:30:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 13:35:27 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 13:37:33 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 13:41:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 13:51:19 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 13:55:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 14:03:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 14:04:24 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 14:05:16 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 14:05:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 14:07:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 14:10:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 14:13:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 14:19:26 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 14:29:44 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 14:42:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 14:49:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 14:50:27 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 14:53:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 14:58:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 15:19:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 15:26:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 15:37:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 15:40:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 15:48:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 15:52:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 15:53:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 15:57:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 15:57:09 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 16:08:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 16:13:16 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 16:21:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 16:21:52 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 16:26:14 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 16:28:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 16:39:02 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 16:40:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 16:47:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 16:50:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 16:53:06 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 16:56:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 17:03:01 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 17:06:01 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 17:12:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 17:14:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 17:15:53 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 17:18:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 17:19:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 17:24:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 17:46:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 18:01:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 18:05:38 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 18:11:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 18:24:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 18:37:40 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 18:37:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 18:37:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 18:46:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 18:56:40 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 18:58:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:01:03 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:04:35 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:05:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:05:24 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:06:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:09:41 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:09:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:13:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:14:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:18:34 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:28:45 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:29:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:32:16 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:37:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:41:16 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:41:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:46:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:47:33 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:49:03 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 19:50:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=247642 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:58:24 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 19:58:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 20:08:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 20:14:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 20:17:17 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 20:30:03 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 20:34:01 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 20:35:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 20:41:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 20:41:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 20:45:42 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 20:47:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 20:50:14 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 20:53:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 20:54:35 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 20:55:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:00:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:01:06 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:02:52 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:03:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:07:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:08:04 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:10:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:11:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:11:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:13:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:14:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:21:02 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:23:16 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:25:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:26:01 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:26:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:33:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:34:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:35:02 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:37:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:39:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:46:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:48:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:49:01 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:55:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:56:03 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 21:59:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:00:34 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:06:57 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:07:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:11:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:11:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:11:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:11:32 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:11:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:11:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:12:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:12:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:12:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:12:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:12:33 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:12:33 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:12:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:12:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:13:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:13:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6746277 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:16:24 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:23:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:27:14 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:28:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:30:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:31:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:36:16 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:42:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:44:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:44:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:44:40 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:49:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:49:44 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:49:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:52:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:53:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:53:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:57:44 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 22:58:35 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 22:58:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6669139 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:00:02 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:01:43 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:02:41 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:04:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:07:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:15:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:15:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:16:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:16:14 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:19:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:19:52 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:20:43 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:21:49 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:22:06 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:22:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:22:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:22:53 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:23:04 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:29:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:30:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:36:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:38:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:39:14 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-22 23:42:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=268926 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:42:52 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:42:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:43:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:45:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:52:41 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-22 23:55:04 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:02:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:02:26 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-23 00:02:35 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6340464 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-23 00:02:35 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6782456 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-23 00:02:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6648668 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-23 00:02:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6782456 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:02:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-23 00:02:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6270616 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:339: [Erro]: 2021-10-23 00:02:43 func[main.(*UserInfoMgr).excEnterUserToHall]: 登录失效,密码失效，该账号可能已在其他设备登录 user=6270616 
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:03:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:03:52 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:04:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:06:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:06:27 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:07:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:07:26 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:08:01 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:08:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:11:42 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:12:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:14:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:14:19 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:14:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:14:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:16:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:18:38 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:21:49 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:22:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:22:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:22:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:25:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:28:26 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:29:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:30:42 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:31:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:32:08 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:33:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:38:01 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:39:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:41:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:43:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:45:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:47:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:47:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:49:26 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:50:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:51:43 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:55:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 00:58:06 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 01:00:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 01:00:09 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 01:00:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 01:01:19 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 01:04:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 01:09:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 01:12:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 01:15:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 01:16:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 01:24:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 01:25:43 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 01:28:17 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 01:49:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 01:57:27 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 02:01:34 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 02:11:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 02:16:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 02:33:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 02:41:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 02:46:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 02:50:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 02:50:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 02:51:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 02:52:24 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 02:54:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 02:58:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 03:08:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 03:16:19 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 03:18:14 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 03:21:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 03:29:32 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 03:49:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 03:54:49 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 03:57:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 04:13:53 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 04:17:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 04:28:38 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 04:31:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 04:33:04 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 04:46:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 04:55:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 05:03:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 05:18:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 05:23:24 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 05:23:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 05:25:34 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 05:32:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 05:50:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 05:56:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 06:02:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 06:13:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 06:17:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 06:19:01 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 06:33:14 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 06:43:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:03:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:03:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:04:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:07:49 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:16:42 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:29:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:33:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:40:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:43:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:45:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:49:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:51:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:54:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:58:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:58:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 07:59:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 08:22:08 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 08:22:09 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 08:22:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 08:27:04 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 08:31:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 08:36:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 08:36:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 08:37:49 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 08:42:45 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 09:01:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-23 09:17:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！

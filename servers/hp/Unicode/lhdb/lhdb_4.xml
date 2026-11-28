@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <Config version="1">
+
+      <!--公告内容 -->
+    <NoticeArray>
+      <Key	Item="恭喜(A%s)在(B连环夺宝)中鸿运当头,获得(F)(C%.2f)！"/>
+	  <Key	Item="恭喜(A%s)在(B连环夺宝)中鴻運當頭,获得(F)(C%.2f)！"/>
+	  <Key	Item="Congratulations (A%s) good luck in (B Serial indiana), get (F)(C%.2f)!"/>
+    </NoticeArray>
+    <GoldPoolNotice>
+      <Key	Item="恭喜(A%s)在(B连环夺宝)中击中(E%d)倍，获得(F)(C%.2f)！"/>
+      <Key	Item="恭喜(A%s)在(B连环夺宝)中擊中(E%d)倍，獲得(F)(C%.2f)！"/>
+	  <Key	Item="Congratulations (A%s) in (B Serial indiana) get the reward (E%d) times, get (F)(C%.2f)!"/>
+    </GoldPoolNotice>
+    
+      <!--公告倍数 -->
+      <NoticeMulti Value0="100" Value1="200"/>
+      <!--公告概率 -->
+      <NoticeProbability Value0="1000" Value1="8000"/>
+      <!--RenewTime配置刷新时间秒，RecordLog日志开关 -->
+      <Info RenewTime="500" RecordLog="1" GoldPoolMax="10" LIsRecordLog="10" SProbability="10"/>
+		  <!--点控最大倍数控制  夺宝点控表.xlsx  int down_limit[8],//点控力度下限 int up_limit[8],//点控力度上限 int times[8],//点控可以出现倍数-->
+      <DK>
+			  <Key down_limit="-1" up_limit="-149" times="50"/>
+			  <Key down_limit="-150" up_limit="-299" times="50"/>
+			  <Key down_limit="-300" up_limit="-399" times="50"/>
+			  <Key down_limit="-400" up_limit="-1000" times="50"/>
+			  <Key down_limit="1" up_limit="149" times="2000"/>
+			  <Key down_limit="150" up_limit="299" times="10000"/>
+			  <Key down_limit="300" up_limit="399" times="10000"/>
+			  <Key down_limit="400" up_limit="1000" times="10000"/>
+		  </DK>
+		   <!--夺宝游戏配置  夺宝龙宫夺宝表.xlsx tagLongGongTanBaoConfig-->
+		  <DB>			
+			  <Key score_start="1"	 	score_end="49999999" 		return_ratio="140,120,100,80,60" PribabilityOne="1" ProbabilityTwo="1"  ProbabilityThree="1" />
+			  <Key score_start="50000000" 	score_end="99999999" 	return_ratio="120,110,100,90,80"  PribabilityOne="1" ProbabilityTwo="1"  ProbabilityThree="1" />
+			  <Key score_start="100000000"	score_end="199999999" return_ratio="110,105,100,95,90"  PribabilityOne="1" ProbabilityTwo="1"  ProbabilityThree="1" />
+			  <Key score_start="200000000" 	score_end="299999999" return_ratio="108,104,100,96,92"  PribabilityOne="1" ProbabilityTwo="1"  ProbabilityThree="1" />
+			  <Key score_start="300000000" 	score_end="99999999999" return_ratio="105,102,100,98,95"  PribabilityOne="1" ProbabilityTwo="1"  ProbabilityThree="1" />
+		  </DB>
+		   <!--夺宝小奖概率组.xlsx Treasure_Config-->
+		  <Treasure_Config>
+			  <Key cheat="0" pro_group_one="40000,62000,80000,90000,100000" pro_group_two="37000,60000,73000,87500,100000" pro_group_three="35000,60000,74200,87000,100000" section_down="9250" section_up="10750" amount_limit_1="16,16,16,16,16" amount_limit_2="13,13,13,13,13" amount_limit_3="15,15,15,15,15"/>
+			  <Key cheat="0" pro_group_one="35000,65000,78000,91000,100000" pro_group_two="37000,62000,74000,88000,100000" pro_group_three="36300,61000,75000,89000,100000" section_down="10750" section_up="11500" amount_limit_1="16,16,16,16,16" amount_limit_2="13,13,13,13,13" amount_limit_3="15,15,15,15,15"/>
+			  <Key cheat="0" pro_group_one="32000,50000,67000,84000,100000" pro_group_two="37000,60000,74000,87000,100000" pro_group_three="35000,60000,75000,87000,100000" section_down="8500" section_up="9250" amount_limit_1="16,16,16,16,16" amount_limit_2="13,13,13,13,13" amount_limit_3="15,15,15,15,15"/>
+			  <Key cheat="0" pro_group_one="34000,65000,78000,91000,100000" pro_group_two="38000,63000,76000,89000,100000" pro_group_three="36400,61000,75000,89000,100000" section_down="11500" section_up="99999" amount_limit_1="16,16,16,16,16" amount_limit_2="13,13,13,13,13" amount_limit_3="15,15,15,15,15"/>
+			  <Key cheat="0" pro_group_one="32000,51000,68000,84000,100000" pro_group_two="37000,60000,75000,87500,100000" pro_group_three="35000,60000,75000,90000,100000" section_down="1" section_up="8500" amount_limit_1="16,16,16,16,16" amount_limit_2="13,13,13,13,13" amount_limit_3="15,15,15,15,15"/>
+			  <Key cheat="1" pro_group_one="40000,62000,80000,90000,100000" pro_group_two="37000,60000,73000,87500,100000" pro_group_three="35000,60000,74200,87000,100000" section_down="0" section_up="0" amount_limit_1="16,16,16,16,16" amount_limit_2="13,13,13,13,13" amount_limit_3="15,15,15,15,15"/>
+			  <Key cheat="2" pro_group_one="32000,51000,68000,84000,100000" pro_group_two="37000,60000,75000,87500,100000" pro_group_three="35000,60000,75000,90000,100000" section_down="0" section_up="0" amount_limit_1="16,16,16,16,16" amount_limit_2="13,13,13,13,13" amount_limit_3="15,15,15,15,15"/>
+			  <Key cheat="3" pro_group_one="35000,60000,75000,90000,100000" pro_group_two="33700,58700,75000,90000,100000" pro_group_three="35000,60000,75000,90000,100000" section_down="0" section_up="0" amount_limit_1="16,16,16,16,16" amount_limit_2="13,13,13,13,13" amount_limit_3="14,14,14,14,14"/>
+			  <Key cheat="4" pro_group_one="30000,55000,75000,90000,100000" pro_group_two="30000,55000,75000,90000,100000" pro_group_three="31500,55000,75000,90000,100000" section_down="0" section_up="0" amount_limit_1="16,16,16,16,16" amount_limit_2="14,14,14,14,14" amount_limit_3="15,15,15,15,15"/>
+			  <Key cheat="5" pro_group_one="34000,65000,78000,91000,100000" pro_group_two="38000,63000,76000,89000,100000" pro_group_three="36400,61000,75000,89000,100000" section_down="0" section_up="0" amount_limit_1="16,16,16,16,16" amount_limit_2="13,13,13,13,13" amount_limit_3="15,15,15,15,15"/>
+			  <Key cheat="6" pro_group_one="25000,60000,75000,90000,100000" pro_group_two="38500,60000,80000,90000,100000" pro_group_three="38500,60000,75000,90000,100000" section_down="0" section_up="0" amount_limit_1="16,16,16,16,16" amount_limit_2="13,13,13,13,13" amount_limit_3="15,15,15,15,15"/>
+			  <Key cheat="7" pro_group_one="24000,60000,75000,90000,100000" pro_group_two="40000,60000,80000,90000,100000" pro_group_three="39350,60000,75000,90000,100000" section_down="0" section_up="0" amount_limit_1="16,16,16,16,16" amount_limit_2="13,13,13,13,13" amount_limit_3="15,15,15,15,15"/>
+			  <Key cheat="8" pro_group_one="22700,60000,75000,90000,100000" pro_group_two="21100,55000,75000,90000,100000" pro_group_three="40000,60000,75000,90000,100000" section_down="0" section_up="0" amount_limit_1="16,16,16,16,16" amount_limit_2="13,13,13,13,13" amount_limit_3="15,15,15,15,15"/>
+		  </Treasure_Config>
+		  <!--房间控制 -->
+      <!--随机时候概率控制 5组  下标顺序快速吃分  缓慢吃分 稳定 缓慢吐分 快速吐分 -->
+		  <tagChangeInfo min_bet="100000" max_bet="2000000" Probability="3500,3500,3500" jackpot_lines="16,20,24" jackpot_pro="15,15,15" jackpot_ratio_start="5000,5000,5000" jackpot_ratio_step="450,550,650"  min_jackpot="1000000000" jackpot_add="200000000" jackpot_blank="300000000" jackpot_per="150" max_times="5000">
+			  <!--单线最小下注点 MinBetScore-->
+			  <!--单线最大下注点 MaxBetScore-->
+			  <!--钻头概率 Probability (万分比）-->
+			  <!--累积奖连线需求 jackpot_lines-->
+			  <!--累积奖概率 jackpot_pro（百万分制）-->
+			  <!--累积奖比例初值 jackpot_ratio_start-->
+			  <!--累积奖比例步长 jackpot_ratio_step-->
+			  <!--累积奖池阈值 min_jackpot-->
+			  <!--累积奖池增长阈值 jackpot_add-->
+			  <!--累积奖池增长间隔 jackpot_blank-->
+			  <!--累积奖池入池比 ChargeForGoldPool 彩金-->
+			   <!--房间最大开奖倍数-->
+		  </tagChangeInfo>
+</Config>

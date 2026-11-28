@@ -1,0 +1,7 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-03-16 16:48:54 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-03-21 12:57:55 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-03-21 12:59:36 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-03-23 02:01:13 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-03-23 02:01:39 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-03-23 02:02:20 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2022-03-28 20:50:09 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)

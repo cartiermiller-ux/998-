@@ -1,0 +1,6 @@
+D:/SVNserver/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-08-27 04:49:21 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+D:/SVNserver/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-08-27 04:49:21 func[main.(*ServerNode).close]: 服务器serverid = 377掉线
+D:/SVNserver/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-08-27 04:55:49 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+D:/SVNserver/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-08-27 04:55:49 func[main.(*ServerNode).close]: 服务器serverid = 377掉线
+D:/SVNserver/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-08-27 05:10:48 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+D:/SVNserver/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-08-27 05:10:48 func[main.(*ServerNode).close]: 服务器serverid = 377掉线

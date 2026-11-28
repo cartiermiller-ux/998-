@@ -1,0 +1,11 @@
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-15 11:47:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-15 13:07:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-15 13:23:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-15 14:09:26 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-15 14:09:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-15 14:09:27 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-15 20:53:45 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-16 00:35:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-16 10:50:42 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:63181: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-16 10:50:42 func[main.(*ServerNode).close]: 服务器serverid = -1掉线
+F:/congServer/ServerAomen999/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-16 10:51:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！

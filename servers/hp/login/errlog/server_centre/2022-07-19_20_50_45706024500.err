@@ -1,0 +1,346 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49254: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49312: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49403: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49373: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49282: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49443: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49363: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49322: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49272: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49292: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49393: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49302: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49413: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49332: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49423: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49352: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49342: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 375掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49433: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49383: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 388掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 403掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 398掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 383掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 414掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 397掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 389掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 382掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 384掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 402掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 387掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 404掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 392掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 412掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 394掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 393掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 413掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:50:45 func[main.(*ServerNode).close]: 服务器serverid = 399掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49463: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 492掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49488: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49478: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 433掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49513: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49502: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49535: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 493掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49545: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49523: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 435掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49555: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49656: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 434掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 522掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49565: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49687: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49586: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49697: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49646: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49576: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 523掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49606: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49616: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49667: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49636: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49626: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49596: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49677: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 521掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 450掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 468掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 451掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 483掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 14掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 470掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 467掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 452掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 16掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 17掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 481掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 466掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 465掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 15掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:09 func[main.(*ServerNode).close]: 服务器serverid = 482掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 20:51:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49708: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49719: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:12 func[main.(*ServerNode).close]: 服务器serverid = 471掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:12 func[main.(*ServerNode).close]: 服务器serverid = 472掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49747: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-19 20:51:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:49734: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:17 func[main.(*ServerNode).close]: 服务器serverid = 503掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-19 20:51:17 func[main.(*ServerNode).close]: 服务器serverid = 502掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 20:52:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 20:56:34 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 20:58:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 21:13:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 21:15:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 21:20:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 21:22:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 21:26:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 21:31:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 21:51:08 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 21:51:08 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 21:51:41 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 21:58:03 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 21:58:06 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 21:59:21 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 21:59:34 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 22:01:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 22:02:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 22:09:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 22:09:02 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 22:10:44 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 22:13:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 22:21:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 22:29:57 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 22:30:03 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 22:39:52 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 22:40:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 22:44:48 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 22:47:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 22:52:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 23:13:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 23:15:21 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 23:25:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 23:29:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 23:29:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 23:32:17 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 23:34:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 23:40:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 23:42:41 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 23:43:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 23:45:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 23:55:34 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-19 23:55:35 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 00:04:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 00:17:16 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 00:31:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 00:33:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 00:34:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 00:39:27 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 00:40:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 00:42:42 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 00:43:27 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 00:44:34 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 00:45:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 00:45:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 01:02:14 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 01:05:32 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 01:05:33 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 01:11:16 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 01:14:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 01:40:08 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 01:40:09 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 01:48:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 02:00:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 02:05:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-20 02:09:58 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.20.111.77:8410->89.248.165.229:54043: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-20 02:09:58 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-07-20 02:10:50 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-20 02:10:52 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-20 02:10:52 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 02:17:02 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 02:19:42 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 02:32:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 02:39:26 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 02:40:42 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 02:41:43 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 03:05:17 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 03:16:43 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 03:26:45 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 03:32:35 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 04:01:16 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 04:22:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 04:44:40 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 04:53:32 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 05:08:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 05:21:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 05:32:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 06:04:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 06:07:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 06:20:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 06:21:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 06:37:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 06:45:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 07:35:21 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 08:00:09 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 08:20:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 08:22:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 08:35:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 08:35:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 09:08:49 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 09:25:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-20 09:31:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.20.111.77:8410->89.248.165.21:40532: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-20 09:31:37 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 09:34:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 09:52:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 10:14:41 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 10:26:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 10:27:32 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 10:30:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 10:43:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 10:45:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 11:05:21 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 11:11:19 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 11:15:40 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 12:21:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 12:22:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 12:23:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 12:28:27 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 12:30:01 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 12:31:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 12:57:44 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 12:57:45 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 13:15:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 13:16:00 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 13:17:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 13:23:26 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 13:39:24 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 13:40:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 13:41:08 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 13:47:35 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 13:52:53 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:01:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:02:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:03:45 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:20:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:20:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:27:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:28:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:28:43 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:29:52 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:34:35 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:35:59 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:48:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:48:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:48:32 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:49:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:51:32 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:57:02 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 14:57:03 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 15:02:42 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 15:02:45 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 15:04:42 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 15:09:21 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 15:09:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 15:17:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 15:18:41 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 15:32:34 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 15:36:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 15:44:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 15:50:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 15:53:09 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 15:59:48 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 16:00:32 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 16:02:19 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 16:02:36 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 16:08:34 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 16:08:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 16:08:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 16:45:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 16:52:02 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 16:54:08 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 16:58:26 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 16:59:48 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:00:14 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:00:21 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:03:33 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:07:58 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:11:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:11:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:14:33 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:17:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:20:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:20:11 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:23:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:26:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:29:02 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:34:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:34:26 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-07-20 17:42:34 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1,byteIndex = 243
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-20 17:42:36 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.20.111.77:8410->123.160.221.22:20284: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-20 17:42:36 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-07-20 17:42:46 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 83
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-20 17:42:47 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.20.111.77:8410->123.160.221.22:48898: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-20 17:42:47 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:42:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-07-20 17:42:57 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-07-20 17:42:59 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.20.111.77:8410->123.160.221.22:24302: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-07-20 17:42:59 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 17:49:27 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 18:56:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 19:03:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 19:03:57 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 19:05:02 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 19:10:20 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 19:12:52 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 19:13:35 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 19:14:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 19:17:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 19:26:04 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 19:29:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 19:33:16 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 19:37:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 19:55:45 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 20:08:01 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 20:17:08 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 20:21:56 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 20:23:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 20:28:42 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 20:30:08 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 20:34:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 20:42:22 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 20:45:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 20:52:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 20:55:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 20:58:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 20:59:26 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 20:59:55 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 21:04:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 21:05:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 21:10:21 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 21:12:31 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 21:16:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 21:26:23 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 21:56:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 22:02:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 22:02:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 22:05:53 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 22:07:16 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 22:23:54 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 22:35:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 23:03:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 23:09:33 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 23:26:28 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-20 23:26:30 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-21 00:12:02 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-21 00:16:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-21 00:20:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-21 00:58:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-21 01:02:08 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-21 01:03:18 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-21 02:38:04 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-21 02:38:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-07-21 02:38:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！

@@ -1,0 +1,5 @@
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-16 16:51:38 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-16 17:26:17 func[my_language.GetSqlStr]: GetStr Err 1_登录错误！
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-16 17:26:19 func[my_language.GetSqlStr]: GetStr Err 1_登录错误！
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-16 17:30:15 func[my_language.GetSqlStr]: GetStr Err 1_登录错误！
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-16 17:30:17 func[my_language.GetSqlStr]: GetStr Err 1_登录错误！

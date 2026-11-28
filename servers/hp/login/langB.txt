@@ -1,0 +1,41 @@
+﻿简体,繁体,Exchange code exchange overlimit!
+抱歉地通知您，系统禁止了您所在的 IP 地址的登录功能，请联系客户服务中心了解详细情况！,抱歉地通知您，系統禁止了您所在的 IP 地址的登錄功能，請聯繫客戶服務中心瞭解詳細情況！,"Sorry to inform you that the system has disabled the login function of your IP address, please contact the customer service center for details!"
+抱歉地通知您，系统禁止了您的机器的登录功能，请联系客户服务中心了解详细情况！,抱歉地通知您，系統禁止了您的機器的登錄功能，請聯繫客戶服務中心瞭解詳細情況！,"Sorry to inform you that the system has disabled the login function of your machine, please contact the customer service center for details!"
+您的帐号不存在或者密码输入有误，请查证后再次尝试登录！,您的帳號不存在或者密碼輸入有誤，請查證後再次嘗試登錄！,Your account does not exist or your password is incorrect. Please try to log in again after verification.
+您的帐号暂时处于冻结状态，请联系客户服务中心了解详细情况！,您的帳號暫時處於凍結狀態，請聯繫客戶服務中心瞭解詳細情況！,"Your account is temporarily frozen, please contact customer service center for details!"
+您的帐号使用了安全关闭功能，必须重新开通后才能继续使用！,您的帳號使用了安全關閉功能，必須重新開通後才能繼續使用！,Your account has used the function of security shutdown. You must reopen it before you can continue to use it.
+您的帐号使用固定机器登录功能，您不能使用手机终端进行登录！,您的帳號使用固定機器登錄功能，您不能使用手機終端進行登錄！,"Your account USES the fixed machine login function, you cannot use the mobile terminal to login!"
+您的帐号不存在或者密码输入有误，请查证后再次尝试登录！,您的帳號不存在或者密碼輸入有誤，請查證後再次嘗試登錄！,Your account does not exist or your password is incorrect. Please try to log in again after verification.
+抱歉地通知您，系统禁止了您所在的 IP 地址的注册功能，请联系客户服务中心了解详细情况！,抱歉地通知您，系統禁止了您所在的 IP 地址的註冊功能，請聯繫客戶服務中心瞭解詳細情況！,"Sorry to inform you that the system has disabled the registration function of your IP address, please contact the customer service center for details!"
+抱歉地通知您，系统禁止了您的机器的注册功能，请联系客户服务中心了解详细情况！,抱歉地通知您，系統禁止了您的機器的註冊功能，請聯繫客戶服務中心瞭解詳細情況！,"Sorry to inform you that the system has disabled the registration function of your machine, please contact the customer service center for details!"
+此帐号已被注册，请换另一帐号尝试再次注册！,此帳號已被註冊，請換另一帳號嘗試再次註冊！,"This account has been registered, please change another account to try to register again!"
+IP地址注册已达到上限!,IP地址註冊已達到上限!,IP address registration has reached the limit!
+机器注册已达到上限!,機器註冊已達到上限!,The machine registration limit has been reached!
+此昵称已被注册，请换另一昵称尝试再次注册！,此暱稱已被註冊，請換另一暱稱嘗試再次註冊！,"This nickname has been registered, please change another nickname and try to register again!"
+用户ID生成失败，请重新注册!,用戶ID生成失敗，請重新註冊!,"User ID generation failed, please register again!"
+同一手机只能绑定一个账号,同一手機只能綁定一個賬號,Only one account can be bound to the same phone
+由于意外的原因，帐号注册失败，请尝试再次注册！,由於意外的原因，帳號註冊失敗，請嘗試再次註冊！,"Due to unexpected reasons, account registration failed, please try to register again!"
+用户注册成功，但未成功获取游戏 ID 号码，系统稍后将给您分配！,用戶註冊成功，但未成功獲取遊戲 ID 號碼，系統稍後將給您分配！,"User registration was successful, but the game ID number was not obtained successfully. The system will assign it to you later!"
+系统错误,系統錯誤,System error
+抱歉地通知您，系统禁止了您所在的 IP 地址的注册功能，请联系客户服务中心了解详细情况！,抱歉地通知您，系統禁止了您所在的 IP 地址的註冊功能，請聯繫客戶服務中心瞭解詳細情況！,"Sorry to inform you that the system has disabled the registration function of your IP address, please contact the customer service center for details!"
+抱歉地通知您，系统禁止了您的机器的注册功能，请联系客户服务中心了解详细情况！,抱歉地通知您，系統禁止了您的機器的註冊功能，請聯繫客戶服務中心瞭解詳細情況！,"Sorry to inform you that the system has disabled the registration function of your machine, please contact the customer service center for details!"
+未查到您的账号信息,未查到您的賬號信息,Your account information was not found
+您不是游客用户,您不是遊客用戶,You are not a tourist
+此昵称已被注册，请换另一昵称尝试再次注册！,此暱稱已被註冊，請換另一暱稱嘗試再次註冊！,"This nickname has been registered, please change another nickname and try to register again!"
+此帐号已被注册，请换另一帐号尝试再次注册！,此帳號已被註冊，請換另一帳號嘗試再次註冊！,"This account has been registered, please change another account to try to register again!"
+同一手机只能绑定一个账号,同一手機只能綁定一個賬號,Only one account can be bound to the same phone
+此帐号已被注册，请换另一帐号尝试再次注册！,此帳號已被註冊，請換另一帳號嘗試再次註冊！,"This account has been registered, please change another account to try to register again!"
+"系统错误,请稍后尝试","系統錯誤,請稍後嘗試","System error, please try later"
+该帐号已被占用！,該帳號已被佔用！,The account has been occupied!
+该昵称已被占用！,該暱稱已被佔用！,The nickname has been occupied!
+兑换码错误!,兌換碼錯誤!,Exchange code error!
+兑换码已使用!,兌換碼已使用!,Exchange code used!
+兑换码已过期!,兌換碼已過期!,Exchange code expired!
+账号没有绑定手机!,賬號沒有綁定手機!,Account no binding mobile phone!
+兑换码兑换超限!,兌換碼兌換超限!,Exchange code exchange overlimit!
+兑换失败!,兌換失敗!,Exchange failed!
+请重新登录！,請重新登錄！,Please login again!
+未登录指定服务器,未登錄指定服務器,The specified server is not logged on
+登录成功,登錄成功,Login successful
+"登录失效,密码失效，该账号可能已在其他设备登录","登錄失效,密碼失效，該賬號可能已在其他設備登錄","Login invalid, password invalid, the account may have been logged in on other devices"
+您离开游戏太久，请重新登录！,您離開遊戲太久，請重新登錄！,"You left the game too long, please login again!"

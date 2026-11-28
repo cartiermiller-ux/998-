@@ -1,0 +1,6 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-29 22:39:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-29 22:39:28 func[main.(*ServerNode).close]: 服务器serverid = 541掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-29 23:01:22 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-29 23:01:22 func[main.(*ServerNode).close]: 服务器serverid = 531掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-29 23:02:39 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-29 23:02:39 func[main.(*ServerNode).close]: 服务器serverid = 531掉线

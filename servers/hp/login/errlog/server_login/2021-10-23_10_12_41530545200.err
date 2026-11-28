@@ -1,0 +1,18 @@
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:12:41 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:13:07 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 2,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:14:02 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 2,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:15:07 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:15:56 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:21:05 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:21:06 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:21:07 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:22:53 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:24:50 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:26:23 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:26:25 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-23 10:27:05 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:27:18 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:27:21 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:27:25 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:30:02 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerAomen999/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-23 10:30:04 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)

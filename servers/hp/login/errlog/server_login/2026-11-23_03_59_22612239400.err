@@ -1,0 +1,15 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2026-11-23 03:59:22 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2026-11-23 03:59:23 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2026-11-23 18:34:14 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2026-11-24 06:16:48 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2026-11-24 06:16:48 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/logon.go:23: [Erro]: 2026-11-24 22:39:12 func[sqldatabase.OnMobileLogonAccounts]: mssql: A time out occurred while waiting to optimize the query. Rerun the query.
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/logon.go:23: [Erro]: 2026-11-24 22:41:32 func[sqldatabase.OnMobileLogonAccounts]: read tcp 172.29.0.13:41242->172.29.0.10:1433: wsarecv: Connection reset by peer.
+ last log timeOut 
+totaltime 1.1626308s  t1 time 6.6µs
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/logon.go:17: [Erro]: 2026-11-24 22:41:37 func[sqldatabase.OnMobileLogonAccounts]: Unable to open tcp connection with host '172.29.0.10:1433': dial tcp 172.29.0.10:1433: connectex: Connection refused.
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/logon.go:17: [Erro]: 2026-11-24 22:41:44 func[sqldatabase.OnMobileLogonAccounts]: Unable to open tcp connection with host '172.29.0.10:1433': dial tcp 172.29.0.10:1433: connectex: Connection refused.
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/logon.go:17: [Erro]: 2026-11-24 22:41:52 func[sqldatabase.OnMobileLogonAccounts]: Unable to open tcp connection with host '172.29.0.10:1433': dial tcp 172.29.0.10:1433: connectex: Connection refused.
+E:/congServer/Serverxinyue/LoginServerHN/src/socket/socketserver.go:34: [Erro]: 2026-11-26 00:27:49 func[socket.(*SocketServer).Listen.func1]: accept error%!(EXTRA string=accept tcp [::]:18400: acceptex: winapi error #10057)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/logon.go:23: [Erro]: 2026-11-26 01:52:32 func[sqldatabase.OnMobileLogonAccounts]: Failed to send RPC: write tcp 172.29.0.13:41728->172.29.0.10:1433: wsasend: Connection reset by peer.
+E:/congServer/Serverxinyue/LoginServerHN/src/socket/socketserver.go:34: [Erro]: 2026-11-27 00:22:43 func[socket.(*SocketServer).Listen.func1]: accept error%!(EXTRA string=accept tcp [::]:18400: acceptex: winapi error #10057)

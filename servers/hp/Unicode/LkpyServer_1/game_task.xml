@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<TaskConfig>
+	<DragonTask reward_gold="1000000" reward_ingot="100" ingot_probability="100" />
+	<PersonalTask bird_type="4,5" reward_gold="3,30" reward_ingot="1,23" capture_min="1" capture_max="10" interval_min="20" interval_max="30" ingot_probability="50" time="100" />
+	<EveryoneTask bird_type="4,5,6" reward_gold="5,5,500" reward_ingot="1,2,30" capture_min="1" capture_max="10" interval_min="30" interval_max="40" ingot_probability="50" />
+</TaskConfig>

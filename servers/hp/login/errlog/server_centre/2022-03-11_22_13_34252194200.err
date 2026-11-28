@@ -1,0 +1,484 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-11 22:13:34 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-11 22:13:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-11 22:13:35 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-15 00:57:32 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-15 00:57:32 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-15 08:37:29 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-15 08:37:30 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-15 08:37:30 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-16 01:43:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 13312,byteIndex = 52
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-16 01:43:19 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-16 01:43:19 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-16 16:48:50 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:15378: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-16 16:48:50 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-16 16:48:51 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 18
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-16 16:48:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:15381: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-16 16:48:53 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-16 16:48:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-16 16:48:55 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:15388: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-16 16:48:55 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-16 16:48:55 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:2104: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-16 16:48:55 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-19 09:48:58 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-19 09:49:00 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-19 09:49:00 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-19 22:44:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1,byteIndex = 243
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-19 22:44:38 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->111.7.96.151:55602: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-19 22:44:38 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-19 22:44:48 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 81
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-19 22:44:50 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->111.7.96.151:59886: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-19 22:44:50 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-19 22:45:00 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-19 22:45:02 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->111.7.96.151:14214: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-19 22:45:02 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-21 12:57:51 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:18627: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-21 12:57:51 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-21 12:57:52 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 18
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-21 12:57:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:18628: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-21 12:57:53 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-21 12:57:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-21 12:57:55 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:18644: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-21 12:57:55 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-21 12:57:56 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:2575: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-21 12:57:56 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-21 12:59:32 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:18671: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-21 12:59:32 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-21 12:59:34 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 18
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-21 12:59:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:18675: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-21 12:59:35 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-21 12:59:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-21 12:59:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:18682: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-21 12:59:37 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-21 12:59:38 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:4344: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-21 12:59:38 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-21 20:58:14 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1,byteIndex = 243
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-21 20:58:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->123.160.221.19:22668: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-21 20:58:15 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-21 20:58:23 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1,byteIndex = 243
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-21 20:58:24 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->111.7.96.150:51428: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-21 20:58:24 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-21 20:58:25 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 81
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-21 20:58:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->123.160.221.19:31996: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-21 20:58:27 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-21 20:58:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 81
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-21 20:58:36 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->111.7.96.150:11326: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-21 20:58:36 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-21 20:58:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-21 20:58:38 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->123.160.221.19:39536: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-21 20:58:38 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-21 20:58:46 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-21 20:58:48 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->111.7.96.150:20384: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-21 20:58:48 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 19:31:02 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 19:31:03 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 19:31:03 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:03:11 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:03:11 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:03:11 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 76
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:03:21 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:03:21 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:03:31 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:03:31 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:03:32 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1,byteIndex = 243
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:03:42 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:03:42 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:03:42 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:03:52 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:03:52 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:03:52 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:04:02 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:04:02 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:04:02 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 10240,byteIndex = 44
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:04:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:04:12 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:04:13 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8265,byteIndex = 194
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:04:23 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:04:23 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:04:23 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1536,byteIndex = 32
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:04:33 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:04:33 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:04:33 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 14
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:04:43 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:04:43 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:04:43 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 20561,byteIndex = 8
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:04:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:04:53 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:05:03 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:05:03 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:05:04 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 88
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:05:14 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:05:14 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:05:14 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 10752,byteIndex = 42
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:05:24 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:05:24 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:05:24 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:05:34 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:05:34 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:05:34 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 110
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:05:44 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:05:44 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:05:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 28928,byteIndex = 117
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:05:55 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:05:55 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:05:55 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 41984,byteIndex = 168
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:06:05 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:06:05 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:06:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:06:15 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:06:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 53
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:06:25 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:06:25 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:06:26 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 26213,byteIndex = 9
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:06:36 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:06:36 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:06:36 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 51
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:06:46 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:06:46 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:06:46 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 258,byteIndex = 14
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:06:56 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:06:56 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:06:56 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 223
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:07:06 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:07:06 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:07:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 20557,byteIndex = 16
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:07:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:07:17 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:07:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 2816,byteIndex = 11
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:07:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:07:27 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:07:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 19108,byteIndex = 118
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:07:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:07:37 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:07:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 256,byteIndex = 156
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:07:47 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:07:47 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:07:47 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 21604,byteIndex = 23
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:07:57 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:07:58 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:07:58 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 60
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:08:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:08:08 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:08:18 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:08:18 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:08:18 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 64768,byteIndex = 175
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:08:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:08:28 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:08:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 90
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:08:38 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:08:38 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:08:39 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 13312,byteIndex = 52
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:08:49 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:08:49 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:08:59 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:08:59 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:08:59 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 256,byteIndex = 18
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:09:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:09:09 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:09:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 65
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:09:19 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:09:19 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:09:20 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 2573,byteIndex = 14
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:09:30 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:09:30 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:09:30 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 20559,byteIndex = 48
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:09:40 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:09:40 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-22 23:09:40 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1024,byteIndex = 18
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-22 23:09:50 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-22 23:09:50 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:01:10 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:19265: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:01:10 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:01:11 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 18
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:01:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:19270: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:01:12 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:01:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:01:14 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:19282: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:01:14 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:01:14 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:1697: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:01:14 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:01:36 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:19312: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:01:36 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:01:36 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 18
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:01:38 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:19316: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:01:38 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:01:38 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:01:40 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:19333: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:01:40 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:01:40 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:1956: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:01:40 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:02:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:19360: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:02:17 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:02:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 18
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:02:19 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:19364: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:02:19 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:02:19 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:02:21 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:19373: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:02:21 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:02:21 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.185.126:1870: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:02:21 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:06:25 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:06:25 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:06:26 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 18
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:06:31 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:06:31 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:06:31 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:06:36 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:06:36 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:06:36 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:06:41 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:06:41 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:06:41 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 10240,byteIndex = 44
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:06:46 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:06:46 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:06:47 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1536,byteIndex = 32
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:06:52 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:06:52 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:07:00 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:07:00 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:07:01 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 88
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:07:06 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:07:06 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:07:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 110
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:07:11 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 28928,byteIndex = 117
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:07:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:07:12 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:07:16 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:07:16 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:07:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 41984,byteIndex = 168
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:07:22 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:07:22 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:07:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:07:27 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:07:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 223
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:07:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:07:35 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:07:38 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 110
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:07:39 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 30
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-23 02:07:42 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 158
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:07:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:07:45 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:07:55 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:07:55 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:07:55 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:07:55 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-23 02:07:55 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:07:55 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:07:55 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-23 02:07:55 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-24 04:40:51 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-24 04:40:52 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-24 04:40:52 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-03-25 12:27:05 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-03-25 12:31:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-26 03:30:58 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-26 03:30:59 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-26 03:30:59 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:28:59 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:28:59 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 04:28:59 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 18
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:29:04 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:29:04 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 04:29:04 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:29:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:29:09 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 04:29:10 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:29:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:29:15 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 04:29:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 10240,byteIndex = 44
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:29:20 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:29:20 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 04:29:20 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1536,byteIndex = 32
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:29:25 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:29:25 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:29:33 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:29:33 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 04:29:33 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 88
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:29:38 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:29:38 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 04:29:38 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 110
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:29:43 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:29:43 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 04:29:43 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 28928,byteIndex = 117
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:29:48 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:29:48 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 04:29:49 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 41984,byteIndex = 168
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:29:54 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:29:54 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:29:59 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:29:59 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 04:29:59 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 223
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:30:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:30:07 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 04:30:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 30
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 04:30:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 110
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 04:30:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 158
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:30:16 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:30:16 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 04:30:16 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 88
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:30:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:30:17 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:30:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:30:37 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:30:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:30:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:30:37 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:30:37 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 04:30:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 04:30:37 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-27 22:30:44 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-27 22:30:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-27 22:30:45 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-28 04:46:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 04:46:54 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 04:46:54 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 20:50:06 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.184.65:14581: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 20:50:06 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-28 20:50:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 18
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 20:50:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.184.65:14585: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 20:50:08 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-28 20:50:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 20:50:10 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.184.65:14591: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 20:50:10 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 20:50:10 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 10.105.38.223:8410->103.45.184.65:1546: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 20:50:10 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2022-03-28 22:23:57 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 22:23:58 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 22:23:58 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52244: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52255: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).close]: 服务器serverid = 372掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52265: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52285: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52275: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).close]: 服务器serverid = 373掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52295: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52360: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52371: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52338: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52455: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52315: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52305: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52327: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 374掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52350: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 275.3899ms  t1 time 181.2137ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 382掉线
+ last log timeOut 
+totaltime 311.5226ms  t1 time 293.4445ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 375掉线
+ last log timeOut 
+totaltime 325.1966ms  t1 time 323.7264ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52381: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 326.1657ms  t1 time 325.1966ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 383掉线
+ last log timeOut 
+totaltime 299.302ms  t1 time 299.302ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52391: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 299.806ms  t1 time 299.302ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52402: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 289.06ms  t1 time 289.06ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52423: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 289.5511ms  t1 time 289.06ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 393掉线
+ last log timeOut 
+totaltime 271.4816ms  t1 time 271.0033ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 394掉线
+ last log timeOut 
+totaltime 270.9906ms  t1 time 270.9906ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52434: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 279.7725ms  t1 time 270.9906ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 389掉线
+ last log timeOut 
+totaltime 270.0194ms  t1 time 269.5288ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52437: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 270.5156ms  t1 time 270.0194ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 281掉线
+ last log timeOut 
+totaltime 255.3692ms  t1 time 254.8829ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52446: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 255.3692ms  t1 time 255.3692ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 387掉线
+ last log timeOut 
+totaltime 245.1108ms  t1 time 245.1108ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52465: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 246.0808ms  t1 time 245.1108ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 384掉线
+ last log timeOut 
+totaltime 228.5039ms  t1 time 228.5039ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 388掉线
+ last log timeOut 
+totaltime 226.0634ms  t1 time 226.0634ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52475: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 226.0634ms  t1 time 226.0634ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52485: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 212.4578ms  t1 time 212.4578ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52495: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 212.4578ms  t1 time 212.4578ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52515: wsarecv: An existing connection was forcibly closed by the remote host.
+ last log timeOut 
+totaltime 212.4578ms  t1 time 212.4578ms
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52505: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52623: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52531: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52563: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52593: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52573: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52542: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52552: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 392掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52614: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52583: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52604: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52677: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52707: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52633: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52697: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52645: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 397掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 398掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 399掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 402掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52666: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52717: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52656: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:52687: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 15掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 404掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 412掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 413掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 414掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 417掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 19掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 433掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 20掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 283掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 434掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 451掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 483掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 452掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 435掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 450掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 17掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 14掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 16掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 481掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 471掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 465掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 466掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 403掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 468掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 472掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 467掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-28 23:14:08 func[main.(*ServerNode).close]: 服务器serverid = 482掉线

@@ -1,0 +1,305 @@
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-04 23:17:11 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->43.226.74.221:17699: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-04 23:17:11 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-04 23:17:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 18
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-04 23:17:13 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->43.226.74.221:17703: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-04 23:17:13 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-04 23:17:13 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-04 23:17:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->43.226.74.221:17716: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-04 23:17:15 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-04 23:17:16 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->43.226.74.221:52480: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-04 23:17:16 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-04 23:36:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 18:47:34 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 18:47:34 func[main.(*ServerNode).close]: 服务器serverid = 460掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 18:47:40 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 18:47:40 func[main.(*ServerNode).close]: 服务器serverid = 461掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 18:47:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 18:47:45 func[main.(*ServerNode).close]: 服务器serverid = 462掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 19:09:23 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 19:09:23 func[main.(*ServerNode).close]: 服务器serverid = 460掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 19:09:32 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 19:09:32 func[main.(*ServerNode).close]: 服务器serverid = 462掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 19:10:01 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 19:10:01 func[main.(*ServerNode).close]: 服务器serverid = 461掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 19:16:47 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 19:16:47 func[main.(*ServerNode).close]: 服务器serverid = 460掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 19:17:06 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 19:17:06 func[main.(*ServerNode).close]: 服务器serverid = 462掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 19:17:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 19:17:17 func[main.(*ServerNode).close]: 服务器serverid = 461掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-06 21:59:26 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 21:59:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 21:59:27 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-06 23:27:50 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1,byteIndex = 235
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 23:27:51 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->123.160.221.20:45698: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 23:27:51 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-06 23:27:57 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 73
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 23:27:58 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->123.160.221.20:50640: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 23:27:58 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-06 23:28:03 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 23:28:05 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->123.160.221.20:55706: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 23:28:05 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 23:28:11 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->123.160.221.20:10330: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 23:28:11 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-06 23:28:11 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 110
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 23:28:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->123.160.221.20:11238: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 23:28:12 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-06 23:28:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 88
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 23:28:14 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->123.160.221.20:12382: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 23:28:14 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-06 23:28:14 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1,byteIndex = 30
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 23:28:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->123.160.221.20:13506: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 23:28:15 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-06 23:28:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4893,byteIndex = 40
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 23:28:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->123.160.221.20:14670: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 23:28:17 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-06 23:28:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 18
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-06 23:28:18 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->123.160.221.20:15840: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-06 23:28:18 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 05:08:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 3,byteIndex = 141
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 05:08:18 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 3,byteIndex = 148
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 05:08:18 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 05:08:18 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 07:00:10 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 07:00:11 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 07:00:11 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:31:20 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:31:20 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:31:20 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 18
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:31:25 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:31:25 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:31:26 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:31:31 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:31:31 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:31:33 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:31:39 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:31:39 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:31:43 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 10240,byteIndex = 44
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:31:48 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:31:48 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:31:50 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1536,byteIndex = 32
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:31:57 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:31:57 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:32:00 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 14
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:32:06 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:32:06 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:32:16 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:32:16 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:32:26 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:32:26 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:32:29 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 88
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:32:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:32:35 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:32:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 10752,byteIndex = 42
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:32:42 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:32:42 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:32:46 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 110
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:32:51 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:32:51 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:32:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 769,byteIndex = 160
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:32:59 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:32:59 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:33:01 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 28928,byteIndex = 117
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:33:06 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:33:06 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:33:10 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 41984,byteIndex = 168
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:33:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:33:15 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:33:23 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:33:23 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:33:26 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 53
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:33:33 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:33:33 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:33:36 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 26213,byteIndex = 9
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:33:41 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:33:41 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:33:44 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 51
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:33:49 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:33:49 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:33:51 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 258,byteIndex = 14
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:33:56 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:33:56 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:33:59 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 223
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:34:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:34:07 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:34:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 20557,byteIndex = 16
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:34:14 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:34:14 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:34:18 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 2816,byteIndex = 11
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:34:26 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:34:26 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:34:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 21604,byteIndex = 23
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:34:33 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:34:33 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:34:36 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 60
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:34:42 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:34:42 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:34:44 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 21587,byteIndex = 114
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:34:49 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:34:49 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:35:01 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:35:01 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:35:04 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 10
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:35:08 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:35:08 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:35:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 21582,byteIndex = 12
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:35:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:35:17 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:35:19 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 64768,byteIndex = 175
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:35:24 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:35:24 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:35:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 90
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:35:33 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:35:33 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:35:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 29538,byteIndex = 10
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:35:46 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:35:46 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:35:54 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:35:54 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:35:57 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 256,byteIndex = 41
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:36:03 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:36:03 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:36:05 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 5632,byteIndex = 13
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:36:10 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:36:10 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:36:13 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 13312,byteIndex = 52
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:36:18 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:36:18 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:36:26 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:36:26 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:36:34 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:36:34 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:36:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 256,byteIndex = 100
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:36:43 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:36:43 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:36:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 53
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:36:50 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:36:50 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:36:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 450
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:36:58 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:36:58 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:37:01 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 25961,byteIndex = 255
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:37:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:37:07 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:37:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 75,byteIndex = 60
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:37:14 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:37:14 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:37:25 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:37:25 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:37:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 256,byteIndex = 18
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:37:33 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:37:33 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:37:36 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 30322,byteIndex = 14
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:37:41 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:37:41 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:37:43 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 58853,byteIndex = 43
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:37:48 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:37:48 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:37:57 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:37:57 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:38:00 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 15361,byteIndex = 148
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:38:05 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:38:05 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:38:06 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 464,byteIndex = 50
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:38:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:38:12 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:38:13 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8264,byteIndex = 236
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:38:19 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:38:19 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:38:20 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 102
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:38:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:38:27 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:38:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 65
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:38:32 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:38:32 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:38:32 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 2573,byteIndex = 14
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:38:38 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:38:38 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:38:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:38:45 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:38:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 30575,byteIndex = 11
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:38:51 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:38:51 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:38:52 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 24
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:38:57 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:38:57 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:39:03 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:39:03 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:39:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:39:09 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:39:10 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 61389,byteIndex = 8
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:39:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:39:15 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:39:20 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:39:20 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:39:21 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 25
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:39:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:39:27 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:39:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 7,byteIndex = 13
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:39:33 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:39:33 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:39:34 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 65304,byteIndex = 33
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:39:39 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:39:39 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:39:40 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 20559,byteIndex = 48
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:39:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:39:45 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:39:51 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:39:51 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:39:52 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 20056,byteIndex = 31
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:39:57 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:39:57 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:39:58 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4096,byteIndex = 20
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:40:03 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:40:03 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:40:03 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1,byteIndex = 18
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:40:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:40:09 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:40:10 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1,byteIndex = 20
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:40:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:40:15 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:40:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 18
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:40:44 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:40:44 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:40:47 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:40:47 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:40:52 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:40:52 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 12:41:04 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 10240,byteIndex = 44
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 12:41:06 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 12:41:06 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 16:59:41 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 16:59:41 func[main.(*ServerNode).close]: 服务器serverid = 460掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 16:59:46 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 16:59:46 func[main.(*ServerNode).close]: 服务器serverid = 461掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 17:00:00 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 17:00:00 func[main.(*ServerNode).close]: 服务器serverid = 462掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 17:48:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 17:48:45 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 17:48:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 261
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 17:49:00 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 17:49:00 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 17:49:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 17:49:15 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-07 17:49:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 261
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 17:49:30 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 17:49:30 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 22:50:19 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 22:50:19 func[main.(*ServerNode).close]: 服务器serverid = 460掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 22:50:23 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 22:50:23 func[main.(*ServerNode).close]: 服务器serverid = 462掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-07 22:50:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-07 22:50:27 func[main.(*ServerNode).close]: 服务器serverid = 461掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-08 02:21:43 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-08 02:21:43 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-08 07:58:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->162.142.125.128:17580: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-08 07:58:15 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-08 07:58:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 44
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-08 07:58:16 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->162.142.125.128:9826: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-08 07:58:16 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-10-08 07:58:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1,byteIndex = 243
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-08 07:58:18 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->162.142.125.128:50274: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-08 07:58:18 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-10-08 08:03:39 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-10-08 08:03:39 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-10-08 20:20:50 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！

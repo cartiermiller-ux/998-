@@ -1,0 +1,30 @@
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-18 16:50:07 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 00:06:21 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 00:18:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 00:18:51 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 00:23:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 00:27:15 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 00:27:43 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 00:33:38 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 00:39:29 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 00:41:43 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 01:17:10 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 01:24:43 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 01:24:53 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 01:41:52 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 01:43:13 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 01:47:34 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 02:01:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 02:18:25 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 02:31:37 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 02:33:12 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 02:53:32 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 03:27:21 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-09-19 06:30:58 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 3,byteIndex = 141
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-09-19 06:31:01 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 3,byteIndex = 148
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-09-19 06:31:01 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-09-19 06:31:01 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-09-19 07:16:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 3,byteIndex = 141
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-09-19 07:16:30 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 3,byteIndex = 148
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-09-19 07:16:30 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-09-19 07:16:30 func[main.(*ServerNode).close]: 服务器serverid = 0掉线

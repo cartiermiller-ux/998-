@@ -1,0 +1,3 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/server_login/serverProcess.go:142: [Erro]: 2026-11-18 01:30:37 func[main.eventLogSuccess]: User Logon Error err=<nil>,HallServerId=0,lang=0
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2026-11-18 01:32:01 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 1,err=&v%!(EXTRA <nil>)
+E:/congServer/Serverxinyue/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2026-11-18 01:32:19 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 1,err=&v%!(EXTRA <nil>)

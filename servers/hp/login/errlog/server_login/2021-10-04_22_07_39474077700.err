@@ -1,0 +1,2 @@
+F:/congServer/ServerDDC/LoginServerHN/src/server_login/serverProcess.go:142: [Erro]: 2021-10-04 22:07:39 func[main.eventLogSuccess]: User Logon Error err=<nil>,HallServerId=0,lang=0
+F:/congServer/ServerDDC/LoginServerHN/src/server_login/serverProcess.go:142: [Erro]: 2021-10-04 22:07:41 func[main.eventLogSuccess]: User Logon Error err=<nil>,HallServerId=0,lang=0

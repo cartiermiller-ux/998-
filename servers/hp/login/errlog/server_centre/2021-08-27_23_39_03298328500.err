@@ -1,0 +1,2 @@
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-08-27 23:39:03 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-08-27 23:39:03 func[main.(*ServerNode).close]: 服务器serverid = 377掉线

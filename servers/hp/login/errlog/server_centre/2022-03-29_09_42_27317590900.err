@@ -1,0 +1,3 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-29 09:42:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-29 09:42:27 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2022-03-29 13:37:46 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！

@@ -1,0 +1,11 @@
+D:/SVNserver/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-08-27 07:07:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+D:/SVNserver/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-08-27 07:07:35 func[main.(*ServerNode).close]: 服务器serverid = 377掉线
+D:/SVNserver/ServerDDC/LoginServerHN/src/sqldatabase/database.go:406: [Erro]: 2021-08-27 07:33:40 func[sqldatabase.OnRequestLoadSystemMessage]: mssql: 等待优化查询时发生超时。请重新运行该查询。
+D:/SVNserver/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-08-27 07:34:56 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+D:/SVNserver/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-08-27 07:34:56 func[main.(*ServerNode).close]: 服务器serverid = 128掉线
+D:/SVNserver/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-08-27 07:44:36 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+D:/SVNserver/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-08-27 07:44:37 func[main.(*ServerNode).close]: 服务器serverid = 128掉线
+D:/SVNserver/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-08-27 07:49:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+D:/SVNserver/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-08-27 07:49:27 func[main.(*ServerNode).close]: 服务器serverid = 128掉线
+D:/SVNserver/ServerDDC/LoginServerHN/src/sqldatabase/database.go:406: [Erro]: 2021-08-27 07:57:40 func[sqldatabase.OnRequestLoadSystemMessage]: failed to send SQL Batch: write tcp 127.0.0.1:51865->127.0.0.1:1433: wsasend: An existing connection was forcibly closed by the remote host.
+D:/SVNserver/ServerDDC/LoginServerHN/src/sqldatabase/database.go:406: [Erro]: 2021-08-27 08:17:40 func[sqldatabase.OnRequestLoadSystemMessage]: failed to send SQL Batch: write tcp 127.0.0.1:53694->127.0.0.1:1433: wsasend: An existing connection was forcibly closed by the remote host.

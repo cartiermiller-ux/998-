@@ -1,0 +1,6 @@
+F:/congServer/ServerDDC/LoginServerHN/src/server_login/serverProcess.go:142: [Erro]: 2021-10-04 22:10:29 func[main.eventLogSuccess]: User Logon Error err=<nil>,HallServerId=0,lang=0
+F:/congServer/ServerDDC/LoginServerHN/src/server_login/serverProcess.go:142: [Erro]: 2021-10-04 22:11:11 func[main.eventLogSuccess]: User Logon Error err=<nil>,HallServerId=0,lang=0
+F:/congServer/ServerDDC/LoginServerHN/src/server_login/serverProcess.go:142: [Erro]: 2021-10-04 22:11:47 func[main.eventLogSuccess]: User Logon Error err=<nil>,HallServerId=0,lang=0
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-04 23:17:14 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-08 20:15:15 func[my_language.GetSqlStr]: GetStr Err 1_登录错误！
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-08 20:15:19 func[my_language.GetSqlStr]: GetStr Err 1_登录错误！

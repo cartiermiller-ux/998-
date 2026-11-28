@@ -1,0 +1,4 @@
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-09-17 23:44:35 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-09-18 00:16:16 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-09-18 00:29:27 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-09-18 00:47:23 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！

@@ -1,0 +1,10 @@
+﻿ID,简体,繁体,英语
+1,"未知错误,请稍后重试!","未知錯誤,請稍後重試!","Unknown error, please try again later!"
+2,"服务器繁忙,请稍后再试!","服務器繁忙,請稍後再試!","Server busy, please try again later!"
+3,"验证码错误,请重新获取验证码!","驗證碼錯誤,請重新獲取驗證碼!","Verification code error, please get verification code again!"
+4,手机号码为空或输入错误!,手機號碼爲空或輸入錯誤!,The phone number is empty or entered incorrectly!
+5,系统错误!,系統錯誤!,System error!
+6,手机号码错误!,手機號碼錯誤!,Wrong phone number!
+7,验证码错误!,驗證碼錯誤!,Verification code error!
+8,验证通过!,驗證通過!,Verify pass!
+9,"您的账号在其他设备上登陆,请检查账号安全!","您的賬號在其他設備上登陸,請檢查賬號安全!","Your account is logged on other devices, please check the account security!"

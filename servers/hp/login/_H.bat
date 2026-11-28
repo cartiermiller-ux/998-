@@ -1,0 +1,1 @@
+server_hall.exe -1 2>log/server_hall.ini &

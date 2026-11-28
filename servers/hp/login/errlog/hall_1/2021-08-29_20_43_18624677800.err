@@ -1,0 +1,26 @@
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:401: [Erro]: 2021-08-29 20:43:18 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6789500)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:401: [Erro]: 2021-08-29 20:43:19 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6789500)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:401: [Erro]: 2021-08-29 20:45:52 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6789500)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:401: [Erro]: 2021-08-29 20:45:53 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6789500)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:401: [Erro]: 2021-08-29 20:53:30 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6789500)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:401: [Erro]: 2021-08-29 20:53:31 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6789500)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:401: [Erro]: 2021-08-29 20:55:34 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6789500)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:401: [Erro]: 2021-08-29 20:55:34 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6789500)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:401: [Erro]: 2021-08-29 20:56:19 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6789500)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:401: [Erro]: 2021-08-29 20:56:19 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6789500)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:401: [Erro]: 2021-08-29 20:57:50 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6789500)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:401: [Erro]: 2021-08-29 20:57:51 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6789500)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:401: [Erro]: 2021-08-29 20:58:51 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6789500)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:401: [Erro]: 2021-08-29 20:58:52 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6789500)
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-08-29 22:07:51 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-08-29 22:24:15 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-08-29 23:04:38 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-08-29 23:10:40 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-08-29 23:18:15 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-08-29 23:33:57 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-08-29 23:57:35 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-08-30 00:03:16 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-08-30 01:46:23 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-08-30 02:01:46 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-08-30 02:44:20 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/users/users.go:824: [Erro]: 2021-08-30 03:01:32 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！

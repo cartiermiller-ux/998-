@@ -1,0 +1,2 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2022-03-08 23:58:44 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 127.0.0.1:8410->127.0.0.1:56561: wsarecv: An existing connection was forcibly closed by the remote host.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2022-03-08 23:58:44 func[main.(*ServerNode).close]: 服务器serverid = -1掉线

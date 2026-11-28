@@ -1,0 +1,2 @@
+F:/congServer/ServerDDC/LoginServerHN/src/myRedis/redisLogic.go:79: [Erro]: 2021-09-14 21:21:43 func[myRedis.CheckCtrBlack]: CheckCtrBlack error: ERR Error compiling script (new function): user_script:1: unexpected symbol near 'ï' 
+F:/congServer/ServerDDC/LoginServerHN/src/myRedis/redisLogic.go:79: [Erro]: 2021-09-14 21:21:54 func[myRedis.CheckCtrBlack]: CheckCtrBlack error: ERR Error compiling script (new function): user_script:1: unexpected symbol near 'ï' 

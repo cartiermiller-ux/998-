@@ -1,0 +1,173 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-21 02:53:39 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 207
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-21 02:54:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-21 02:54:09 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-21 02:54:09 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1,byteIndex = 128
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-21 02:54:39 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-21 02:54:39 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:47:43 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:47:43 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:49:20 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:49:20 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:49:20 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 18
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:49:30 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:49:30 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:49:30 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:49:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:49:35 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:49:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:49:40 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:49:40 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:49:40 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 10240,byteIndex = 44
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:49:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:49:45 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1536,byteIndex = 32
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:49:45 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:49:50 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:49:50 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:49:50 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 14
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:49:55 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:49:55 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:50:02 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:50:02 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:50:02 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 88
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:50:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:50:07 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:50:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 10752,byteIndex = 42
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:50:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:50:12 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:50:12 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 110
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:50:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:50:17 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:50:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 28928,byteIndex = 117
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:50:22 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:50:22 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:50:22 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 41984,byteIndex = 168
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:50:27 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:50:27 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:50:32 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:50:32 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:50:32 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 53
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:50:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:50:37 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:50:38 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 26213,byteIndex = 9
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:50:43 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:50:43 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:50:43 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 51
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:50:48 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:50:48 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:50:48 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 258,byteIndex = 14
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:50:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:50:53 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:50:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 223
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:51:00 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:51:00 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:51:00 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 20557,byteIndex = 16
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:51:05 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:51:05 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:51:05 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 2816,byteIndex = 11
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:51:10 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:51:10 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:51:10 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 21604,byteIndex = 23
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:51:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:51:15 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:51:15 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 60
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:51:20 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:51:20 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:51:25 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:51:25 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:51:25 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 64768,byteIndex = 175
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:51:30 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:51:30 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:51:30 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 90
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:51:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:51:35 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:51:36 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 13312,byteIndex = 52
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:51:41 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:51:41 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:51:41 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 256,byteIndex = 18
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:51:46 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:51:46 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:51:46 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 20559,byteIndex = 48
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:51:51 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:51:51 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:51:51 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 20561,byteIndex = 8
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:51:56 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:51:56 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:51:56 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 32
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:52:01 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:52:01 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:52:01 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 20046,byteIndex = 29
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:52:06 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:52:06 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:52:06 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 64
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:52:11 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:52:11 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:52:16 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:52:16 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-22 13:52:16 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 24
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-22 13:52:21 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-22 13:52:21 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/database.go:455: [Erro]: 2026-11-23 00:57:56 func[sqldatabase.OnRequestLoadSystemMessage]: failed to send SQL Batch: write tcp 172.29.0.13:45820->172.29.0.10:1433: wsasend: Connection reset by peer.
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/database.go:455: [Erro]: 2026-11-23 14:57:56 func[sqldatabase.OnRequestLoadSystemMessage]: failed to send SQL Batch: write tcp 172.29.0.13:43704->172.29.0.10:1433: wsasend: Connection reset by peer.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-23 16:42:11 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-23 16:42:11 func[main.(*ServerNode).close]: 服务器serverid = 450掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/database.go:455: [Erro]: 2026-11-23 16:49:27 func[sqldatabase.OnRequestLoadSystemMessage]: mssql: A time out occurred while waiting to optimize the query. Rerun the query.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-24 02:55:31 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 64788,byteIndex = 14
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-24 02:55:41 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-24 02:55:42 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 60058,byteIndex = 14
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-24 02:55:42 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-24 02:55:51 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-24 02:55:51 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-24 05:34:25 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.29.0.13:8410->66.228.62.150:55643: wsarecv: Connection reset by peer.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-24 05:34:25 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-24 05:34:25 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 109
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-24 05:34:36 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1,byteIndex = 122
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-24 05:34:52 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.29.0.13:8410->66.228.62.150:55644: wsarecv: Connection reset by peer.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-24 05:34:52 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-24 05:34:53 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 25145,byteIndex = 37
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-24 05:35:03 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.29.0.13:8410->66.228.62.150:55645: wsarecv: Connection reset by peer.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-24 05:35:03 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-24 05:35:46 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 2047,byteIndex = 23
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-24 05:36:17 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 18772,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-24 05:36:32 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.29.0.13:8410->66.228.62.150:55652: wsarecv: Connection reset by peer.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-24 05:36:32 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-24 05:36:35 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1024,byteIndex = 17
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-24 05:36:57 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 25605,byteIndex = 1002
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-24 05:37:24 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.29.0.13:8410->66.228.62.150:55646: wsarecv: winapi error #10060
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-24 05:37:24 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-24 05:37:31 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 0,byteIndex = 11
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-24 05:37:55 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 5632,byteIndex = 22
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-24 05:38:16 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.29.0.13:8410->66.228.62.150:55649: wsarecv: winapi error #10060
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-24 05:38:16 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-24 05:39:10 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.29.0.13:8410->66.228.62.150:55653: wsarecv: winapi error #10060
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-24 05:39:10 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-24 05:39:31 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.29.0.13:8410->66.228.62.150:55654: wsarecv: winapi error #10060
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-24 05:39:31 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-24 05:40:03 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.29.0.13:8410->66.228.62.150:55656: wsarecv: winapi error #10060
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-24 05:40:03 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-24 05:40:25 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.29.0.13:8410->66.228.62.150:55657: wsarecv: winapi error #10060
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-24 05:40:25 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-24 19:00:07 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-24 19:00:07 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/database.go:455: [Erro]: 2026-11-24 22:41:32 func[sqldatabase.OnRequestLoadSystemMessage]: Unable to open tcp connection with host '172.29.0.10:1433': dial tcp 172.29.0.10:1433: connectex: Connection refused.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-24 23:17:37 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-24 23:17:37 func[main.(*ServerNode).close]: 服务器serverid = 501掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-25 00:23:38 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-25 00:23:38 func[main.(*ServerNode).close]: 服务器serverid = 472掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/database.go:455: [Erro]: 2026-11-25 00:37:56 func[sqldatabase.OnRequestLoadSystemMessage]: failed to send SQL Batch: write tcp 172.29.0.13:35006->172.29.0.10:1433: wsasend: Connection reset by peer.
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/database.go:455: [Erro]: 2026-11-25 17:20:20 func[sqldatabase.OnRequestLoadSystemMessage]: Unable to open tcp connection with host '172.29.0.10:1433': dial tcp 172.29.0.10:1433: connectex: Connection refused.
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/database.go:455: [Erro]: 2026-11-25 18:07:56 func[sqldatabase.OnRequestLoadSystemMessage]: failed to send SQL Batch: write tcp 172.29.0.13:37336->172.29.0.10:1433: wsasend: Connection reset by peer.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-26 02:42:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 207
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-26 02:42:58 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-26 02:42:58 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-26 02:42:58 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1,byteIndex = 128
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-26 02:43:28 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-26 02:43:28 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-27 13:57:44 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 1,byteIndex = 243
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-27 13:57:47 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.29.0.13:8410->8.216.5.117:21978: wsarecv: Connection reset by peer.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-27 13:57:47 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-27 13:57:57 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 8276,byteIndex = 81
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-27 13:58:00 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.29.0.13:8410->8.216.5.117:32912: wsarecv: Connection reset by peer.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-27 13:58:00 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2026-11-27 13:58:10 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 4864,byteIndex = 19
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-27 13:58:13 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.29.0.13:8410->8.216.5.117:27682: wsarecv: Connection reset by peer.
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-27 13:58:13 func[main.(*ServerNode).close]: 服务器serverid = 0掉线

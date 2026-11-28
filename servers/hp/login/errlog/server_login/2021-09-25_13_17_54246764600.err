@@ -1,0 +1,93 @@
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-25 13:17:54 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-25 13:18:25 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-25 13:18:25 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-25 13:19:48 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-25 13:20:20 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-25 13:20:35 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-25 13:20:35 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-25 13:21:00 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-25 13:21:16 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-25 13:21:46 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-25 13:21:56 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-25 13:21:56 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-25 13:22:02 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 2,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-25 13:22:22 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 08:33:13 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 08:33:47 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 08:33:49 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 08:35:16 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 08:35:48 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 08:36:03 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 08:36:04 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 08:36:29 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 08:36:44 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 08:37:14 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 08:37:25 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 08:37:25 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 08:37:30 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 2,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 08:37:50 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 11:59:26 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 12:00:03 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 12:00:06 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 12:01:43 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 12:02:17 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 12:02:33 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 12:02:33 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 12:02:59 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 12:03:15 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 12:03:45 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 12:03:55 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 12:03:55 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 12:04:00 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 2,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-26 12:04:21 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-27 15:10:49 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-27 15:11:35 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-27 15:11:38 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-27 15:13:37 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-27 15:14:23 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-27 15:14:48 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-27 15:14:51 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-27 15:15:25 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-27 15:15:48 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-27 15:16:20 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-27 15:16:30 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-27 15:16:31 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-27 15:16:36 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 2,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-27 15:16:56 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-28 11:25:41 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-28 11:26:21 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-28 11:26:23 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-28 11:28:15 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-28 11:28:58 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-28 11:29:19 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-28 11:29:21 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-28 11:29:50 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-28 11:30:06 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-28 11:30:36 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-28 11:30:46 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-28 11:30:47 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-28 11:30:52 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 2,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-09-28 11:31:12 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-28 13:46:30 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-28 13:46:32 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-28 13:46:43 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-28 13:46:44 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-28 13:46:45 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-28 13:46:45 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-28 13:46:47 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-28 13:46:47 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-28 13:47:41 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-29 02:26:33 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-29 02:27:17 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-29 02:36:07 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-29 02:36:15 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-29 02:36:18 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-29 02:38:41 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-29 02:38:43 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-29 02:38:45 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-29 02:38:47 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-29 02:38:59 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-29 02:44:23 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-29 02:44:24 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-29 02:44:25 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-09-29 02:44:27 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!

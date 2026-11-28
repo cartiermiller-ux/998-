@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--   limittimes="当局结算触发玩家handctrl属性变化的倍数,小于等于这个值，则过后不管输赢属性值+1；大于且赢，不变；大于且输，重置" 
+<ctrlcheat触发handctrl控制的值区间（最后一个值代表>这个值均按这个值处理，低于第一个值则不在控制区间） handctrlvalue=“属性值 bestrate="最好牌的百分比值" secondrate="第二大牌的百分比值" otherrate="其他的百分比值"/ >
+-->
+<root>
+	<hand_ctrl  limittimes ="2"  >
+		<ctrlcheat handctrlvalue ="5" bestrate = "12" secondrate = "30" otherrate = "58" />
+		<ctrlcheat handctrlvalue ="6" bestrate = "10" secondrate = "40" otherrate = "50" />
+		<ctrlcheat handctrlvalue ="7" bestrate = "8" secondrate = "50" otherrate = "42" />
+		<ctrlcheat handctrlvalue ="8" bestrate = "6" secondrate = "60" otherrate = "34" />
+		<ctrlcheat handctrlvalue ="9" bestrate = "4" secondrate = "70" otherrate = "26" />
+		<ctrlcheat handctrlvalue ="10" bestrate = "2" secondrate = "80" otherrate = "18" />
+	</hand_ctrl>
+</root>

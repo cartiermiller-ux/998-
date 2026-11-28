@@ -1,0 +1,43 @@
+﻿简体,繁体,英文
+您输入的帐号不存在！,您輸入的帳號不存在！,The account you entered does not exist!
+您的帐号已被冻结！,您的帳號已被凍結！,Your account has been frozen!
+您输入的密码错误！,您輸入的密碼錯誤！,The password you entered is wrong!
+您已经在游戏中 请退出游戏再进入！,您已經在遊戲中 請退出遊戲再進入！,"You are already in the game, please exit the game and enter again!"
+您正在操作银行！,您正在操作銀行！,You are operating the bank!
+您的游戏帐号出现异常情况 不能进入游戏！,您的遊戲帳號出現異常情況 不能進入遊戲！,Your game account abnormal situation cannot enter the game!
+进入游戏失败！,進入遊戲失敗！,Enter game failure!
+抱歉，当前游戏桌子禁止用户进入！,抱歉，當前遊戲桌子禁止用戶進入！,"Sorry, the game table is currently closed to users!"
+游戏已经开始了，现在不能进入游戏桌！,遊戲已經開始了，現在不能進入遊戲桌！,The game has started. You cannot enter the game table now!
+加入游戏至少需要 %.2f 的游戏币，您的游戏币不够，不能加入！,加入遊戲至少需要 %.2f 的遊戲幣，您的遊戲幣不夠，不能加入！,"Join the game at least need %.2f game coin, your game coin is not enough, can not join!"
+抱歉，您的钱包携带的金币低于本场次要求的最低金币数%.2f，不能进入游戏场！,抱歉，您的錢包攜帶的金幣低於本場次要求的最低金幣數%.2f，不能進入遊戲場！,"Sorry, the gold COINS in your wallet are less than the minimum gold COINS required by this  %.2f, cannot enter the game field!"
+抱歉，您的钱包携带的金币高于本场次最高金币数%.2f，不能进入游戏场！,抱歉，您的錢包攜帶的金幣高於本場次要求的最高金幣數%.2f，不能進入遊戲場！,"Sorry, your wallet is carrying more gold than %.2f of the highest number of gold coins in this game.  cannot enter the game field!"
+抱歉，由于系统维护的原因，暂停进入游戏！,抱歉，由於系統維護的原因，暫停進入遊戲！,"Sorry, the game is suspended due to system maintenance."
+"服务器即将维护中,请退出房间！","服務器即將維護中,請退出房間！","The server is under maintenance, please exit the room!"
+请注意，您的帐号在另一地方进入了此游戏房间，对方被迫离开！,請注意，您的帳號在另一地方進入了此遊戲房間，對方被迫離開！,Please note that your account entered this game room in another location and the other party was forced to leave!
+由于你长时间未准备，已被系统踢出该房间！,由於你長時間未準備，已被系統踢出該房間！,The system has kicked you out of the room because you haven't prepared for a long time!
+您的游戏币少于 %.2f，可能无法加注，不能继续游戏！,您的遊戲幣少於 %.2f，可能無法加註，不能繼續遊戲！,"Your game currency less than %.2f, may not be able to add notes, can not continue the game!"
+游戏已经开始，不可以取消当庄！,遊戲已經開始，不可以取消當莊！,"The game has started, can not cancel when zhuang!"
+你已经申请了庄家，不需要再次申请！,你已經申請了莊家，不需要再次申請！,"You have applied for the house, do not need to apply again!"
+你的金币不足以申请庄家，申请失败！,你的金幣不足以申請莊家，申請失敗！,"Your gold COINS are not enough to apply for the dealer, the application failed!"
+"体验账号不允许申请庄家,如有疑问请联系管理员","體驗賬號不允許申請莊家,如有疑問請聯繫管理員","Experience account is not allowed to apply for the dealer, if you have any questions, please contact the administrator"
+"玩家正在当庄,暂时无法下注","玩家正在當莊,暫時無法下注","Players are when the zhuang, temporarily unable to bet"
+设置成功，下一局将继续发牌！,設置成功，下一局將繼續發牌！,"Set up successfully, the next game will continue to deal CARDS!"
+由于庄家[ %s ]强退，游戏提前结束！,由於莊家[ %s ]強退，遊戲提前結束！,"Because banker [%s] strong retreat, the game ends ahead of schedule!"
+由于你长时间没下注，已被系统踢出该房间！,由於你長時間沒下注，已被系統踢出該房間！,"Because you haven't bet for a long time, the system has kicked you out of the room!"
+此房间禁止房间取款，取出操作失败！,此房間禁止房間取款，取出操作失敗！,"This room forbid room withdraw money, take out operation to fail!"
+很抱歉，此游戏房间已经关闭了，不允许继续进入！,很抱歉，此遊戲房間已經關閉了，不允許繼續進入！,"Sorry, this game room has been closed, no further access allowed!"
+该帐号已在此房间游戏，且不允许踢出，请咨询管理员！,該帳號已在此房間遊戲，且不允許踢出，請諮詢管理員！,"This account has been played in this room, and is not allowed to be kicked out, please consult the administrator!"
+很抱歉，您的登录密码错误，不允许继续进入！,很抱歉，您的登錄密碼錯誤，不允許繼續進入！,"Sorry, your login password is wrong, you are not allowed to continue to enter!"
+由于数据库操作异常，请您稍后重试或选择另一服务器登录！,由於數據庫操作異常，請您稍後重試或選擇另一服務器登錄！,"Due to abnormal database operation, please try again later or choose another server to log in!"
+"服务器正在维护中,请查看公告稍后再试！","服務器正在維護中,請查看公告稍後再試！","The server is under maintenance, please check the announcement and try again later!"
+恭喜%s在海王捕鱼中成功击杀%s，获得%.2f,恭喜%s在海王捕魚中成功捕殺%s，獲得%.2f!,"Congratulations %s kill %s successfully in sea king fishing, get %.2f!"
+狂暴火龙,狂暴火龍,Wild fire dragon
+深海狂螯,深海狂螯,The deep crazy chela
+史前巨鳄,史前巨鱷,The prehistoric giants
+暗夜魔兽,暗夜魔獸,The night of warcraft
+深海章鱼,深海章魚,Deep sea octopus
+海王捕鱼,海王捕魚,sea king fishing
+抱歉，由于此房间已经人满，不能继续进入了！,"抱歉,由於此房間已經人滿,不能繼續進入了",No one can enter
+抱歉，由于系统维护的原因，暂停进入 ！,"抱歉,由於系統維護的原因,暫停進入",Maintenance unavailable
+请注意，您的帐号在另一地方进入了此游戏房间，您被迫离开！,請注意，您的帳號在另一地方進入了此遊戲房間，您被迫離開！,Please note that your account entered this game room in another location and you are forced to leave!
+请注意，您的帐号在另一地方进入了此游戏房间，对方被迫离开！,請注意，您的帳號在另一地方進入了此遊戲房間，對方被迫離開！,Please note that your account entered this game room in another location and the other party was forced to leave!

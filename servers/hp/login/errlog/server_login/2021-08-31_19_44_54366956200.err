@@ -1,0 +1,1 @@
+F:/congServer/ServerDDC/LoginServerHN/src/myRedis/redisLogic.go:30: [Erro]: 2021-08-31 19:44:54 func[myRedis.CheckIsNewUser]: CheckIsNewUser error: ERR Error compiling script (new function): user_script:1: unexpected symbol near 'ï' 

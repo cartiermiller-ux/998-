@@ -1,0 +1,15 @@
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:521: [Erro]: 2021-09-09 23:07:27 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6785)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:521: [Erro]: 2021-09-09 23:07:29 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6785)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/databaseService.go:521: [Erro]: 2021-09-09 23:07:31 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6785)
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/database.go:408: [Erro]: 2021-09-09 23:43:31 func[sqldatabase.OnRequestExCard]: sql: expected 2 destination arguments in Scan, not 4
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/database.go:408: [Erro]: 2021-09-09 23:44:13 func[sqldatabase.OnRequestExCard]: sql: expected 2 destination arguments in Scan, not 4
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/database.go:408: [Erro]: 2021-09-10 00:32:00 func[sqldatabase.OnRequestExCard]: sql: expected 2 destination arguments in Scan, not 4
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/database.go:408: [Erro]: 2021-09-10 00:35:56 func[sqldatabase.OnRequestExCard]: sql: expected 2 destination arguments in Scan, not 4
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/database.go:408: [Erro]: 2021-09-10 00:36:46 func[sqldatabase.OnRequestExCard]: sql: expected 2 destination arguments in Scan, not 4
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/database.go:408: [Erro]: 2021-09-10 00:36:58 func[sqldatabase.OnRequestExCard]: sql: expected 2 destination arguments in Scan, not 4
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/database.go:408: [Erro]: 2021-09-10 00:37:01 func[sqldatabase.OnRequestExCard]: sql: expected 2 destination arguments in Scan, not 4
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/database.go:408: [Erro]: 2021-09-10 00:38:29 func[sqldatabase.OnRequestExCard]: sql: expected 2 destination arguments in Scan, not 4
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/database.go:408: [Erro]: 2021-09-10 00:38:33 func[sqldatabase.OnRequestExCard]: sql: expected 2 destination arguments in Scan, not 4
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/database.go:408: [Erro]: 2021-09-10 00:38:36 func[sqldatabase.OnRequestExCard]: sql: expected 2 destination arguments in Scan, not 4
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/database.go:408: [Erro]: 2021-09-10 00:38:39 func[sqldatabase.OnRequestExCard]: sql: expected 2 destination arguments in Scan, not 4
+F:/congServer/ServerDDC/LoginServerHN/src/sqldatabase/database.go:408: [Erro]: 2021-09-10 00:41:26 func[sqldatabase.OnRequestExCard]: sql: expected 2 destination arguments in Scan, not 4

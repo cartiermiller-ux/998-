@@ -1,0 +1,145 @@
+<?xml version="1.0"?>
+<NewConfig>
+	<!--单线最低下注 单线最高下注-->
+	<ScoreExchange cell_bet_score="100,200,300,400,500,600,700,800,900,1000" max_bet_score="1000" SingleLineCount = "10"/>
+
+	<!--权重表				斧，枪，刀，鲁，林，宋，替天，忠义，水浒-->
+	<IconControl IconWeight="36,32,32,23,22,21,16,9,10" />
+	
+	<!--点控配置-->
+	<DKIconWeightArray 	ControlPower="100">
+		<Key DKIconWeight="36,32,32,23,22,21,16,9,6"/>
+		<Key DKIconWeight="36,32,32,23,22,21,16,9,7"/>
+		<Key DKIconWeight="36,32,32,23,22,21,16,9,8"/>
+		<Key DKIconWeight="36,32,32,23,22,21,16,9,9"/>
+		<Key DKIconWeight="36,32,32,23,22,21,16,9,12"/>
+		<Key DKIconWeight="36,32,32,23,22,21,16,9,14"/>
+		<Key DKIconWeight="36,32,32,23,22,21,16,9,15"/>
+		<Key DKIconWeight="36,32,32,23,22,21,16,9,16"/>
+	</DKIconWeightArray>
+	
+	<!--点控力度-->
+	<PowerList>
+		<Key DownLimit="-1000" 	UpLimit="-700"	PowerValue="0"		Probability="500"/>
+		<Key DownLimit="-700" 	UpLimit="-400"	PowerValue="1"		Probability="300"/>
+		<Key DownLimit="-400" 	UpLimit="-200"	PowerValue="2"		Probability="200"/>
+		<Key DownLimit="-200" 	UpLimit="0"		PowerValue="3"		Probability="100"/>
+		<Key DownLimit="0" 		UpLimit="200"	PowerValue="4"		Probability="100"/>
+		<Key DownLimit="200" 	UpLimit="400"	PowerValue="5"		Probability="200"/>
+		<Key DownLimit="400" 	UpLimit="600"	PowerValue="6"		Probability="250"/>
+		<Key DownLimit="600" 	UpLimit="1000"	PowerValue="7"		Probability="300"/>
+	</PowerList>
+	
+	<!--全局库存相关配置     库存暗税万分比-->
+	<GlobalpondStock  PondAutoDec="30" >
+		<!--【全局库存/押注总额】对应的全盘奖的基础概率，从低倍到高倍进行遍历，最多20组-->
+								<!--共11种：武器混版15，人物混版50，斧50，枪100，刀150，鲁250，林400，宋500，替天1000，忠义2500，水浒5000-->
+		<Key icon15_stock="0" 		probability="0.004,0.001,0.0002,0.0002,0.0002,0.0001,0.00001,0.00001,0.00001,0.00001,0" />
+		<Key icon15_stock="50" 		probability="0.004,0.001,0.0002,0.0002,0.0002,0.0001,0.00001,0.00001,0.00001,0.00001,0" />
+		<Key icon15_stock="100" 	probability="0.004,0.001,0.0002,0.0002,0.0002,0.0001,0.00001,0.00001,0.00001,0.00001,0" />
+		<Key icon15_stock="200" 	probability="0.004,0.001,0.0002,0.0002,0.0002,0.0001,0.00001,0.00001,0.00001,0.00001,0" />
+		<Key icon15_stock="300"		probability="0.004,0.001,0.0002,0.0002,0.0002,0.0001,0.00001,0.00001,0.00001,0.00001,0" />
+		<Key icon15_stock="400" 	probability="0.004,0.001,0.0002,0.0002,0.0002,0.0001,0.00001,0.00001,0.00001,0.00001,0" />
+		<Key icon15_stock="500" 	probability="0.004,0.001,0.0002,0.0002,0.0002,0.0001,0.00001,0.00001,0.00001,0.00001,0" />
+		<Key icon15_stock="750" 	probability="0.004,0.001,0.0002,0.0002,0.0002,0.0001,0.00001,0.00001,0.00001,0.00001,0" />
+		<Key icon15_stock="1000" 	probability="0.008,0.001,0.0002,0.0002,0.0002,0.0001,0.00001,0.00001,0.00001,0.00001,0" />
+		
+		<!--【全局库存/押注总额】对应检定吃分的倍数和概率  获奖倍数>Times 吃分概率(0=100%) = Probability，最多20组-->
+		<Key Times_Stock="0" 			Times="200" 		probability="0.2"/>
+		<Key Times_Stock="50" 			Times="200" 		probability="0.3"/>
+		<Key Times_Stock="100" 			Times="200" 		probability="0.4"/>
+		<Key Times_Stock="200" 			Times="200" 		probability="0.5"/>
+		<Key Times_Stock="300" 			Times="200" 		probability="0.6"/>
+		<Key Times_Stock="500" 			Times="200"		 	probability="0.7"/>
+		<Key Times_Stock="1000"			Times="200" 		probability="0.8"/>
+		<Key Times_Stock="2000"			Times="200" 		probability="0.9"/>
+		<Key Times_Stock="5000"			Times="200" 		probability="0.95"/>
+		
+	</GlobalpondStock>	
+	
+	<!--全局库存控制-->
+	<Holdstock>
+		<!--奖池区域线-->
+		<Key UserPondMoneylowstock="1000000,1800000,3000000,5000000" />	
+		
+		<!--赢钱概率-->
+		<Key stockprobability="50,30,10,20" />	
+
+		<!--白名单控制-->
+		<Key WhiteUserScore="100000" ropenMultiple ="0" probability="30" ropenNum = "1"/>
+		
+		<!--黑名单控制-->
+		<Key BlackUserScore="-100000" ropenMultiple ="60" probability="100" ropenNum = "2"/>
+		
+		
+	</Holdstock>
+	
+	<!--个人净分相关配置     个人净分抽水万分比-->	
+	<personalpondStock  PondAutoDec="10" >	
+		<!--【个人净分/押注总额】对应的全盘奖的叠加概率，最终概率 = 基础概率 * 叠加概率（最大概率不超过1，最小为0），最多20组-->
+							<!--共11种：武器混版15，人物混版50，斧50，枪100，刀150，鲁250，林400，宋500，替天1000，忠义2500，水浒5000-->	
+		<Key icon15_stock="-2500" 	addprobability="1.05,1.05,1.05,1.05,1.05,2.0,10.0,10.0,10.0,10.0,1.0" />
+		<Key icon15_stock="-1000" 	addprobability="1.04,1.04,1.04,1.04,1.04,2.0,10.0,10.0,10.0,1.0,1.0" />
+		<Key icon15_stock="-600" 	addprobability="1.03,1.03,1.03,1.03,1.03,2.0,10.0,10.0,1.0,1.0,1.0" />
+		<Key icon15_stock="-400" 	addprobability="1.02,1.02,1.02,1.02,1.02,2.0,10.0,1.0,1.0,1.0,1.0" />
+		<Key icon15_stock="-200" 	addprobability="1.01,1.01,1.01,1.01,1.01,2.0,1.0,1.0,1.0,1.0,1.0" />
+		<Key icon15_stock="88" 		addprobability="0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6" />
+		<Key icon15_stock="188" 	addprobability="0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4" />
+		<Key icon15_stock="488" 	addprobability="0.2,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3" />
+		<Key icon15_stock="888" 	addprobability="0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1" />
+		
+		<!--【个人净分/押注总额】对应检定吃分的倍数（和全局库存检定对应）和叠加概率（最终概率 = 基础概率 * 叠加概率），最多20组-->
+		<Key Times_Stock="-900" 		addprobability="2"/>
+		<Key Times_Stock="-300" 		addprobability="1.6"/>
+		<Key Times_Stock="-100" 		addprobability="1.4"/>
+		<Key Times_Stock="-50"			addprobability="1.2"/>		
+		<Key Times_Stock="0"			addprobability="1.0"/>		
+		<Key Times_Stock="100"			addprobability="0.85"/>	
+		<Key Times_Stock="200"			addprobability="0.7"/>	
+		<Key Times_Stock="350"			addprobability="0.55"/>	
+		<Key Times_Stock="500"			addprobability="0.35"/>	
+		<Key Times_Stock="750"			addprobability="0.15"/>	
+		<Key Times_Stock="1000"			addprobability="0.05"/>	
+	</personalpondStock>	
+
+	<!--点控相关配置，点控按黑白名单处理，黑白名单各5级-->	
+	<personalcontrolStock >	
+		<!--黑名单 -->
+		<!--名单等级					吃分检定线和概率						如果输赢为0再随机一次的概率		全屏概率-->
+		<Key icon15_contorllv="-5" 		Times="3" 	EatProbability="0.5"	NoScoreRetryProbability="-1"	Icon15Probability="0.0075,0.0005,0.0005,0.0003,0.0002,0.0001,0.00005,0.00004,0.00003,0.00002,0" />
+		<Key icon15_contorllv="-4" 		Times="5" 	EatProbability="0.5"	NoScoreRetryProbability="-1"	Icon15Probability="0.0075,0.0005,0.0005,0.0003,0.0002,0.0001,0.00005,0.00004,0.00003,0.00002,0" />
+		<Key icon15_contorllv="-3" 		Times="11" 	EatProbability="0.5"	NoScoreRetryProbability="-1"	Icon15Probability="0.0075,0.0005,0.0005,0.0003,0.0002,0.0001,0.00005,0.00004,0.00003,0.00002,0" />
+		<Key icon15_contorllv="-2" 		Times="22" 	EatProbability="0.5"	NoScoreRetryProbability="-1"	Icon15Probability="0.0075,0.0005,0.0005,0.0003,0.0002,0.0001,0.00005,0.00004,0.00003,0.00002,0" />		
+		<Key icon15_contorllv="-1" 		Times="33" 	EatProbability="0.5"	NoScoreRetryProbability="-1"	Icon15Probability="0.0075,0.0005,0.0005,0.0003,0.0002,0.0001,0.00005,0.00004,0.00003,0.00002,0" />
+		<!--白名单 -->
+		<!--全盘奖概率 -->
+		<Key icon15_contorllv="1" 		Times="100" 	EatProbability="0.5"	NoScoreRetryProbability="0.1"	Icon15Probability="0.0130,0.0010,0.0009,0.0004,0.0003,0.0002,0.00007,0.00005,0.00003,0.00002,0" />
+		<Key icon15_contorllv="2" 		Times="150" 	EatProbability="0.5"	NoScoreRetryProbability="0.2"	Icon15Probability="0.0130,0.0010,0.0009,0.0004,0.0003,0.0002,0.00007,0.00005,0.00003,0.00002,0" />
+		<Key icon15_contorllv="3" 		Times="200" 	EatProbability="0.5"	NoScoreRetryProbability="0.3"	Icon15Probability="0.0130,0.0010,0.0009,0.0004,0.0003,0.0002,0.00007,0.00005,0.00003,0.00002,0" />
+		<Key icon15_contorllv="4" 		Times="250" 	EatProbability="0.5"	NoScoreRetryProbability="0.4"	Icon15Probability="0.0130,0.0010,0.0009,0.0004,0.0003,0.0002,0.00007,0.00005,0.00003,0.00002,0" />		
+		<Key icon15_contorllv="5" 		Times="500" 	EatProbability="0.5"	NoScoreRetryProbability="0.5"	Icon15Probability="0.0130,0.0010,0.0009,0.0004,0.0003,0.0002,0.00007,0.00005,0.00003,0.00002,0" />	
+	</personalcontrolStock >	
+	
+	<!--奖池相关 每次押注时，奖池增加押注总额的万分比；每次小玛丽游戏最多可赢取的奖池金额万分比。注：奖池不可见 -->
+	<Handsel ChargeForhandsel="125" 	max_Percent="6000" />
+	<!-- 外圈中奖的概率: 斧头2、枪5、刀10、鲁20、林30、宋70、替天100、忠义200。权重概率 -->
+	<!-- 每次开始小玛丽和每次中了exit后，从1到exitmax中随机一个值，这个值就是多少次后必定出exit-->
+	<outerring IconProbability="20,20,20,12,10,8,5,5,0" exitmax="7" />
+	
+	
+	<CompareStock >
+		<!--分数       	 		猜大小赢的万分率   	  猜大小出X4赢的万分率   	猜中赢的万分率-->
+		<Key Point_Stock="0" 			Winpro="4500" 	DoubleWinpro="1000"		MidWinpro="1500"/>
+		<Key Point_Stock="1000" 		Winpro="4000" 	DoubleWinpro="800"		MidWinpro="1000"/>
+		<Key Point_Stock="10000" 		Winpro="3000" 	DoubleWinpro="500"		MidWinpro="500"/>
+		<Key Point_Stock="100000" 		Winpro="2000" 	DoubleWinpro="200"		MidWinpro="200"/>
+	</CompareStock >
+
+		<NoticeArray>
+		<!--姓名  场次  倍数-->
+		<Key	Item="恭喜(A%s)在(B%s)中击中(E%I64d)倍，获得(F)(C%.2f)！"/>
+        <Key	Item="恭喜(A%s)在(B%s%s)中击中(E%I64d)倍，获得(F)(C%I64d)！"/>
+    </NoticeArray>
+		   <!--点控开关,等于0不进库存 等于1进库存-->
+    <JackConfig CtrJack="1" JackIndex = "1" HandSelIndex = "1"/>
+</NewConfig>

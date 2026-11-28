@@ -1,0 +1,95 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:08:44 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:10:26 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:11:40 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:12:58 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:13:52 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:14:29 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:17:08 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-18 23:17:40 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=9234529)
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:17:53 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-18 23:18:03 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=9234529)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-18 23:18:03 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=9234529)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-18 23:18:18 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=9234529)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-18 23:18:19 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=9234529)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-18 23:18:19 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=9234529)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-18 23:18:19 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=9234529)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-18 23:18:20 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=9234529)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-18 23:18:20 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=9234529)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-18 23:18:21 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=9234529)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-18 23:18:21 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=9234529)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-18 23:18:21 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=9234529)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-18 23:18:22 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=9234529)
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:20:26 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:20:51 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:23:22 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:32:17 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:35:52 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:36:55 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:44:15 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:44:59 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-18 23:51:00 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-18 23:53:59 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6292705)
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 00:04:10 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 00:37:58 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 00:46:32 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 00:51:25 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 01:01:26 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 01:05:32 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 01:08:34 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 01:14:13 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 01:25:45 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 01:26:33 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 01:38:04 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 01:46:06 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 01:47:33 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=66909718)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 01:47:35 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=66909718)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 01:47:35 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=66909718)
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 01:48:49 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 01:50:59 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 02:02:14 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 02:10:05 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 02:10:08 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 02:24:32 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 02:52:12 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 03:13:31 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=221221)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 03:13:32 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=221221)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 03:35:08 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=6297224)
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 03:53:40 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 03:57:13 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 04:18:06 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 04:21:59 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 04:23:08 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 04:25:21 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 05:43:44 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 05:45:56 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 05:46:31 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 05:59:25 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=222112)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 05:59:26 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=222112)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 06:02:39 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=222112)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 06:02:40 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=222112)
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 06:03:08 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 06:30:30 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 07:04:46 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=771740)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 07:04:47 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=771740)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 07:13:07 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=222112)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 07:13:07 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=222112)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 07:23:29 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=771438)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 07:23:29 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=771438)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 07:31:01 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=770796)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 07:31:01 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=770796)
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 07:36:07 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 07:39:28 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 07:39:51 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 07:42:41 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=772677)
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 07:42:41 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=772677)
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 07:43:21 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 07:45:18 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 07:49:56 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 07:50:05 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 08:02:31 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 08:03:55 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 08:07:47 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 08:27:52 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 08:34:20 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/users/users.go:824: [Erro]: 2022-07-19 08:40:36 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/sqldatabase/databaseService.go:587: [Erro]: 2022-07-19 08:41:28 func[sqldatabase.OnRequestQueryGold]: get error%!(EXTRA int32=619506)

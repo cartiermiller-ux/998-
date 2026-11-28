@@ -1,0 +1,15 @@
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-09-19 10:46:40 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 12032,byteIndex = 47
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-09-19 12:06:00 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 12032,byteIndex = 47
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-09-19 12:47:40 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->45.155.205.127:56173: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-09-19 12:47:40 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:101: [Erro]: 2021-09-19 13:25:46 func[main.(*ServerNode).RecvHandle]: Error:read buff error,WPacketSize = 12032,byteIndex = 47
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-09-19 13:26:34 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->45.155.205.127:56959: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-09-19 13:26:34 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 14:46:53 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 15:00:21 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2021-09-19 15:04:11 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = read tcp 172.16.207.169:8410->193.106.29.74:65214: wsarecv: An existing connection was forcibly closed by the remote host.
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2021-09-19 15:04:11 func[main.(*ServerNode).close]: 服务器serverid = 0掉线
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 15:07:26 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 15:51:39 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 17:27:47 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+F:/congServer/ServerDDC/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2021-09-19 17:42:09 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！

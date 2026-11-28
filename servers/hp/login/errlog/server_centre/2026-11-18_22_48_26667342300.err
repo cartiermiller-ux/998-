@@ -1,0 +1,4 @@
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2026-11-18 22:48:26 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:89: [Erro]: 2026-11-19 02:13:58 func[main.(*ServerNode).RecvHandle]: Error:read buff error,Size = 0,err = EOF
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/servernode.go:312: [Erro]: 2026-11-19 02:13:58 func[main.(*ServerNode).close]: 服务器serverid = -1掉线
+E:/congServer/Serverxinyue/LoginServerHN/src/server_centre/userInfoMgr.go:348: [Erro]: 2026-11-19 02:14:04 func[main.(*UserInfoMgr).excEnterUserToHall]: 您离开游戏太久，请重新登录！

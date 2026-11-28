@@ -1,0 +1,2 @@
+F:/congServer/ServerAomen999/LoginServerHN/src/users/users.go:824: [Erro]: 2021-10-16 11:37:41 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！
+F:/congServer/ServerAomen999/LoginServerHN/src/users/users.go:824: [Erro]: 2021-10-16 13:56:44 func[users.(*Users).NetworkSubMBLogon]: User Logon Error 2,lang=0,str=您离开游戏太久，请重新登录！

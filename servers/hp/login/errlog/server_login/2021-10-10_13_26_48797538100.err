@@ -1,0 +1,25 @@
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-10 13:26:48 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-10 13:27:26 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-10 13:27:29 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-10 13:29:10 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-10 13:29:47 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 6,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-10 13:30:04 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-10 13:30:04 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-10 13:30:31 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-10 13:30:46 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 4,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-10 13:31:16 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 5,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-10 13:31:26 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-10 13:31:26 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 3,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-10 13:31:32 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 2,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/usersnew/users.go:94: [Erro]: 2021-10-10 13:31:52 func[usersnew.(*Users).ReadHandel]: recv net  erro len= 7,err=&v%!(EXTRA <nil>)
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-11 22:08:39 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-11 22:12:30 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-11 22:12:33 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-11 22:12:37 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-11 22:13:25 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-11 22:14:16 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-11 22:15:22 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-11 22:18:04 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-12 07:55:33 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-12 07:57:38 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!
+F:/congServer/ServerDDC/LoginServerHN/src/my_language/mgr.go:218: [Erro]: 2021-10-12 07:57:41 func[my_language.GetSqlStr]: GetStr Err 1_当前设备已注册账号，请用手机登录!

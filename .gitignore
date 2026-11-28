@@ -1,0 +1,16 @@
+# 运行期数据 / 超大目录（不要提交）
+db/mssql/
+log/
+sources/
+servers/wineprefix/
+servers/wineprefix-live/
+servers/wineprefix32/
+
+# 压缩包 / 临时文件
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.tmp
+*.log

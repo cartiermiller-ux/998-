@@ -1,0 +1,110 @@
+name: mtmjhl
+
+# 蒙特麻将胡了（网狐6603）容器编排
+# 维护：Lead。其他人只读；改动请先通知 Lead。
+# 部署目录：/www/docker/mtmjhl
+# 网络：mtmjhl-net 172.29.0.0/24（external，已创建，与 jy-net/krc 隔离）
+
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2019-latest
+    container_name: mtmjhl-db
+    restart: unless-stopped
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "MtRoot2026Xz9!"
+      MSSQL_PID: "Developer"
+      MSSQL_MEMORY_LIMIT_MB: "1024"
+      TZ: Asia/Shanghai
+    volumes:
+      - ./db/mssql:/var/opt/mssql
+      - ./db/bak:/bak:ro
+      - ./db/init:/docker-init:ro
+    networks:
+      mtmjhl-net:
+        ipv4_address: 172.29.0.10
+
+  redis:
+    image: redis:7-alpine
+    container_name: mtmjhl-redis
+    restart: unless-stopped
+    command: ["redis-server", "--requirepass", "filePass", "--appendonly", "yes", "--dir", "/data", "--save", "900 1"]
+    volumes:
+      - ./db/redis:/data
+    networks:
+      mtmjhl-net:
+        ipv4_address: 172.29.0.11
+
+  web:
+    build:
+      context: ./web
+    image: mtmjhl-web:latest
+    container_name: mtmjhl-web
+    restart: unless-stopped
+    depends_on:
+      - db
+      - redis
+    environment:
+      TZ: Asia/Shanghai
+      JAVA_OPTS: "-Xms128m -Xmx512m -Dfile.encoding=UTF-8 -Duser.timezone=Asia/Shanghai"
+    ports:
+      - "8095:19777"
+    volumes:
+      - ./log/web:/app/log
+    networks:
+      mtmjhl-net:
+        ipv4_address: 172.29.0.12
+
+  servers:
+    build:
+      context: ./servers
+    image: mtmjhl-servers:latest
+    container_name: mtmjhl-servers
+    restart: unless-stopped
+    depends_on:
+      - db
+      - redis
+    environment:
+      TZ: Asia/Shanghai
+      # 要启动的游戏服 ServerID 列表（逗号分隔）；默认只起麻将胡了三个房间 + 水果机一个
+      GAME_SERVER_IDS: "470 471 472 14 521 412 382 372 481 450 392 397 531 501 433"
+      DISPLAY: ":99"
+      WINEDLLOVERRIDES: "mscoree,mshtml="
+    shm_size: "256m"
+    ports:
+      # 登录 / 大厅 / 协调 / 中心 相关端口
+      - "18400:18400"
+      - "8410:8410"
+      - "8411:8411"
+      - "8421:8421"
+      - "8550:8550"
+      - "8810:8810"
+      - "18420:18420"
+      # 游戏服端口段（来自 THPlatformDB.GameRoomInfo.ServerPort：10001-10067 / 10520-10567）
+      - "10000-10100:10000-10100"
+      - "10500-10600:10500-10600"
+    volumes:
+      - ./servers/hp:/opt/hp
+      - ./servers/wineprefix:/opt/wineprefix
+      - ./servers/wineprefix32:/opt/wineprefix32
+      - ./servers/win32dll:/opt/win32dll:ro
+      - ./log/servers:/var/log/mtmjhl
+    networks:
+      mtmjhl-net:
+        ipv4_address: 172.29.0.13
+
+  static:
+    image: nginx:alpine
+    container_name: mtmjhl-static
+    restart: unless-stopped
+    ports:
+      - "8096:80"
+    volumes:
+      - ./static:/usr/share/nginx/html:ro
+    networks:
+      mtmjhl-net:
+        ipv4_address: 172.29.0.14
+
+networks:
+  mtmjhl-net:
+    external: true
